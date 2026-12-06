@@ -23,3 +23,8 @@ I checked what went over the wire rather than trusting the dropdown: the second 
 ### 2026-12-06 · the robot has gills
 
 The scrapyard crawler was already the keeper. Terra drew all the right cut marks on its first pass, then used Hard Wall on Hard Wall. Neither the model response nor the app refused; nothing changed. With dedicated cut-only Guidance and the same prompt and image, the second pass made a broken seam, three vents and pinholes. The original and the carved version are separate saves. A scratch-built riveting crab then showed why the technical key still matters: it tried sending line strokes as point lists. The explicit endpoints run opened the port and vents for real. See the [hand-cut playbook](playbooks/hand-cut.md) for the receipts and save state.
+
+
+### 2026-12-06 · a crescent with nothing in it
+
+Without an image, “salvage drone” became a tracked vehicle. With the crop on, I got the recognizable ring back, but the nearer claw moved across the opening. I then named the smooth left rim, serrated right rim and empty middle, and Terra drew the two rims and filled the middle. Same reference pixels. That’s a better argument for scoring the hole itself than for stuffing more adjectives into the brief. Next up: see if the short crawler holds onto its legs and vent slashes, then test a separate cut pass where a silhouette alone isn't enough. The [ledger](execution-ledger.md) has the native counts and the controls.
