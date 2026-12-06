@@ -1,0 +1,1625 @@
+{
+  "title": "Foldlands R2 / Living Terrain + Comfort",
+  "presentation_default": "Play-only; layered rear data retained as opt-in",
+  "extent": [
+    32768,
+    1024
+  ],
+  "native_extent": [
+    2048,
+    1024
+  ],
+  "planes": {
+    "background": "far geology and atmosphere",
+    "effects": "restrained lighting and ore glints",
+    "scripted": "static rear relief and vegetation",
+    "play": "solid, liquid and powder collision plane"
+  },
+  "sectors": [
+    {
+      "label": "fl2-01-willow-country",
+      "title": "Willow Country",
+      "description": "Low rills cut a broad soil crown.",
+      "world_x": [
+        0,
+        2047
+      ],
+      "spawn": [
+        74,
+        715
+      ],
+      "materials": {
+        "background": {
+          "rectangles": 12845,
+          "sha256_material_le16": "32c18c9cfdd010894639fcf926203dd32ccd1dc43e2d60c31c048442f9fd738e"
+        },
+        "effects": {
+          "rectangles": 270,
+          "sha256_material_le16": "7898a619c17b1f32b7ca77958ad687a20ce21e80a9422607854b5ef8bcefa934"
+        },
+        "scripted": {
+          "rectangles": 14584,
+          "sha256_material_le16": "3eb80a095baec2e00ac8005039f0cad9d1b59f3cd258b6e9f7bdb98c8ac9bd39"
+        },
+        "play": {
+          "rectangles": 16234,
+          "sha256_material_le16": "2860fb15a2a468d9ca973b578b24e89696cee6a6f540420c6caf7284c7ac236d"
+        }
+      },
+      "catch": {
+        "id": 3,
+        "x0": 1061,
+        "x1": 1435
+      },
+      "sites": [
+        {
+          "material": 3,
+          "range": [
+            270,
+            506
+          ],
+          "dominant_form": "slope seep",
+          "cells_added": 3442
+        },
+        {
+          "material": 3,
+          "range": [
+            1041,
+            1455
+          ],
+          "dominant_form": "basin",
+          "cells_added": 8078
+        },
+        {
+          "material": 3,
+          "range": [
+            1639,
+            1911
+          ],
+          "dominant_form": "slope seep",
+          "cells_added": 3974
+        },
+        {
+          "material": 2,
+          "range": [
+            335,
+            605
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 1015
+        },
+        {
+          "material": 2,
+          "range": [
+            811,
+            1047
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 2125
+        },
+        {
+          "material": 2,
+          "range": [
+            1540,
+            1880
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 2752
+        }
+      ],
+      "inventory": {
+        "2": 5892,
+        "3": 15494,
+        "7": 1070,
+        "11": 4003,
+        "82": 57,
+        "83": 997,
+        "88": 73
+      }
+    },
+    {
+      "label": "fl2-02-bracken-shoulder",
+      "title": "Bracken Shoulder",
+      "description": "The last humid folds turn to dry scrub.",
+      "world_x": [
+        2048,
+        4095
+      ],
+      "spawn": [
+        74,
+        582
+      ],
+      "materials": {
+        "background": {
+          "rectangles": 14775,
+          "sha256_material_le16": "1d8f6269e4c3dd7e093465e2cf86c390c9e2c084cf848806d270ed106d6c1e9c"
+        },
+        "effects": {
+          "rectangles": 363,
+          "sha256_material_le16": "813d8882c2136f48d6cd70133a252157f66ea52aba89ce5493efd6aeb8ce76c0"
+        },
+        "scripted": {
+          "rectangles": 13229,
+          "sha256_material_le16": "bdb703e990e17f42a4b60ce5f3c0cdc31a220107a7d2b642c405343d55e950c5"
+        },
+        "play": {
+          "rectangles": 17426,
+          "sha256_material_le16": "c56efde53c5720cf41d5b6c1458aa78e72011df874cdcefe9286e06a1c54f95e"
+        }
+      },
+      "catch": {
+        "id": 3,
+        "x0": 562,
+        "x1": 772
+      },
+      "sites": [
+        {
+          "material": 3,
+          "range": [
+            407,
+            893
+          ],
+          "dominant_form": "basin",
+          "cells_added": 15528
+        },
+        {
+          "material": 3,
+          "range": [
+            1279,
+            1661
+          ],
+          "dominant_form": "slope seep",
+          "cells_added": 5584
+        },
+        {
+          "material": 3,
+          "range": [
+            1668,
+            1922
+          ],
+          "dominant_form": "slope seep",
+          "cells_added": 3714
+        },
+        {
+          "material": 2,
+          "range": [
+            160,
+            442
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 5614
+        },
+        {
+          "material": 2,
+          "range": [
+            767,
+            1105
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 4316
+        },
+        {
+          "material": 2,
+          "range": [
+            1535,
+            1805
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 3274
+        }
+      ],
+      "inventory": {
+        "2": 13204,
+        "3": 24826,
+        "7": 655,
+        "11": 1373,
+        "82": 12,
+        "83": 343,
+        "88": 18
+      }
+    },
+    {
+      "label": "fl2-03-red-sand-fans",
+      "title": "Red Sand Fans",
+      "description": "Long alluvial ridges and wind-driven grain.",
+      "world_x": [
+        4096,
+        6143
+      ],
+      "spawn": [
+        74,
+        661
+      ],
+      "materials": {
+        "background": {
+          "rectangles": 6058,
+          "sha256_material_le16": "4a38b7253724a41d967827d17dabeb223894af6c06c71198a8d1e9170991bc08"
+        },
+        "effects": {
+          "rectangles": 241,
+          "sha256_material_le16": "3b481a0b4d20ce604e330a3196363386ae4a1805404e89d3e4dbf57b48420902"
+        },
+        "scripted": {
+          "rectangles": 4006,
+          "sha256_material_le16": "2c4e181ac7035f521af13c8a3d19b58d38623e3e30284557b38a518aa1067967"
+        },
+        "play": {
+          "rectangles": 16359,
+          "sha256_material_le16": "d66d53b921befee747c5b07be003f20a487dc5041324d6b2b225754bdf211491"
+        }
+      },
+      "catch": {
+        "id": 2,
+        "x0": 1174,
+        "x1": 1614
+      },
+      "sites": [
+        {
+          "material": 3,
+          "range": [
+            886,
+            1254
+          ],
+          "dominant_form": "basin",
+          "cells_added": 5023
+        },
+        {
+          "material": 24,
+          "range": [
+            1646,
+            1894
+          ],
+          "dominant_form": "slope seep",
+          "cells_added": 3626
+        },
+        {
+          "material": 2,
+          "range": [
+            160,
+            544
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 8711
+        },
+        {
+          "material": 2,
+          "range": [
+            625,
+            1023
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 8236
+        },
+        {
+          "material": 2,
+          "range": [
+            1214,
+            1614
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 8396
+        },
+        {
+          "material": 2,
+          "range": [
+            1725,
+            1955
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 1189
+        }
+      ],
+      "inventory": {
+        "2": 26532,
+        "3": 5023,
+        "7": 99,
+        "11": 55,
+        "24": 3626
+      }
+    },
+    {
+      "label": "fl2-04-shale-slot",
+      "title": "Shale Slot",
+      "description": "A river vanished, leaving an incision.",
+      "world_x": [
+        6144,
+        8191
+      ],
+      "spawn": [
+        74,
+        670
+      ],
+      "materials": {
+        "background": {
+          "rectangles": 4437,
+          "sha256_material_le16": "0ea14c310c1e54598a2507e095bf1eecc0c44bcd0026c75f821c4f9b66804dc8"
+        },
+        "effects": {
+          "rectangles": 467,
+          "sha256_material_le16": "e556e0b96771fbb6f4f45b1eeebfdc0322b0a83e99a212cb3467d07745e0ec9e"
+        },
+        "scripted": {
+          "rectangles": 9122,
+          "sha256_material_le16": "ae7712bb177888e4e73bc1994437a92d26d3b2b7fc2d3aaa696ceeea541740c8"
+        },
+        "play": {
+          "rectangles": 18902,
+          "sha256_material_le16": "0ba17b963514340db79ea285c3eaf6cd41c10a7d9f8c033cd430db32af81a2cc"
+        }
+      },
+      "catch": {
+        "id": 2,
+        "x0": 778,
+        "x1": 958
+      },
+      "sites": [
+        {
+          "material": 3,
+          "range": [
+            870,
+            1196
+          ],
+          "dominant_form": "basin",
+          "cells_added": 1694
+        },
+        {
+          "material": 24,
+          "range": [
+            1712,
+            1932
+          ],
+          "dominant_form": "basin",
+          "cells_added": 1005
+        },
+        {
+          "material": 2,
+          "range": [
+            160,
+            420
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 4436
+        },
+        {
+          "material": 2,
+          "range": [
+            514,
+            854
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 6136
+        },
+        {
+          "material": 2,
+          "range": [
+            1108,
+            1460
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 5841
+        },
+        {
+          "material": 2,
+          "range": [
+            1518,
+            1806
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 4493
+        }
+      ],
+      "inventory": {
+        "2": 20906,
+        "3": 1694,
+        "24": 1005
+      }
+    },
+    {
+      "label": "fl2-05-desert-ramp",
+      "title": "Desert Ramp",
+      "description": "Ochre gives way to hard tilted stone.",
+      "world_x": [
+        8192,
+        10239
+      ],
+      "spawn": [
+        74,
+        619
+      ],
+      "materials": {
+        "background": {
+          "rectangles": 6711,
+          "sha256_material_le16": "7b69788da8ee8729dcb0684ebfe7f444776222705a42934883793f2e46b954ad"
+        },
+        "effects": {
+          "rectangles": 326,
+          "sha256_material_le16": "920c913ba434db26d80c6c7815ba76e34b14759b9e99e5643dc839aad23c4acb"
+        },
+        "scripted": {
+          "rectangles": 9146,
+          "sha256_material_le16": "1cab04ef5c7c0bc981bff3b78e0e2fae54117fbaa38a073453d50b99f56a90d4"
+        },
+        "play": {
+          "rectangles": 18020,
+          "sha256_material_le16": "481533667b47a88439f1816d1be3285454f27e23b40ca0c50b5a0d4458104606"
+        }
+      },
+      "catch": {
+        "id": 2,
+        "x0": 1078,
+        "x1": 1275
+      },
+      "sites": [
+        {
+          "material": 24,
+          "range": [
+            924,
+            1290
+          ],
+          "dominant_form": "basin",
+          "cells_added": 5968
+        },
+        {
+          "material": 3,
+          "range": [
+            1568,
+            1852
+          ],
+          "dominant_form": "slope seep",
+          "cells_added": 4150
+        },
+        {
+          "material": 2,
+          "range": [
+            222,
+            572
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 7100
+        },
+        {
+          "material": 2,
+          "range": [
+            788,
+            1076
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 5195
+        },
+        {
+          "material": 2,
+          "range": [
+            1278,
+            1602
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 6958
+        },
+        {
+          "material": 2,
+          "range": [
+            1767,
+            1965
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 2166
+        }
+      ],
+      "inventory": {
+        "2": 21419,
+        "3": 4150,
+        "24": 5968
+      }
+    },
+    {
+      "label": "fl2-06-granite-cord",
+      "title": "Granite Cord",
+      "description": "Exposed roots of the uplift.",
+      "world_x": [
+        10240,
+        12287
+      ],
+      "spawn": [
+        74,
+        479
+      ],
+      "materials": {
+        "background": {
+          "rectangles": 12712,
+          "sha256_material_le16": "381185ccf8aa287bb804e0b024fa198a4efe10af9df95a69eeddd77d14fd2871"
+        },
+        "effects": {
+          "rectangles": 3971,
+          "sha256_material_le16": "710c89896381191e8da5fca93e15cfc5cae1792aa24119c73868c38a58669461"
+        },
+        "scripted": {
+          "rectangles": 19163,
+          "sha256_material_le16": "9e36d5c9d39a4f5041b2fe89d44d3be779558d9d3eb9f319bfd0b0ef0d0405ea"
+        },
+        "play": {
+          "rectangles": 19537,
+          "sha256_material_le16": "61536e76a976c40450ab580bd6ee63a406d8cbb86e3466ed3328c9ffb339bd07"
+        }
+      },
+      "catch": {
+        "id": 2,
+        "x0": 890,
+        "x1": 1009
+      },
+      "sites": [
+        {
+          "material": 3,
+          "range": [
+            875,
+            1195
+          ],
+          "dominant_form": "basin",
+          "cells_added": 4043
+        },
+        {
+          "material": 24,
+          "range": [
+            469,
+            679
+          ],
+          "dominant_form": "slope seep",
+          "cells_added": 3070
+        },
+        {
+          "material": 2,
+          "range": [
+            390,
+            700
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 2717
+        },
+        {
+          "material": 2,
+          "range": [
+            759,
+            1041
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 4601
+        },
+        {
+          "material": 2,
+          "range": [
+            1340,
+            1618
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 6231
+        }
+      ],
+      "inventory": {
+        "2": 13549,
+        "3": 4043,
+        "7": 378,
+        "11": 341,
+        "24": 3070
+      }
+    },
+    {
+      "label": "fl2-07-crown-saddle",
+      "title": "Crown Saddle",
+      "description": "An airy saddle crosses the highest ridges.",
+      "world_x": [
+        12288,
+        14335
+      ],
+      "spawn": [
+        74,
+        448
+      ],
+      "materials": {
+        "background": {
+          "rectangles": 10684,
+          "sha256_material_le16": "4767117594adf6cb6c40955d983629a1fd2ca8aa63f02c721fb38b49161173ba"
+        },
+        "effects": {
+          "rectangles": 2684,
+          "sha256_material_le16": "627680e524457f6953c496e3f2a68efd6663dc65c9033009f8f38d741c71680a"
+        },
+        "scripted": {
+          "rectangles": 17957,
+          "sha256_material_le16": "ca17d6e11e76410654ef052dbc37df9b912e6f23ed573634afa5ca4eb953234b"
+        },
+        "play": {
+          "rectangles": 19145,
+          "sha256_material_le16": "0176e4cf67355b1806ed4f31e348448e85915b36e5727051a52ed059ea64a281"
+        }
+      },
+      "catch": {
+        "id": 2,
+        "x0": 1166,
+        "x1": 1252
+      },
+      "sites": [
+        {
+          "material": 3,
+          "range": [
+            218,
+            484
+          ],
+          "dominant_form": "slope seep",
+          "cells_added": 3886
+        },
+        {
+          "material": 3,
+          "range": [
+            1250,
+            1530
+          ],
+          "dominant_form": "basin",
+          "cells_added": 1577
+        },
+        {
+          "material": 2,
+          "range": [
+            264,
+            544
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 2450
+        },
+        {
+          "material": 2,
+          "range": [
+            802,
+            1060
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 4941
+        },
+        {
+          "material": 2,
+          "range": [
+            1505,
+            1779
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 4365
+        }
+      ],
+      "inventory": {
+        "2": 11756,
+        "3": 5463,
+        "7": 134,
+        "11": 130
+      }
+    },
+    {
+      "label": "fl2-08-ash-fall",
+      "title": "Ash Fall",
+      "description": "The lee of the mountain drops into an ash apron.",
+      "world_x": [
+        14336,
+        16383
+      ],
+      "spawn": [
+        74,
+        410
+      ],
+      "materials": {
+        "background": {
+          "rectangles": 11733,
+          "sha256_material_le16": "f621e0da527f62c605d3ec4c9ac0652f9671ac40870066abe84a1eaaaa376bab"
+        },
+        "effects": {
+          "rectangles": 4588,
+          "sha256_material_le16": "950560a512eacef963d53fe0adbd5cc78f294ad1a0ff4cf45459904a52d2cc3b"
+        },
+        "scripted": {
+          "rectangles": 18621,
+          "sha256_material_le16": "a88b0c1f6256041373edd2a8d50dc8b7818dda711e3096d2fc2fc4ab9a236197"
+        },
+        "play": {
+          "rectangles": 15453,
+          "sha256_material_le16": "2eb2cfff4f57dfa60b28a464070564a12d85bbcaedb30a13a36e76a3b9e3971d"
+        }
+      },
+      "catch": {
+        "id": 2,
+        "x0": 704,
+        "x1": 994
+      },
+      "sites": [
+        {
+          "material": 3,
+          "range": [
+            725,
+            1125
+          ],
+          "dominant_form": "basin",
+          "cells_added": 1848
+        },
+        {
+          "material": 3,
+          "range": [
+            1583,
+            1897
+          ],
+          "dominant_form": "slope seep",
+          "cells_added": 4584
+        },
+        {
+          "material": 14,
+          "range": [
+            160,
+            541
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 8671
+        },
+        {
+          "material": 2,
+          "range": [
+            937,
+            1283
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 6728
+        },
+        {
+          "material": 2,
+          "range": [
+            1468,
+            1860
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 4900
+        }
+      ],
+      "inventory": {
+        "2": 11628,
+        "3": 6432,
+        "14": 8671
+      }
+    },
+    {
+      "label": "fl2-09-mount-doom",
+      "title": "Mount Doom",
+      "description": "The dark crater rim divides upflow from shadow.",
+      "world_x": [
+        16384,
+        18431
+      ],
+      "spawn": [
+        74,
+        616
+      ],
+      "materials": {
+        "background": {
+          "rectangles": 2198,
+          "sha256_material_le16": "1992cdd7bd722d0bc00a17057655b4edd31e52e47c95995133962f7274c63d2b"
+        },
+        "effects": {
+          "rectangles": 679,
+          "sha256_material_le16": "07a1ed05d66513d8fa8bf02055a2c581e65bdf52e95ad807bd518a5a595eccc0"
+        },
+        "scripted": {
+          "rectangles": 4156,
+          "sha256_material_le16": "baa10f2452c143c2ddaaf8093841baa4a8ecf24c303ab7b8a60fe84ac5eee1c6"
+        },
+        "play": {
+          "rectangles": 22672,
+          "sha256_material_le16": "f9e9b3e4e519b9095ddb1dc844a29dca6669257faca0333cd1c1334d7d28f940"
+        }
+      },
+      "catch": {
+        "id": 2,
+        "x0": 1251,
+        "x1": 1416
+      },
+      "sites": [
+        {
+          "material": 3,
+          "range": [
+            138,
+            358
+          ],
+          "dominant_form": "slope seep",
+          "cells_added": 3216
+        },
+        {
+          "material": 8,
+          "range": [
+            1378,
+            1772
+          ],
+          "dominant_form": "basin",
+          "cells_added": 1601
+        },
+        {
+          "material": 2,
+          "range": [
+            341,
+            609
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 4298
+        },
+        {
+          "material": 2,
+          "range": [
+            834,
+            1134
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 6695
+        },
+        {
+          "material": 2,
+          "range": [
+            1138,
+            1486
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 6942
+        }
+      ],
+      "inventory": {
+        "2": 17935,
+        "3": 3216,
+        "8": 1601
+      }
+    },
+    {
+      "label": "fl2-10-glass-caldera",
+      "title": "Glass Caldera",
+      "description": "A cracked floor holds molten rock in a low basin.",
+      "world_x": [
+        18432,
+        20479
+      ],
+      "spawn": [
+        74,
+        604
+      ],
+      "materials": {
+        "background": {
+          "rectangles": 2071,
+          "sha256_material_le16": "2673a4e0c242e023f01d851d05fbe6f336acb6add3131b0be3415f3cafcf0903"
+        },
+        "effects": {
+          "rectangles": 296,
+          "sha256_material_le16": "b1227bbe72650c21197dac0e3a6ad3f6d5b1e9c0ec655c1afee1fd0a35ee6cf6"
+        },
+        "scripted": {
+          "rectangles": 8803,
+          "sha256_material_le16": "f9a31c7d3d29d52cbc6b2e3378a2d985123b3965fda1b9805c5d612ba1f8ab8e"
+        },
+        "play": {
+          "rectangles": 14971,
+          "sha256_material_le16": "cd7c2e7c42ee73d6eb3287e42edef4fa8a26a1b236733f423caafa0dddbf99e7"
+        }
+      },
+      "catch": {
+        "id": 8,
+        "x0": 1014,
+        "x1": 1350
+      },
+      "sites": [
+        {
+          "material": 8,
+          "range": [
+            666,
+            1186
+          ],
+          "dominant_form": "basin",
+          "cells_added": 848
+        },
+        {
+          "material": 8,
+          "range": [
+            1632,
+            1884
+          ],
+          "dominant_form": "slope seep",
+          "cells_added": 3680
+        },
+        {
+          "material": 2,
+          "range": [
+            219,
+            553
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 6054
+        },
+        {
+          "material": 2,
+          "range": [
+            1302,
+            1658
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 7966
+        },
+        {
+          "material": 2,
+          "range": [
+            1802,
+            2008
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 2200
+        }
+      ],
+      "inventory": {
+        "2": 16220,
+        "8": 4528
+      }
+    },
+    {
+      "label": "fl2-11-deep-dive-pool",
+      "title": "Deep Dive Pool",
+      "description": "Real water at a low cold sink; descend and skim the air pocket.",
+      "world_x": [
+        20480,
+        22527
+      ],
+      "spawn": [
+        74,
+        711
+      ],
+      "materials": {
+        "background": {
+          "rectangles": 5731,
+          "sha256_material_le16": "5848967e85823e22ff314b79a1092b715de3810fb6902691d1591b8d94fd7ff7"
+        },
+        "effects": {
+          "rectangles": 161,
+          "sha256_material_le16": "1c0d17738c2d141430ee39b21ef4980e015741f0017c93f2a1839f8528e7fc9a"
+        },
+        "scripted": {
+          "rectangles": 2526,
+          "sha256_material_le16": "225b4d18da1530a920733929065589a2e7238f30a5a43a3799b94ba04a977540"
+        },
+        "play": {
+          "rectangles": 18051,
+          "sha256_material_le16": "1c6a4e88460e66c0a6c65b56460abc89a4d347a661561cb4cd436666d2fd6062"
+        }
+      },
+      "catch": {
+        "id": 3,
+        "x0": 1068,
+        "x1": 1725
+      },
+      "sites": [
+        {
+          "material": 3,
+          "range": [
+            236,
+            480
+          ],
+          "dominant_form": "slope seep",
+          "cells_added": 3562
+        },
+        {
+          "material": 3,
+          "range": [
+            975,
+            1904
+          ],
+          "dominant_form": "basin",
+          "cells_added": 123136
+        },
+        {
+          "material": 2,
+          "range": [
+            160,
+            443
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 2834
+        },
+        {
+          "material": 2,
+          "range": [
+            465,
+            733
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 5685
+        },
+        {
+          "material": 2,
+          "range": [
+            1983,
+            2014
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 421
+        }
+      ],
+      "inventory": {
+        "2": 8940,
+        "3": 126698,
+        "7": 373,
+        "11": 519,
+        "88": 14
+      }
+    },
+    {
+      "label": "fl2-12-brine-mouth",
+      "title": "Brine Mouth",
+      "description": "The first crystal roof over a clear traversable pocket.",
+      "world_x": [
+        22528,
+        24575
+      ],
+      "spawn": [
+        74,
+        640
+      ],
+      "materials": {
+        "background": {
+          "rectangles": 16270,
+          "sha256_material_le16": "596d9ef6c5676f06b1378c6d99d609501e82a3b4ca4d766e602669d3cbcea414"
+        },
+        "effects": {
+          "rectangles": 645,
+          "sha256_material_le16": "2e1a881cfd70b6e26ec24ae3098c23508a9539d6565595b4a4918ffc2ed109ce"
+        },
+        "scripted": {
+          "rectangles": 1055,
+          "sha256_material_le16": "7b8e6450e05f11920aedc2ac0fc918106aa9de72658bbbcf1f94fe03010bddae"
+        },
+        "play": {
+          "rectangles": 23507,
+          "sha256_material_le16": "0eb7c3c83423b5fde20ae24ee3261c8fe2c0d0ea8a5a7108118c1910df8b55bf"
+        }
+      },
+      "catch": {
+        "id": 24,
+        "x0": 560,
+        "x1": 871
+      },
+      "sites": [
+        {
+          "material": 24,
+          "range": [
+            355,
+            935
+          ],
+          "dominant_form": "basin",
+          "cells_added": 16890
+        },
+        {
+          "material": 3,
+          "range": [
+            1438,
+            1598
+          ],
+          "dominant_form": "slope seep",
+          "cells_added": 2314
+        },
+        {
+          "material": 3,
+          "range": [
+            1627,
+            1757
+          ],
+          "dominant_form": "slope seep",
+          "cells_added": 1896
+        },
+        {
+          "material": 2,
+          "range": [
+            160,
+            430
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 4303
+        },
+        {
+          "material": 2,
+          "range": [
+            979,
+            1309
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 6200
+        },
+        {
+          "material": 2,
+          "range": [
+            1644,
+            1916
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 4528
+        }
+      ],
+      "inventory": {
+        "2": 15031,
+        "3": 4210,
+        "24": 16890
+      }
+    },
+    {
+      "label": "fl2-13-violet-comb",
+      "title": "Violet Comb",
+      "description": "The rock roof bends as deeper facets diverge.",
+      "world_x": [
+        24576,
+        26623
+      ],
+      "spawn": [
+        74,
+        655
+      ],
+      "materials": {
+        "background": {
+          "rectangles": 18094,
+          "sha256_material_le16": "1d8dc22dbd93353793d1f9a0de5ce593f21309bc3ed93ad0167e7db3ad8b1fca"
+        },
+        "effects": {
+          "rectangles": 572,
+          "sha256_material_le16": "d6712f72edce9006f1b0caa5b373fbc6cd80bd339b34fd4f3b01bfc70c7a8c47"
+        },
+        "scripted": {
+          "rectangles": 4204,
+          "sha256_material_le16": "cf74c37cc697e239ba9345b43b3f5080deb7b49bcbe92617d60deea31c8c5a30"
+        },
+        "play": {
+          "rectangles": 29253,
+          "sha256_material_le16": "ec4bd28db7b9c3017921914b6eaa5ac86e1c1e830c3ebdbf023a5a52ebff236c"
+        }
+      },
+      "catch": {
+        "id": 3,
+        "x0": 1045,
+        "x1": 1288
+      },
+      "sites": [
+        {
+          "material": 3,
+          "range": [
+            842,
+            1378
+          ],
+          "dominant_form": "basin",
+          "cells_added": 351
+        },
+        {
+          "material": 24,
+          "range": [
+            207,
+            497
+          ],
+          "dominant_form": "slope seep",
+          "cells_added": 4225
+        },
+        {
+          "material": 2,
+          "range": [
+            242,
+            522
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 1858
+        },
+        {
+          "material": 2,
+          "range": [
+            763,
+            1029
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 6586
+        },
+        {
+          "material": 2,
+          "range": [
+            1315,
+            1625
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 7515
+        }
+      ],
+      "inventory": {
+        "2": 15959,
+        "3": 351,
+        "24": 4225
+      }
+    },
+    {
+      "label": "fl2-14-white-fissure",
+      "title": "White Fissure",
+      "description": "Pale mineral channels climb back to daylight.",
+      "world_x": [
+        26624,
+        28671
+      ],
+      "spawn": [
+        74,
+        540
+      ],
+      "materials": {
+        "background": {
+          "rectangles": 19059,
+          "sha256_material_le16": "d410f78139290f34a2a4621b64c0c8a9c609c5f6ebc0124719d79d47beb8cd28"
+        },
+        "effects": {
+          "rectangles": 1031,
+          "sha256_material_le16": "dc645f29cf4f77b4ef0a0a68f9f5872628eeb949c333e2dd8e0c135a198ac882"
+        },
+        "scripted": {
+          "rectangles": 1621,
+          "sha256_material_le16": "8fe967822376301d56d0e074d0e461f580af6002d3a5f855c591d67dd7942748"
+        },
+        "play": {
+          "rectangles": 25042,
+          "sha256_material_le16": "6ed3d24512c64d75ea1989243e9d29545804661957426557a7f6fafc96ffc2de"
+        }
+      },
+      "catch": {
+        "id": 24,
+        "x0": 814,
+        "x1": 1024
+      },
+      "sites": [
+        {
+          "material": 24,
+          "range": [
+            222,
+            508
+          ],
+          "dominant_form": "slope seep",
+          "cells_added": 4155
+        },
+        {
+          "material": 3,
+          "range": [
+            1265,
+            1585
+          ],
+          "dominant_form": "basin",
+          "cells_added": 507
+        },
+        {
+          "material": 2,
+          "range": [
+            160,
+            372
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 1609
+        },
+        {
+          "material": 2,
+          "range": [
+            672,
+            1036
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 7098
+        },
+        {
+          "material": 2,
+          "range": [
+            1532,
+            1830
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 6264
+        }
+      ],
+      "inventory": {
+        "2": 14971,
+        "3": 507,
+        "24": 4155
+      }
+    },
+    {
+      "label": "fl2-15-chalk-strand",
+      "title": "Chalk Strand",
+      "description": "Bluffs crumble into salt and the rising beach.",
+      "world_x": [
+        28672,
+        30719
+      ],
+      "spawn": [
+        74,
+        418
+      ],
+      "materials": {
+        "background": {
+          "rectangles": 8623,
+          "sha256_material_le16": "d62244aee289c361a95311f828d081efa66497dab57442d2f3eae1e6746f4ab8"
+        },
+        "effects": {
+          "rectangles": 192,
+          "sha256_material_le16": "2cba9f48d7f75ceb06a509b7bb857e7d3143f019d147a31784a1fbba4ec793ab"
+        },
+        "scripted": {
+          "rectangles": 14470,
+          "sha256_material_le16": "babc26afa92cdc3ba3f88349fa2c49fb7ec44165a8074cb1cd8840a7f05bbf04"
+        },
+        "play": {
+          "rectangles": 17131,
+          "sha256_material_le16": "6d276181c238f019b64ac71e9806d4d9336fbbb78fb11b4fe08a94027f5b90b2"
+        }
+      },
+      "catch": {
+        "id": 2,
+        "x0": 1600,
+        "x1": 1858
+      },
+      "sites": [
+        {
+          "material": 3,
+          "range": [
+            753,
+            1005
+          ],
+          "dominant_form": "slope seep",
+          "cells_added": 3680
+        },
+        {
+          "material": 24,
+          "range": [
+            138,
+            331
+          ],
+          "dominant_form": "slope seep",
+          "cells_added": 2562
+        },
+        {
+          "material": 2,
+          "range": [
+            204,
+            596
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 6882
+        },
+        {
+          "material": 2,
+          "range": [
+            1079,
+            1355
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 6573
+        },
+        {
+          "material": 2,
+          "range": [
+            1511,
+            1891
+          ],
+          "dominant_form": "rooted scree / dune",
+          "cells_added": 8421
+        }
+      ],
+      "inventory": {
+        "2": 21876,
+        "3": 11858,
+        "7": 890,
+        "11": 1266,
+        "24": 2562,
+        "82": 13,
+        "83": 208,
+        "88": 30
+      }
+    },
+    {
+      "label": "fl2-16-open-sea",
+      "title": "Open Sea",
+      "description": "The land falls away to a quiet broad ocean.",
+      "world_x": [
+        30720,
+        32767
+      ],
+      "spawn": [
+        74,
+        630
+      ],
+      "materials": {
+        "background": {
+          "rectangles": 4680,
+          "sha256_material_le16": "78ce3c7e8bdad42bd8a669f5058006dc880a392f02b138c26e5839cf0249e62a"
+        },
+        "effects": {
+          "rectangles": 830,
+          "sha256_material_le16": "054a99616c449c4f6e042b5a0e382564721e9c8fe64be72d8929a0e0eaaa71ec"
+        },
+        "scripted": {
+          "rectangles": 3474,
+          "sha256_material_le16": "fc719afafc758fccfad3760d14c79d026d03eeb9ab34d580ed02af96f99fdcc4"
+        },
+        "play": {
+          "rectangles": 10706,
+          "sha256_material_le16": "2835a6760f52314ca5e6370e81e4a7ef6dcf77d6d235e0ba38af2a5c0949a993"
+        }
+      },
+      "catch": {
+        "id": 3,
+        "x0": 0,
+        "x1": 2047
+      },
+      "sites": [
+        {
+          "material": 2,
+          "range": [
+            294,
+            734
+          ],
+          "dominant_form": "submerged mobile banks",
+          "cells_added": 2369
+        },
+        {
+          "material": 2,
+          "range": [
+            1140,
+            1600
+          ],
+          "dominant_form": "submerged mobile banks",
+          "cells_added": 2660
+        }
+      ],
+      "inventory": {
+        "2": 3667,
+        "3": 447316
+      }
+    }
+  ],
+  "seams": [
+    {
+      "x": 2048,
+      "floor_jump": 0.26,
+      "plane_edge_pair_sha256": {
+        "background": "816223f766ed542f4cc8331eb49883f442192a15e8f0e888d8dda41621d98af9",
+        "effects": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+        "scripted": "074a004bfcc0f38d978d87795d88e5e098e1686aa2881b198be4f464fa86e683",
+        "play": "6579134d4fc2ade875c3e7c9f0d8dc5e5195d2325fcd988e7d3dd23978b2d49d"
+      }
+    },
+    {
+      "x": 4096,
+      "floor_jump": -0.18,
+      "plane_edge_pair_sha256": {
+        "background": "f56dffc650206536f8b5afff35f81995d683644a7d9234d5f8875609383665cf",
+        "effects": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+        "scripted": "130fad9ffa4b5744dc907e79e0ceea3a27d82c70e070b4756dad1b3ec50ff25a",
+        "play": "f988d822ea6dcf1ef20e8b0e5c3d2b68ef132d8817b5de8760c511226412e4b9"
+      }
+    },
+    {
+      "x": 6144,
+      "floor_jump": -0.07,
+      "plane_edge_pair_sha256": {
+        "background": "1023de4206f28fd69e7160da92629870bf1e9b3dd8c59ec573a93e45275efd77",
+        "effects": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+        "scripted": "754857b3b7405f95527f13b41cecfea4575f3e326ff25bf6c5ca58699187a3fd",
+        "play": "1c9a3fbe3cf67bfb22eb8324f1087fdb309030c6dfb7b0dbdfa590cc9522e8c9"
+      }
+    },
+    {
+      "x": 8192,
+      "floor_jump": -0.26,
+      "plane_edge_pair_sha256": {
+        "background": "390682c28843303f397c831f1aaf7d0efe2d2cf4bb2e8564c98a904f5983e8ab",
+        "effects": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+        "scripted": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+        "play": "73a9ac2d2fefa0d98094f3889c280829cead296ca906652dc35810c9e8c6bab6"
+      }
+    },
+    {
+      "x": 10240,
+      "floor_jump": -0.65,
+      "plane_edge_pair_sha256": {
+        "background": "35d70c698426392fe7b55c8d7ceac6e70659a1822cd2a635fcaf31c6a0147042",
+        "effects": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+        "scripted": "02c9cc178e14acef08442834fcee93651892cf6d04aaef9a32528eb254b55297",
+        "play": "280bc5a4af771c98c641caacf4741e9219ab9e556479bfa722d658bffecc58a8"
+      }
+    },
+    {
+      "x": 12288,
+      "floor_jump": 0.32,
+      "plane_edge_pair_sha256": {
+        "background": "52f84deddba39f31af28c5080c67ce8fa510e206d6e6da66bfa1c3cb3c8df1cd",
+        "effects": "fd51894b108d9db122a8de0683cb6c703a7c296d61189cf7355d7c459725c734",
+        "scripted": "3e3860a2d0c151c6a259989cee82f5ab607b144fe8db733610073d77caea55b4",
+        "play": "087aaa81b505a768e89a1f484100e356fc43c6edf9a043a7ef9f998310846344"
+      }
+    },
+    {
+      "x": 14336,
+      "floor_jump": 0.37,
+      "plane_edge_pair_sha256": {
+        "background": "858da196cec411cb4b97abcb81f86c2a306a66d10833b814ec1fccdc962124ac",
+        "effects": "7ba6392cf90fd20e21f06891b95a6f309e59114acdcf826e76afa1282813783b",
+        "scripted": "952577803bade881bda45ed8b9f06bcd7f3fccb0b1ab8a7475b780cd1e56173a",
+        "play": "424ad94286c001a4cd3d191e396247a2276d7a4e73eb79cb84b47448e40610ed"
+      }
+    },
+    {
+      "x": 16384,
+      "floor_jump": -0.32,
+      "plane_edge_pair_sha256": {
+        "background": "21eecbc6ace97fd19b3d649285958b03a6251d9609f42b4170a1453eef739cfb",
+        "effects": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+        "scripted": "8c919abb2118b07ded5b760629b5a94b7f2535f928e893960c1061101f2b9d82",
+        "play": "9cbd769857a481a901398d6fa9162b51eefc91a3293fac2a36a8ffc35ef516a6"
+      }
+    },
+    {
+      "x": 18432,
+      "floor_jump": 0.08,
+      "plane_edge_pair_sha256": {
+        "background": "5a9c864fe9aa6cf7f5dc872d1595ecf7f8a85970db3d605093c3cda586c55c83",
+        "effects": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+        "scripted": "fbeaaaa65c04b95c4f870e3df536654ef1c55cb710a49a72391b5ca73db71007",
+        "play": "fd4476b0abb7951d2a6b8841c99af04b8dfdf611a4457f521a9eecfaa118461b"
+      }
+    },
+    {
+      "x": 20480,
+      "floor_jump": 0.78,
+      "plane_edge_pair_sha256": {
+        "background": "d2123d3eb2246aafa8afd855918b51c5e16eb1c89756bfef85e980d1dd85383a",
+        "effects": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+        "scripted": "b7809b5631344a8c37244ed3a16c8552d7fa5adb9ef68def2356ec9723940f6b",
+        "play": "8c071c988adb9ae26ca7da98598d6faeb6e9f227d0c8392de924e75e6e60f970"
+      }
+    },
+    {
+      "x": 22528,
+      "floor_jump": 0.72,
+      "plane_edge_pair_sha256": {
+        "background": "44d3c8f5a7afb05233c70e22c9a55a0fd811666e5fe1f78538381f4794ade816",
+        "effects": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+        "scripted": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+        "play": "f74a8d7e18ccd9a3b2d1e192bae9a14c16ad9c9300e18718bcb6e18847f63dc5"
+      }
+    },
+    {
+      "x": 24576,
+      "floor_jump": -0.04,
+      "plane_edge_pair_sha256": {
+        "background": "1b285d52382bb59a0c963a2eb4a832abb894542f031b22c95e0bbfec088e3bbf",
+        "effects": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+        "scripted": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+        "play": "eea839fcbfbd2d9440a5ac38f355ccb01a6af83b5a13c67e722c47a6d70c7dd2"
+      }
+    },
+    {
+      "x": 26624,
+      "floor_jump": 0.1,
+      "plane_edge_pair_sha256": {
+        "background": "8d1357827b8191f9fbd7ddb3e33fa4231e3303f4191b74217227f905a6900239",
+        "effects": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+        "scripted": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+        "play": "f6327f3dc8f61c98c088a20aa4fe534265126b875b3faa5190512ad1ffdfe84a"
+      }
+    },
+    {
+      "x": 28672,
+      "floor_jump": -0.04,
+      "plane_edge_pair_sha256": {
+        "background": "32ecc490f7b01f2b82191a1ea7a7e7d29c579cbf74f5ea27f2733bfbc2ed5f0c",
+        "effects": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+        "scripted": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+        "play": "9dd4653dbf745a4d691abd20465d98cef516705962fb26596a5c7f0d722a9edf"
+      }
+    },
+    {
+      "x": 30720,
+      "floor_jump": 0.2,
+      "plane_edge_pair_sha256": {
+        "background": "3399802379eba86e7e32cea45690b293720fdadbe93c9de6facfbb04e21a63ce",
+        "effects": "dffa9d5de42381aabe688275747170291c7a9335561353bdbdcecf3dd349f8e4",
+        "scripted": "ad6d7376ace72f8d421c337e327a29f340054b7c3a232d8fd6c854a3fc0ec90a",
+        "play": "1c5be85bb147c05ba29d2ecb77ae1d2ee192eef9c318612f741a0e1aa91b7b62"
+      }
+    }
+  ]
+}

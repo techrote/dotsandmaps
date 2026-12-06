@@ -1,0 +1,711 @@
+{
+  "created": 16,
+  "reopened": 16,
+  "native_flights_passed": 16,
+  "total_reached": 128,
+  "rows": [
+    {
+      "label": "fl2-01-willow-country",
+      "save_sha256": "56abce5ca62632bc30fae0dcee4b274449e6adcfe180159b7ac6c15ac8f912c8",
+      "receipt_dir": "final",
+      "created": true,
+      "reopened": true,
+      "goals": 8,
+      "reached": 8,
+      "passed": true,
+      "active_material_change_event_count": 14006,
+      "play_matter": {
+        "11": {
+          "after": 8166,
+          "before": 4003,
+          "center_y_after": 648.538819495469,
+          "center_y_before": 649.165126155384,
+          "changed": 4163
+        },
+        "2": {
+          "after": 5892,
+          "before": 5892,
+          "center_y_after": 663.634589273591,
+          "center_y_before": 658.733367277665,
+          "changed": 3578
+        },
+        "3": {
+          "after": 16200,
+          "before": 15494,
+          "center_y_after": 708.979197530864,
+          "center_y_before": 698.359752162127,
+          "changed": 10428
+        },
+        "7": {
+          "after": 1070,
+          "before": 1070,
+          "center_y_after": 656.724299065421,
+          "center_y_before": 656.724299065421,
+          "changed": 0
+        },
+        "82": {
+          "after": 57,
+          "before": 57,
+          "center_y_after": 685.491228070175,
+          "center_y_before": 685.491228070175,
+          "changed": 0
+        },
+        "83": {
+          "after": 997,
+          "before": 997,
+          "center_y_after": 677.092276830492,
+          "center_y_before": 677.092276830492,
+          "changed": 0
+        },
+        "88": {
+          "after": 73,
+          "before": 73,
+          "center_y_after": 661.232876712329,
+          "center_y_before": 661.232876712329,
+          "changed": 0
+        }
+      },
+      "observed_playthrough_wall_ms_in_shared_linux_host": 117081,
+      "capture_checks_passed": true
+    },
+    {
+      "label": "fl2-02-bracken-shoulder",
+      "save_sha256": "773dce42a9dc546b8ab14d51f348e65e40594b277452569e667400dbc98dab6b",
+      "receipt_dir": "final",
+      "created": true,
+      "reopened": true,
+      "goals": 8,
+      "reached": 8,
+      "passed": true,
+      "active_material_change_event_count": 15661,
+      "play_matter": {
+        "11": {
+          "after": 3560,
+          "before": 1373,
+          "center_y_after": 674.914325842697,
+          "center_y_before": 672.713037144938,
+          "changed": 2187
+        },
+        "2": {
+          "after": 13204,
+          "before": 13204,
+          "center_y_after": 729.132838533778,
+          "center_y_before": 725.443729172978,
+          "changed": 3514
+        },
+        "3": {
+          "after": 25661,
+          "before": 24826,
+          "center_y_after": 782.946650559214,
+          "center_y_before": 772.534117457504,
+          "changed": 12147
+        },
+        "7": {
+          "after": 655,
+          "before": 655,
+          "center_y_after": 689.352671755725,
+          "center_y_before": 689.352671755725,
+          "changed": 0
+        },
+        "82": {
+          "after": 12,
+          "before": 12,
+          "center_y_after": 721.25,
+          "center_y_before": 721.25,
+          "changed": 0
+        },
+        "83": {
+          "after": 343,
+          "before": 343,
+          "center_y_after": 695.36443148688,
+          "center_y_before": 695.36443148688,
+          "changed": 0
+        },
+        "88": {
+          "after": 18,
+          "before": 18,
+          "center_y_after": 675.055555555556,
+          "center_y_before": 675.055555555556,
+          "changed": 0
+        }
+      },
+      "observed_playthrough_wall_ms_in_shared_linux_host": 118760,
+      "capture_checks_passed": false
+    },
+    {
+      "label": "fl2-03-red-sand-fans",
+      "save_sha256": "82f7e68c9dec65cbf4d0027d72f394b369e14008ba55ee6e77f4d00d93e97e18",
+      "receipt_dir": "final",
+      "created": true,
+      "reopened": true,
+      "goals": 8,
+      "reached": 8,
+      "passed": true,
+      "active_material_change_event_count": 6125,
+      "play_matter": {
+        "11": {
+          "after": 230,
+          "before": 55,
+          "center_y_after": 681.073913043478,
+          "center_y_before": 682.127272727273,
+          "changed": 175
+        },
+        "2": {
+          "after": 26532,
+          "before": 26532,
+          "center_y_after": 723.767865219358,
+          "center_y_before": 723.208955223881,
+          "changed": 1994
+        },
+        "24": {
+          "after": 3626,
+          "before": 3626,
+          "center_y_after": 820.515168229454,
+          "center_y_before": 813.580805295091,
+          "changed": 3146
+        },
+        "3": {
+          "after": 5254,
+          "before": 5023,
+          "center_y_after": 791.514084507042,
+          "center_y_before": 792.495918773641,
+          "changed": 985
+        },
+        "7": {
+          "after": 99,
+          "before": 99,
+          "center_y_after": 688.121212121212,
+          "center_y_before": 688.121212121212,
+          "changed": 0
+        }
+      },
+      "observed_playthrough_wall_ms_in_shared_linux_host": 97214,
+      "capture_checks_passed": false
+    },
+    {
+      "label": "fl2-04-shale-slot",
+      "save_sha256": "048764aee541f123ef5bf4d341992cbe7e5183585e20e979b11e10649975ee5d",
+      "receipt_dir": "ship",
+      "created": true,
+      "reopened": true,
+      "goals": 8,
+      "reached": 8,
+      "passed": true,
+      "active_material_change_event_count": 2749,
+      "play_matter": {
+        "2": {
+          "after": 20906,
+          "before": 20906,
+          "center_y_after": 688.893140725151,
+          "center_y_before": 687.589495838515,
+          "changed": 1864
+        },
+        "24": {
+          "after": 1005,
+          "before": 1005,
+          "center_y_after": 755.192039800995,
+          "center_y_before": 756.460696517413,
+          "changed": 604
+        },
+        "3": {
+          "after": 1821,
+          "before": 1694,
+          "center_y_after": 782.331136738056,
+          "center_y_before": 783.175914994097,
+          "changed": 281
+        }
+      },
+      "observed_playthrough_wall_ms_in_shared_linux_host": 94881,
+      "capture_checks_passed": true
+    },
+    {
+      "label": "fl2-05-desert-ramp",
+      "save_sha256": "a00068b7c2c3c94baf2e36f6e4101d2407855bd98f3d3f9afb9b49303dc642e6",
+      "receipt_dir": "final",
+      "created": true,
+      "reopened": true,
+      "goals": 8,
+      "reached": 8,
+      "passed": true,
+      "active_material_change_event_count": 11012,
+      "play_matter": {
+        "2": {
+          "after": 21419,
+          "before": 21419,
+          "center_y_after": 673.753956767356,
+          "center_y_before": 672.722676128671,
+          "changed": 1884
+        },
+        "24": {
+          "after": 5968,
+          "before": 5968,
+          "center_y_after": 784.802949061662,
+          "center_y_before": 785.180127345845,
+          "changed": 1474
+        },
+        "3": {
+          "after": 4796,
+          "before": 4150,
+          "center_y_after": 710.507297748123,
+          "center_y_before": 618.097590361446,
+          "changed": 7654
+        }
+      },
+      "observed_playthrough_wall_ms_in_shared_linux_host": 109379,
+      "capture_checks_passed": false
+    },
+    {
+      "label": "fl2-06-granite-cord",
+      "save_sha256": "92f901817606e5788e955db3e58f62bf66d554ce1354e5c7666b2d631e567243",
+      "receipt_dir": "final",
+      "created": true,
+      "reopened": true,
+      "goals": 8,
+      "reached": 8,
+      "passed": true,
+      "active_material_change_event_count": 9986,
+      "play_matter": {
+        "11": {
+          "after": 1103,
+          "before": 341,
+          "center_y_after": 520.233000906618,
+          "center_y_before": 519.290322580645,
+          "changed": 762
+        },
+        "2": {
+          "after": 13549,
+          "before": 13549,
+          "center_y_after": 528.853568529043,
+          "center_y_before": 524.886855118459,
+          "changed": 4654
+        },
+        "24": {
+          "after": 3070,
+          "before": 3070,
+          "center_y_after": 521.428664495114,
+          "center_y_before": 508.190553745928,
+          "changed": 4122
+        },
+        "3": {
+          "after": 4263,
+          "before": 4043,
+          "center_y_after": 667.462819610603,
+          "center_y_before": 670.430373485036,
+          "changed": 1210
+        },
+        "7": {
+          "after": 378,
+          "before": 378,
+          "center_y_after": 537.103174603175,
+          "center_y_before": 537.103174603175,
+          "changed": 0
+        }
+      },
+      "observed_playthrough_wall_ms_in_shared_linux_host": 85306,
+      "capture_checks_passed": false
+    },
+    {
+      "label": "fl2-07-crown-saddle",
+      "save_sha256": "91abacbe742053fcfabb3cc41fa50b00fb20008b964e251334ed0e20a6b27daf",
+      "receipt_dir": "final",
+      "created": true,
+      "reopened": true,
+      "goals": 8,
+      "reached": 8,
+      "passed": true,
+      "active_material_change_event_count": 8432,
+      "play_matter": {
+        "11": {
+          "after": 398,
+          "before": 130,
+          "center_y_after": 372.743718592965,
+          "center_y_before": 373.353846153846,
+          "changed": 268
+        },
+        "2": {
+          "after": 11756,
+          "before": 11756,
+          "center_y_after": 395.831490302824,
+          "center_y_before": 392.878189860497,
+          "changed": 3942
+        },
+        "3": {
+          "after": 5789,
+          "before": 5463,
+          "center_y_after": 533.223527379513,
+          "center_y_before": 528.830129965221,
+          "changed": 4490
+        },
+        "7": {
+          "after": 134,
+          "before": 134,
+          "center_y_after": 381.462686567164,
+          "center_y_before": 381.462686567164,
+          "changed": 0
+        }
+      },
+      "observed_playthrough_wall_ms_in_shared_linux_host": 79845,
+      "capture_checks_passed": false
+    },
+    {
+      "label": "fl2-08-ash-fall",
+      "save_sha256": "21a438526f70ed638914007c10c1c3c964868e1f47f04c3f98ccca99dd21633d",
+      "receipt_dir": "final",
+      "created": true,
+      "reopened": true,
+      "goals": 8,
+      "reached": 8,
+      "passed": true,
+      "active_material_change_event_count": 13688,
+      "play_matter": {
+        "14": {
+          "after": 8671,
+          "before": 8671,
+          "center_y_after": 529.498673740053,
+          "center_y_before": 529.490946834275,
+          "changed": 26
+        },
+        "2": {
+          "after": 11628,
+          "before": 11628,
+          "center_y_after": 674.421740626075,
+          "center_y_before": 668.919332645339,
+          "changed": 5770
+        },
+        "3": {
+          "after": 6954,
+          "before": 6432,
+          "center_y_after": 710.591170549324,
+          "center_y_before": 705.931281094527,
+          "changed": 7892
+        }
+      },
+      "observed_playthrough_wall_ms_in_shared_linux_host": 69786,
+      "capture_checks_passed": false
+    },
+    {
+      "label": "fl2-09-mount-doom",
+      "save_sha256": "2e48f6943bba5dd84b2cd9f18ffb3cebf0509ea977da4fcca48927fee1a2ca08",
+      "receipt_dir": "final",
+      "created": true,
+      "reopened": true,
+      "goals": 8,
+      "reached": 8,
+      "passed": true,
+      "active_material_change_event_count": 11031,
+      "play_matter": {
+        "2": {
+          "after": 17935,
+          "before": 17935,
+          "center_y_after": 520.029885698355,
+          "center_y_before": 518.79319765821,
+          "changed": 1010
+        },
+        "3": {
+          "after": 3558,
+          "before": 3216,
+          "center_y_after": 711.233839235526,
+          "center_y_before": 667.499378109453,
+          "changed": 5476
+        },
+        "8": {
+          "after": 3682,
+          "before": 1601,
+          "center_y_after": 751.312601846822,
+          "center_y_before": 740.291068082448,
+          "changed": 4545
+        }
+      },
+      "observed_playthrough_wall_ms_in_shared_linux_host": 107676,
+      "capture_checks_passed": false
+    },
+    {
+      "label": "fl2-10-glass-caldera",
+      "save_sha256": "4a040f73b6062e487a8d5aa5bf24eccc428b56efc37f73814c2ebc7989efd421",
+      "receipt_dir": "final",
+      "created": true,
+      "reopened": true,
+      "goals": 8,
+      "reached": 8,
+      "passed": true,
+      "active_material_change_event_count": 8315,
+      "play_matter": {
+        "2": {
+          "after": 16220,
+          "before": 16220,
+          "center_y_after": 753.219975339088,
+          "center_y_before": 753.136128236745,
+          "changed": 360
+        },
+        "8": {
+          "after": 8269,
+          "before": 4528,
+          "center_y_after": 769.338009432821,
+          "center_y_before": 749.410998233216,
+          "changed": 7955
+        }
+      },
+      "observed_playthrough_wall_ms_in_shared_linux_host": 106143,
+      "capture_checks_passed": false
+    },
+    {
+      "label": "fl2-11-deep-dive-pool",
+      "save_sha256": "7f8993300ac14e2d93bdb40dce5810ed19af9037e6a1fd1b9739a8335dc8efcb",
+      "receipt_dir": "ship",
+      "created": true,
+      "reopened": true,
+      "goals": 8,
+      "reached": 8,
+      "passed": true,
+      "active_material_change_event_count": 9628,
+      "play_matter": {
+        "11": {
+          "after": 1414,
+          "before": 519,
+          "center_y_after": 717.92927864215,
+          "center_y_before": 717.724470134875,
+          "changed": 895
+        },
+        "2": {
+          "after": 8925,
+          "before": 8940,
+          "center_y_after": 769.720448179272,
+          "center_y_before": 763.839597315436,
+          "changed": 4697
+        },
+        "3": {
+          "after": 127483,
+          "before": 126698,
+          "center_y_after": 869.412651098578,
+          "center_y_before": 869.839484443322,
+          "changed": 4931
+        },
+        "7": {
+          "after": 373,
+          "before": 373,
+          "center_y_after": 730.337801608579,
+          "center_y_before": 730.337801608579,
+          "changed": 0
+        },
+        "88": {
+          "after": 14,
+          "before": 14,
+          "center_y_after": 741.142857142857,
+          "center_y_before": 741.142857142857,
+          "changed": 0
+        }
+      },
+      "observed_playthrough_wall_ms_in_shared_linux_host": 129405,
+      "capture_checks_passed": true
+    },
+    {
+      "label": "fl2-12-brine-mouth",
+      "save_sha256": "5b15efc70adc985d908f24145bba52099f285d4fdc9c81466497b325e495caf8",
+      "receipt_dir": "ship",
+      "created": true,
+      "reopened": true,
+      "goals": 8,
+      "reached": 8,
+      "passed": true,
+      "active_material_change_event_count": 4815,
+      "play_matter": {
+        "2": {
+          "after": 15031,
+          "before": 15031,
+          "center_y_after": 812.700884838001,
+          "center_y_before": 811.174572550063,
+          "changed": 1882
+        },
+        "24": {
+          "after": 16890,
+          "before": 16890,
+          "center_y_after": 878.56684428656,
+          "center_y_before": 878.588573120189,
+          "changed": 528
+        },
+        "3": {
+          "after": 4519,
+          "before": 4210,
+          "center_y_after": 813.71741535738,
+          "center_y_before": 815.627790973872,
+          "changed": 2405
+        }
+      },
+      "observed_playthrough_wall_ms_in_shared_linux_host": 123053,
+      "capture_checks_passed": false
+    },
+    {
+      "label": "fl2-13-violet-comb",
+      "save_sha256": "ae69255d6746e69b8dd4359e8469a5d903537316709875c6a0feb855467905a5",
+      "receipt_dir": "final",
+      "created": true,
+      "reopened": true,
+      "goals": 8,
+      "reached": 8,
+      "passed": true,
+      "active_material_change_event_count": 9831,
+      "play_matter": {
+        "2": {
+          "after": 15959,
+          "before": 15959,
+          "center_y_after": 804.43843599223,
+          "center_y_before": 801.611943104205,
+          "changed": 4450
+        },
+        "24": {
+          "after": 4217,
+          "before": 4225,
+          "center_y_after": 760.849419018259,
+          "center_y_before": 716.011597633136,
+          "changed": 5296
+        },
+        "3": {
+          "after": 416,
+          "before": 351,
+          "center_y_after": 876.5625,
+          "center_y_before": 876.937321937322,
+          "changed": 85
+        }
+      },
+      "observed_playthrough_wall_ms_in_shared_linux_host": 72764,
+      "capture_checks_passed": true
+    },
+    {
+      "label": "fl2-14-white-fissure",
+      "save_sha256": "76f5ff5deec5610edf2562d881a7aa6bbe4d9e7457379ac50d0099b44f8163a8",
+      "receipt_dir": "final",
+      "created": true,
+      "reopened": true,
+      "goals": 8,
+      "reached": 8,
+      "passed": true,
+      "active_material_change_event_count": 5173,
+      "play_matter": {
+        "2": {
+          "after": 14971,
+          "before": 14971,
+          "center_y_after": 605.17493821388,
+          "center_y_before": 604.252154164718,
+          "changed": 1792
+        },
+        "24": {
+          "after": 4155,
+          "before": 4155,
+          "center_y_after": 721.737665463297,
+          "center_y_before": 719.425270758123,
+          "changed": 3270
+        },
+        "3": {
+          "after": 586,
+          "before": 507,
+          "center_y_after": 598.21843003413,
+          "center_y_before": 598.388560157791,
+          "changed": 111
+        }
+      },
+      "observed_playthrough_wall_ms_in_shared_linux_host": 104296,
+      "capture_checks_passed": false
+    },
+    {
+      "label": "fl2-15-chalk-strand",
+      "save_sha256": "157bd72e45683f3d9feab9331ca42142a39501fa30350c63b35ee83a15e06b64",
+      "receipt_dir": "ship",
+      "created": true,
+      "reopened": true,
+      "goals": 8,
+      "reached": 8,
+      "passed": true,
+      "active_material_change_event_count": 6581,
+      "play_matter": {
+        "11": {
+          "after": 3513,
+          "before": 1266,
+          "center_y_after": 580.572160546541,
+          "center_y_before": 572.686413902054,
+          "changed": 2247
+        },
+        "2": {
+          "after": 21876,
+          "before": 21876,
+          "center_y_after": 595.122782958493,
+          "center_y_before": 594.794066556957,
+          "changed": 704
+        },
+        "24": {
+          "after": 2553,
+          "before": 2562,
+          "center_y_after": 523.188405797101,
+          "center_y_before": 509.104605776737,
+          "changed": 2259
+        },
+        "3": {
+          "after": 12148,
+          "before": 11858,
+          "center_y_after": 707.391998682911,
+          "center_y_before": 707.123629617136,
+          "changed": 3618
+        },
+        "7": {
+          "after": 890,
+          "before": 890,
+          "center_y_after": 608.594382022472,
+          "center_y_before": 608.594382022472,
+          "changed": 0
+        },
+        "82": {
+          "after": 13,
+          "before": 13,
+          "center_y_after": 556.692307692308,
+          "center_y_before": 556.692307692308,
+          "changed": 0
+        },
+        "83": {
+          "after": 208,
+          "before": 208,
+          "center_y_after": 553.475961538462,
+          "center_y_before": 553.475961538462,
+          "changed": 0
+        },
+        "88": {
+          "after": 30,
+          "before": 30,
+          "center_y_after": 571.2,
+          "center_y_before": 571.2,
+          "changed": 0
+        }
+      },
+      "observed_playthrough_wall_ms_in_shared_linux_host": 107191,
+      "capture_checks_passed": false
+    },
+    {
+      "label": "fl2-16-open-sea",
+      "save_sha256": "6f84db69b1fa8bb5d3b698dd0d96b1c6f2790fd11012e2b9f3eef26fe088fb77",
+      "receipt_dir": "ship",
+      "created": true,
+      "reopened": true,
+      "goals": 8,
+      "reached": 8,
+      "passed": true,
+      "active_material_change_event_count": 5925,
+      "play_matter": {
+        "2": {
+          "after": 3667,
+          "before": 3667,
+          "center_y_after": 996.1644395964,
+          "center_y_before": 996.163076083992,
+          "changed": 10
+        },
+        "3": {
+          "after": 448193,
+          "before": 447316,
+          "center_y_after": 854.360570111537,
+          "center_y_before": 852.759071886541,
+          "changed": 5915
+        }
+      },
+      "observed_playthrough_wall_ms_in_shared_linux_host": 139944,
+      "capture_checks_passed": true
+    }
+  ],
+  "camera_verification_scope": "default Play visible, rear layers hidden; no claim of smooth Windows frame pacing or any modification of the renderer"
+}

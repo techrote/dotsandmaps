@@ -1,0 +1,12 @@
+{
+  "ship_zip_sha256": "f7feb69a78830f9486981ad5bf2872caafe70232eeb4bbf9703e902217c177d3",
+  "exact_saves": 16,
+  "static_bat_checks": [
+    "sixteen separate new label names",
+    "archive paths safe",
+    "preflight compare before all copies",
+    "refuse differing same-label save",
+    "launcher requires exact SHA256 and Play-only default"
+  ],
+  "scope": "static Windows script/ZIP verification; packaged loader exercised separately on Linux"
+}

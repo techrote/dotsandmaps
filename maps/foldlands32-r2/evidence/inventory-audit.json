@@ -1,0 +1,301 @@
+{
+  "scope": "native authored material ID cells; 8-neighbor component contact; totals exclude Open Sea",
+  "inland": {
+    "powder_before": 13300,
+    "powder_after": 244489,
+    "liquid_before": 163542,
+    "liquid_after": 261595
+  },
+  "sectors": [
+    {
+      "sector": 1,
+      "label": "fl2-01-willow-country",
+      "counts": {
+        "2": 5892,
+        "3": 15494,
+        "7": 1070,
+        "11": 4003,
+        "82": 57,
+        "83": 997,
+        "88": 73
+      },
+      "detached_mobile_cells_offline": 0,
+      "detached_tree_cells_offline": 0,
+      "plant_cells_abutting_lava": 0,
+      "sites": 6,
+      "powder_before": 0,
+      "powder_after": 5892,
+      "liquid_before": 10523,
+      "liquid_after": 15494
+    },
+    {
+      "sector": 2,
+      "label": "fl2-02-bracken-shoulder",
+      "counts": {
+        "2": 13204,
+        "3": 24826,
+        "7": 655,
+        "11": 1373,
+        "82": 12,
+        "83": 343,
+        "88": 18
+      },
+      "detached_mobile_cells_offline": 0,
+      "detached_tree_cells_offline": 0,
+      "plant_cells_abutting_lava": 0,
+      "sites": 6,
+      "powder_before": 0,
+      "powder_after": 13204,
+      "liquid_before": 4949,
+      "liquid_after": 24826
+    },
+    {
+      "sector": 3,
+      "label": "fl2-03-red-sand-fans",
+      "counts": {
+        "2": 26532,
+        "3": 5023,
+        "7": 99,
+        "11": 55,
+        "24": 3626
+      },
+      "detached_mobile_cells_offline": 0,
+      "detached_tree_cells_offline": 0,
+      "plant_cells_abutting_lava": 0,
+      "sites": 6,
+      "powder_before": 3168,
+      "powder_after": 26532,
+      "liquid_before": 0,
+      "liquid_after": 8649
+    },
+    {
+      "sector": 4,
+      "label": "fl2-04-shale-slot",
+      "counts": {
+        "2": 20906,
+        "3": 1694,
+        "24": 1005
+      },
+      "detached_mobile_cells_offline": 0,
+      "detached_tree_cells_offline": 0,
+      "plant_cells_abutting_lava": 0,
+      "sites": 6,
+      "powder_before": 1293,
+      "powder_after": 20906,
+      "liquid_before": 0,
+      "liquid_after": 2699
+    },
+    {
+      "sector": 5,
+      "label": "fl2-05-desert-ramp",
+      "counts": {
+        "2": 21419,
+        "3": 4150,
+        "24": 5968
+      },
+      "detached_mobile_cells_offline": 0,
+      "detached_tree_cells_offline": 0,
+      "plant_cells_abutting_lava": 0,
+      "sites": 6,
+      "powder_before": 1533,
+      "powder_after": 21419,
+      "liquid_before": 0,
+      "liquid_after": 10118
+    },
+    {
+      "sector": 6,
+      "label": "fl2-06-granite-cord",
+      "counts": {
+        "2": 13549,
+        "3": 4043,
+        "7": 378,
+        "11": 341,
+        "24": 3070
+      },
+      "detached_mobile_cells_offline": 0,
+      "detached_tree_cells_offline": 0,
+      "plant_cells_abutting_lava": 0,
+      "sites": 5,
+      "powder_before": 1172,
+      "powder_after": 13549,
+      "liquid_before": 0,
+      "liquid_after": 7113
+    },
+    {
+      "sector": 7,
+      "label": "fl2-07-crown-saddle",
+      "counts": {
+        "2": 11756,
+        "3": 5463,
+        "7": 134,
+        "11": 130
+      },
+      "detached_mobile_cells_offline": 0,
+      "detached_tree_cells_offline": 0,
+      "plant_cells_abutting_lava": 0,
+      "sites": 5,
+      "powder_before": 602,
+      "powder_after": 11756,
+      "liquid_before": 0,
+      "liquid_after": 5463
+    },
+    {
+      "sector": 8,
+      "label": "fl2-08-ash-fall",
+      "counts": {
+        "2": 11628,
+        "3": 6432,
+        "14": 8671
+      },
+      "detached_mobile_cells_offline": 0,
+      "detached_tree_cells_offline": 0,
+      "plant_cells_abutting_lava": 0,
+      "sites": 5,
+      "powder_before": 2322,
+      "powder_after": 20299,
+      "liquid_before": 0,
+      "liquid_after": 6432
+    },
+    {
+      "sector": 9,
+      "label": "fl2-09-mount-doom",
+      "counts": {
+        "2": 17935,
+        "3": 3216,
+        "8": 1601
+      },
+      "detached_mobile_cells_offline": 0,
+      "detached_tree_cells_offline": 0,
+      "plant_cells_abutting_lava": 0,
+      "sites": 5,
+      "powder_before": 1477,
+      "powder_after": 17935,
+      "liquid_before": 0,
+      "liquid_after": 4817
+    },
+    {
+      "sector": 10,
+      "label": "fl2-10-glass-caldera",
+      "counts": {
+        "2": 16220,
+        "8": 4528
+      },
+      "detached_mobile_cells_offline": 0,
+      "detached_tree_cells_offline": 0,
+      "plant_cells_abutting_lava": 0,
+      "sites": 5,
+      "powder_before": 0,
+      "powder_after": 16220,
+      "liquid_before": 2663,
+      "liquid_after": 4528
+    },
+    {
+      "sector": 11,
+      "label": "fl2-11-deep-dive-pool",
+      "counts": {
+        "2": 8940,
+        "3": 126698,
+        "7": 373,
+        "11": 519,
+        "88": 14
+      },
+      "detached_mobile_cells_offline": 0,
+      "detached_tree_cells_offline": 0,
+      "plant_cells_abutting_lava": 0,
+      "sites": 5,
+      "powder_before": 0,
+      "powder_after": 8940,
+      "liquid_before": 122017,
+      "liquid_after": 126698
+    },
+    {
+      "sector": 12,
+      "label": "fl2-12-brine-mouth",
+      "counts": {
+        "2": 15031,
+        "3": 4210,
+        "24": 16890
+      },
+      "detached_mobile_cells_offline": 0,
+      "detached_tree_cells_offline": 0,
+      "plant_cells_abutting_lava": 0,
+      "sites": 6,
+      "powder_before": 0,
+      "powder_after": 15031,
+      "liquid_before": 10300,
+      "liquid_after": 21100
+    },
+    {
+      "sector": 13,
+      "label": "fl2-13-violet-comb",
+      "counts": {
+        "2": 15959,
+        "3": 351,
+        "24": 4225
+      },
+      "detached_mobile_cells_offline": 0,
+      "detached_tree_cells_offline": 0,
+      "plant_cells_abutting_lava": 0,
+      "sites": 5,
+      "powder_before": 0,
+      "powder_after": 15959,
+      "liquid_before": 4968,
+      "liquid_after": 4576
+    },
+    {
+      "sector": 14,
+      "label": "fl2-14-white-fissure",
+      "counts": {
+        "2": 14971,
+        "3": 507,
+        "24": 4155
+      },
+      "detached_mobile_cells_offline": 0,
+      "detached_tree_cells_offline": 0,
+      "plant_cells_abutting_lava": 0,
+      "sites": 5,
+      "powder_before": 0,
+      "powder_after": 14971,
+      "liquid_before": 2179,
+      "liquid_after": 4662
+    },
+    {
+      "sector": 15,
+      "label": "fl2-15-chalk-strand",
+      "counts": {
+        "2": 21876,
+        "3": 11858,
+        "7": 890,
+        "11": 1266,
+        "24": 2562,
+        "82": 13,
+        "83": 208,
+        "88": 30
+      },
+      "detached_mobile_cells_offline": 0,
+      "detached_tree_cells_offline": 0,
+      "plant_cells_abutting_lava": 0,
+      "sites": 5,
+      "powder_before": 1733,
+      "powder_after": 21876,
+      "liquid_before": 5943,
+      "liquid_after": 14420
+    },
+    {
+      "sector": 16,
+      "label": "fl2-16-open-sea",
+      "counts": {
+        "2": 3667,
+        "3": 447316
+      },
+      "detached_mobile_cells_offline": 0,
+      "detached_tree_cells_offline": 0,
+      "plant_cells_abutting_lava": 0,
+      "sites": 2,
+      "powder_before": 0,
+      "powder_after": 3667,
+      "liquid_before": 462322,
+      "liquid_after": 447316
+    }
+  ]
+}

@@ -1,0 +1,566 @@
+{
+  "planted": 28,
+  "not_planted": [
+    341,
+    412,
+    1092,
+    1609,
+    2328,
+    2407,
+    2743,
+    2820,
+    2993,
+    3612,
+    3761,
+    7324,
+    9853,
+    11244
+  ],
+  "trees": [
+    {
+      "x": 630,
+      "root_y": 650,
+      "species_form": "willow",
+      "scale": 32,
+      "bounds": [
+        613,
+        618,
+        655,
+        655
+      ],
+      "clearance_to_safe_top": 62,
+      "materials": {
+        "11": 386,
+        "7": 226,
+        "88": 15
+      },
+      "candidate_x": 487,
+      "placement_shift": 143
+    },
+    {
+      "x": 690,
+      "root_y": 659,
+      "species_form": "willow",
+      "scale": 38,
+      "bounds": [
+        671,
+        619,
+        715,
+        664
+      ],
+      "clearance_to_safe_top": 46,
+      "materials": {
+        "11": 503,
+        "7": 253,
+        "88": 19
+      },
+      "candidate_x": 690,
+      "placement_shift": 0
+    },
+    {
+      "x": 724,
+      "root_y": 661,
+      "species_form": "alder",
+      "scale": 25,
+      "bounds": [
+        706,
+        633,
+        738,
+        666
+      ],
+      "clearance_to_safe_top": 55,
+      "materials": {
+        "11": 265,
+        "83": 170
+      },
+      "candidate_x": 581,
+      "placement_shift": 143
+    },
+    {
+      "x": 815,
+      "root_y": 665,
+      "species_form": "willow",
+      "scale": 34,
+      "bounds": [
+        798,
+        630,
+        839,
+        670
+      ],
+      "clearance_to_safe_top": 20,
+      "materials": {
+        "11": 400,
+        "7": 234,
+        "88": 17
+      },
+      "candidate_x": 815,
+      "placement_shift": 0
+    },
+    {
+      "x": 1058,
+      "root_y": 719,
+      "species_form": "alder",
+      "scale": 42,
+      "bounds": [
+        1035,
+        671,
+        1077,
+        724
+      ],
+      "clearance_to_safe_top": 18,
+      "materials": {
+        "11": 610,
+        "83": 291,
+        "82": 21
+      },
+      "candidate_x": 1058,
+      "placement_shift": 0
+    },
+    {
+      "x": 1438,
+      "root_y": 722,
+      "species_form": "alder",
+      "scale": 36,
+      "bounds": [
+        1414,
+        682,
+        1455,
+        727
+      ],
+      "clearance_to_safe_top": 34,
+      "materials": {
+        "11": 461,
+        "83": 262,
+        "82": 16
+      },
+      "candidate_x": 1438,
+      "placement_shift": 0
+    },
+    {
+      "x": 1522,
+      "root_y": 691,
+      "species_form": "willow",
+      "scale": 47,
+      "bounds": [
+        1494,
+        644,
+        1556,
+        696
+      ],
+      "clearance_to_safe_top": 7,
+      "materials": {
+        "11": 762,
+        "7": 357,
+        "88": 22
+      },
+      "candidate_x": 1522,
+      "placement_shift": 0
+    },
+    {
+      "x": 1928,
+      "root_y": 642,
+      "species_form": "alder",
+      "scale": 40,
+      "bounds": [
+        1902,
+        598,
+        1951,
+        647
+      ],
+      "clearance_to_safe_top": 9,
+      "materials": {
+        "11": 616,
+        "83": 274,
+        "82": 20
+      },
+      "candidate_x": 1857,
+      "placement_shift": 71
+    },
+    {
+      "x": 2076,
+      "root_y": 666,
+      "species_form": "alder",
+      "scale": 22,
+      "bounds": [
+        2065,
+        642,
+        2092,
+        671
+      ],
+      "clearance_to_safe_top": 21,
+      "materials": {
+        "11": 212,
+        "83": 138
+      },
+      "candidate_x": 2076,
+      "placement_shift": 0
+    },
+    {
+      "x": 2203,
+      "root_y": 682,
+      "species_form": "willow",
+      "scale": 37,
+      "bounds": [
+        2178,
+        645,
+        2234,
+        687
+      ],
+      "clearance_to_safe_top": 12,
+      "materials": {
+        "11": 516,
+        "7": 266,
+        "88": 18
+      },
+      "candidate_x": 2255,
+      "placement_shift": -52
+    },
+    {
+      "x": 3162,
+      "root_y": 726,
+      "species_form": "alder",
+      "scale": 27,
+      "bounds": [
+        3150,
+        697,
+        3184,
+        731
+      ],
+      "clearance_to_safe_top": 37,
+      "materials": {
+        "11": 297,
+        "83": 205,
+        "82": 12
+      },
+      "candidate_x": 3091,
+      "placement_shift": 71
+    },
+    {
+      "x": 3245,
+      "root_y": 687,
+      "species_form": "scrub",
+      "scale": 26,
+      "bounds": [
+        3236,
+        665,
+        3261,
+        692
+      ],
+      "clearance_to_safe_top": 22,
+      "materials": {
+        "7": 153,
+        "11": 157
+      },
+      "candidate_x": 3245,
+      "placement_shift": 0
+    },
+    {
+      "x": 3319,
+      "root_y": 682,
+      "species_form": "flag",
+      "scale": 24,
+      "bounds": [
+        3308,
+        659,
+        3332,
+        687
+      ],
+      "clearance_to_safe_top": 26,
+      "materials": {
+        "11": 142,
+        "7": 147
+      },
+      "candidate_x": 3433,
+      "placement_shift": -114
+    },
+    {
+      "x": 3979,
+      "root_y": 783,
+      "species_form": "scrub",
+      "scale": 14,
+      "bounds": [
+        3971,
+        771,
+        3985,
+        788
+      ],
+      "clearance_to_safe_top": 44,
+      "materials": {
+        "11": 49,
+        "7": 89
+      },
+      "candidate_x": 3890,
+      "placement_shift": 89
+    },
+    {
+      "x": 4663,
+      "root_y": 690,
+      "species_form": "scrub",
+      "scale": 14,
+      "bounds": [
+        4659,
+        678,
+        4674,
+        695
+      ],
+      "clearance_to_safe_top": 35,
+      "materials": {
+        "11": 55,
+        "7": 99
+      },
+      "candidate_x": 4520,
+      "placement_shift": 143
+    },
+    {
+      "x": 10990,
+      "root_y": 556,
+      "species_form": "flag",
+      "scale": 20,
+      "bounds": [
+        10986,
+        538,
+        11009,
+        561
+      ],
+      "clearance_to_safe_top": 23,
+      "materials": {
+        "11": 94,
+        "7": 135
+      },
+      "candidate_x": 10990,
+      "placement_shift": 0
+    },
+    {
+      "x": 11545,
+      "root_y": 575,
+      "species_form": "flag",
+      "scale": 22,
+      "bounds": [
+        11541,
+        555,
+        11564,
+        580
+      ],
+      "clearance_to_safe_top": 40,
+      "materials": {
+        "11": 117,
+        "7": 136
+      },
+      "candidate_x": 11545,
+      "placement_shift": 0
+    },
+    {
+      "x": 12216,
+      "root_y": 479,
+      "species_form": "scrub",
+      "scale": 20,
+      "bounds": [
+        12204,
+        461,
+        12227,
+        484
+      ],
+      "clearance_to_safe_top": 56,
+      "materials": {
+        "11": 130,
+        "7": 107
+      },
+      "candidate_x": 12216,
+      "placement_shift": 0
+    },
+    {
+      "x": 13081,
+      "root_y": 386,
+      "species_form": "scrub",
+      "scale": 23,
+      "bounds": [
+        13073,
+        367,
+        13096,
+        391
+      ],
+      "clearance_to_safe_top": 17,
+      "materials": {
+        "7": 134,
+        "11": 130
+      },
+      "candidate_x": 13170,
+      "placement_shift": -89
+    },
+    {
+      "x": 21242,
+      "root_y": 727,
+      "species_form": "willow",
+      "scale": 25,
+      "bounds": [
+        21226,
+        702,
+        21263,
+        732
+      ],
+      "clearance_to_safe_top": 28,
+      "materials": {
+        "11": 277,
+        "7": 172
+      },
+      "candidate_x": 21242,
+      "placement_shift": 0
+    },
+    {
+      "x": 21400,
+      "root_y": 747,
+      "species_form": "spray",
+      "scale": 31,
+      "bounds": [
+        21392,
+        715,
+        21417,
+        753
+      ],
+      "clearance_to_safe_top": 32,
+      "materials": {
+        "11": 242,
+        "7": 201,
+        "88": 14
+      },
+      "candidate_x": 21400,
+      "placement_shift": 0
+    },
+    {
+      "x": 29270,
+      "root_y": 562,
+      "species_form": "alder",
+      "scale": 29,
+      "bounds": [
+        29258,
+        530,
+        29292,
+        569
+      ],
+      "clearance_to_safe_top": 30,
+      "materials": {
+        "11": 330,
+        "83": 208,
+        "82": 13
+      },
+      "candidate_x": 29218,
+      "placement_shift": 52
+    },
+    {
+      "x": 29316,
+      "root_y": 574,
+      "species_form": "spray",
+      "scale": 33,
+      "bounds": [
+        29307,
+        540,
+        29336,
+        582
+      ],
+      "clearance_to_safe_top": 30,
+      "materials": {
+        "11": 254,
+        "7": 224,
+        "88": 16
+      },
+      "candidate_x": 29316,
+      "placement_shift": 0
+    },
+    {
+      "x": 29696,
+      "root_y": 579,
+      "species_form": "willow",
+      "scale": 27,
+      "bounds": [
+        29680,
+        552,
+        29719,
+        584
+      ],
+      "clearance_to_safe_top": 39,
+      "materials": {
+        "11": 310,
+        "7": 192,
+        "88": 14
+      },
+      "candidate_x": 29625,
+      "placement_shift": 71
+    },
+    {
+      "x": 29749,
+      "root_y": 587,
+      "species_form": "scrub",
+      "scale": 25,
+      "bounds": [
+        29741,
+        566,
+        29765,
+        592
+      ],
+      "clearance_to_safe_top": 52,
+      "materials": {
+        "7": 148,
+        "11": 131
+      },
+      "candidate_x": 29820,
+      "placement_shift": -71
+    },
+    {
+      "x": 30112,
+      "root_y": 630,
+      "species_form": "flag",
+      "scale": 19,
+      "bounds": [
+        30108,
+        611,
+        30128,
+        635
+      ],
+      "clearance_to_safe_top": 51,
+      "materials": {
+        "11": 106,
+        "7": 118
+      },
+      "candidate_x": 30112,
+      "placement_shift": 0
+    },
+    {
+      "x": 30164,
+      "root_y": 656,
+      "species_form": "flag",
+      "scale": 17,
+      "bounds": [
+        30160,
+        641,
+        30181,
+        661
+      ],
+      "clearance_to_safe_top": 64,
+      "materials": {
+        "11": 78,
+        "7": 113
+      },
+      "candidate_x": 30307,
+      "placement_shift": -143
+    },
+    {
+      "x": 30558,
+      "root_y": 754,
+      "species_form": "flag",
+      "scale": 13,
+      "bounds": [
+        30554,
+        741,
+        30571,
+        759
+      ],
+      "clearance_to_safe_top": 75,
+      "materials": {
+        "11": 57,
+        "7": 95
+      },
+      "candidate_x": 30610,
+      "placement_shift": -52
+    }
+  ]
+}

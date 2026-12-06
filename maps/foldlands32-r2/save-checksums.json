@@ -1,0 +1,146 @@
+{
+  "fl2-01-willow-country": {
+    "extent": [
+      2048,
+      1024
+    ],
+    "actor": "arcadelander",
+    "actor_id": 1,
+    "sha256": "56abce5ca62632bc30fae0dcee4b274449e6adcfe180159b7ac6c15ac8f912c8"
+  },
+  "fl2-02-bracken-shoulder": {
+    "extent": [
+      2048,
+      1024
+    ],
+    "actor": "arcadelander",
+    "actor_id": 1,
+    "sha256": "773dce42a9dc546b8ab14d51f348e65e40594b277452569e667400dbc98dab6b"
+  },
+  "fl2-03-red-sand-fans": {
+    "extent": [
+      2048,
+      1024
+    ],
+    "actor": "arcadelander",
+    "actor_id": 1,
+    "sha256": "82f7e68c9dec65cbf4d0027d72f394b369e14008ba55ee6e77f4d00d93e97e18"
+  },
+  "fl2-04-shale-slot": {
+    "extent": [
+      2048,
+      1024
+    ],
+    "actor": "arcadelander",
+    "actor_id": 1,
+    "sha256": "048764aee541f123ef5bf4d341992cbe7e5183585e20e979b11e10649975ee5d"
+  },
+  "fl2-05-desert-ramp": {
+    "extent": [
+      2048,
+      1024
+    ],
+    "actor": "arcadelander",
+    "actor_id": 1,
+    "sha256": "a00068b7c2c3c94baf2e36f6e4101d2407855bd98f3d3f9afb9b49303dc642e6"
+  },
+  "fl2-06-granite-cord": {
+    "extent": [
+      2048,
+      1024
+    ],
+    "actor": "arcadelander",
+    "actor_id": 1,
+    "sha256": "92f901817606e5788e955db3e58f62bf66d554ce1354e5c7666b2d631e567243"
+  },
+  "fl2-07-crown-saddle": {
+    "extent": [
+      2048,
+      1024
+    ],
+    "actor": "arcadelander",
+    "actor_id": 1,
+    "sha256": "91abacbe742053fcfabb3cc41fa50b00fb20008b964e251334ed0e20a6b27daf"
+  },
+  "fl2-08-ash-fall": {
+    "extent": [
+      2048,
+      1024
+    ],
+    "actor": "arcadelander",
+    "actor_id": 1,
+    "sha256": "21a438526f70ed638914007c10c1c3c964868e1f47f04c3f98ccca99dd21633d"
+  },
+  "fl2-09-mount-doom": {
+    "extent": [
+      2048,
+      1024
+    ],
+    "actor": "arcadelander",
+    "actor_id": 1,
+    "sha256": "2e48f6943bba5dd84b2cd9f18ffb3cebf0509ea977da4fcca48927fee1a2ca08"
+  },
+  "fl2-10-glass-caldera": {
+    "extent": [
+      2048,
+      1024
+    ],
+    "actor": "arcadelander",
+    "actor_id": 1,
+    "sha256": "4a040f73b6062e487a8d5aa5bf24eccc428b56efc37f73814c2ebc7989efd421"
+  },
+  "fl2-11-deep-dive-pool": {
+    "extent": [
+      2048,
+      1024
+    ],
+    "actor": "arcadelander",
+    "actor_id": 1,
+    "sha256": "7f8993300ac14e2d93bdb40dce5810ed19af9037e6a1fd1b9739a8335dc8efcb"
+  },
+  "fl2-12-brine-mouth": {
+    "extent": [
+      2048,
+      1024
+    ],
+    "actor": "arcadelander",
+    "actor_id": 1,
+    "sha256": "5b15efc70adc985d908f24145bba52099f285d4fdc9c81466497b325e495caf8"
+  },
+  "fl2-13-violet-comb": {
+    "extent": [
+      2048,
+      1024
+    ],
+    "actor": "arcadelander",
+    "actor_id": 1,
+    "sha256": "ae69255d6746e69b8dd4359e8469a5d903537316709875c6a0feb855467905a5"
+  },
+  "fl2-14-white-fissure": {
+    "extent": [
+      2048,
+      1024
+    ],
+    "actor": "arcadelander",
+    "actor_id": 1,
+    "sha256": "76f5ff5deec5610edf2562d881a7aa6bbe4d9e7457379ac50d0099b44f8163a8"
+  },
+  "fl2-15-chalk-strand": {
+    "extent": [
+      2048,
+      1024
+    ],
+    "actor": "arcadelander",
+    "actor_id": 1,
+    "sha256": "157bd72e45683f3d9feab9331ca42142a39501fa30350c63b35ee83a15e06b64"
+  },
+  "fl2-16-open-sea": {
+    "extent": [
+      2048,
+      1024
+    ],
+    "actor": "arcadelander",
+    "actor_id": 1,
+    "sha256": "6f84db69b1fa8bb5d3b698dd0d96b1c6f2790fd11012e2b9f3eef26fe088fb77"
+  }
+}

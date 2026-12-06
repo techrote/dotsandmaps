@@ -1,0 +1,197 @@
+{
+  "scope": "same final before-run hard geometry sampled along recorded Linux pilot trace; not a collision detector or Windows timing claim",
+  "sectors": [
+    {
+      "sector": "fl2-01-willow-country",
+      "samples": 124,
+      "nearest_authored_hard_centerline": [
+        21.840329667841555,
+        74,
+        715,
+        0
+      ],
+      "phases_observed": 8,
+      "controls": "ordinary Workbench pilot input"
+    },
+    {
+      "sector": "fl2-02-bracken-shoulder",
+      "samples": 124,
+      "nearest_authored_hard_centerline": [
+        42.95346318982906,
+        177,
+        612,
+        240
+      ],
+      "phases_observed": 8,
+      "controls": "ordinary Workbench pilot input"
+    },
+    {
+      "sector": "fl2-03-red-sand-fans",
+      "samples": 120,
+      "nearest_authored_hard_centerline": [
+        70.09279563550022,
+        1585,
+        686,
+        1485
+      ],
+      "phases_observed": 8,
+      "controls": "ordinary Workbench pilot input"
+    },
+    {
+      "sector": "fl2-04-shale-slot",
+      "samples": 119,
+      "nearest_authored_hard_centerline": [
+        86.31338250816034,
+        792,
+        573,
+        750
+      ],
+      "phases_observed": 8,
+      "controls": "ordinary Workbench pilot input"
+    },
+    {
+      "sector": "fl2-05-desert-ramp",
+      "samples": 127,
+      "nearest_authored_hard_centerline": [
+        64.62197768561404,
+        841,
+        629,
+        810
+      ],
+      "phases_observed": 8,
+      "controls": "ordinary Workbench pilot input"
+    },
+    {
+      "sector": "fl2-06-granite-cord",
+      "samples": 123,
+      "nearest_authored_hard_centerline": [
+        57.77542730261716,
+        778,
+        486,
+        750
+      ],
+      "phases_observed": 8,
+      "controls": "ordinary Workbench pilot input"
+    },
+    {
+      "sector": "fl2-07-crown-saddle",
+      "samples": 123,
+      "nearest_authored_hard_centerline": [
+        51.78802950489621,
+        1046,
+        301,
+        1035
+      ],
+      "phases_observed": 8,
+      "controls": "ordinary Workbench pilot input"
+    },
+    {
+      "sector": "fl2-08-ash-fall",
+      "samples": 118,
+      "nearest_authored_hard_centerline": [
+        56.515484603779164,
+        539,
+        505,
+        540
+      ],
+      "phases_observed": 8,
+      "controls": "ordinary Workbench pilot input"
+    },
+    {
+      "sector": "fl2-09-mount-doom",
+      "samples": 123,
+      "nearest_authored_hard_centerline": [
+        101.53324578678651,
+        1057,
+        328,
+        990
+      ],
+      "phases_observed": 8,
+      "controls": "ordinary Workbench pilot input"
+    },
+    {
+      "sector": "fl2-10-glass-caldera",
+      "samples": 126,
+      "nearest_authored_hard_centerline": [
+        40.52159917870962,
+        212,
+        664,
+        285
+      ],
+      "phases_observed": 8,
+      "controls": "ordinary Workbench pilot input"
+    },
+    {
+      "sector": "fl2-11-deep-dive-pool",
+      "samples": 122,
+      "nearest_authored_hard_centerline": [
+        76.32168761236873,
+        774,
+        630,
+        780
+      ],
+      "phases_observed": 8,
+      "controls": "ordinary Workbench pilot input"
+    },
+    {
+      "sector": "fl2-12-brine-mouth",
+      "samples": 120,
+      "nearest_authored_hard_centerline": [
+        132.30646242719968,
+        1484,
+        623,
+        1395
+      ],
+      "phases_observed": 8,
+      "controls": "ordinary Workbench pilot input"
+    },
+    {
+      "sector": "fl2-13-violet-comb",
+      "samples": 122,
+      "nearest_authored_hard_centerline": [
+        66.64082832618455,
+        185,
+        599,
+        225
+      ],
+      "phases_observed": 8,
+      "controls": "ordinary Workbench pilot input"
+    },
+    {
+      "sector": "fl2-14-white-fissure",
+      "samples": 127,
+      "nearest_authored_hard_centerline": [
+        89.94442728707543,
+        789,
+        470,
+        810
+      ],
+      "phases_observed": 8,
+      "controls": "ordinary Workbench pilot input"
+    },
+    {
+      "sector": "fl2-15-chalk-strand",
+      "samples": 117,
+      "nearest_authored_hard_centerline": [
+        74.54528824815154,
+        614,
+        464,
+        585
+      ],
+      "phases_observed": 8,
+      "controls": "ordinary Workbench pilot input"
+    },
+    {
+      "sector": "fl2-16-open-sea",
+      "samples": 120,
+      "nearest_authored_hard_centerline": [
+        90.08884503644167,
+        492,
+        622,
+        510
+      ],
+      "phases_observed": 8,
+      "controls": "ordinary Workbench pilot input"
+    }
+  ]
+}

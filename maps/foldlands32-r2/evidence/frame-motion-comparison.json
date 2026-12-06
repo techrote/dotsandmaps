@@ -1,0 +1,26 @@
+[
+  {
+    "sector": "fl2-01-willow-country",
+    "world_crop_xyxy": [
+      77,
+      149,
+      1401,
+      826
+    ],
+    "pixels_over_12_rgb_levels": 16424,
+    "sample_pixels": 896348,
+    "scope": "after 125 or more native ticks, same free-camera viewport; changes may include shader and particle positions"
+  },
+  {
+    "sector": "fl2-11-deep-dive-pool",
+    "world_crop_xyxy": [
+      77,
+      149,
+      1401,
+      826
+    ],
+    "pixels_over_12_rgb_levels": 84631,
+    "sample_pixels": 896348,
+    "scope": "after 125 or more native ticks, same free-camera viewport; changes may include shader and particle positions"
+  }
+]
