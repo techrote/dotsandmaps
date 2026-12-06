@@ -35,3 +35,10 @@ Without an image, “salvage drone” became a tracked vehicle. With the crop on
 The C-shaped drone finally got drafted the way I’d ask a person to do it: shell, claw, sensor. The preview sent to Terra actually changed between turns. Even with Context None the panel tells Terra what the last batch did, so the text-only run nearly made it too. It drew the shell and the claw, then the last reply wouldn't parse. I kept both on one sheet, not six versions. A separate check crossed a disposable guard line: Protect clipped precisely two cells and let the rest through. Don't confuse that with the stricter Collaborate preview policy.
 
 Scanline and ordinary shapes both placed the little L and its detached dot exactly. The two Scanline replies used more than a twofold spread in output tokens to make the same 97 cells. Optimising the format looks useful, but a single nice run still isn't a benchmark.
+
+
+### 2026-12-06 · the blue ghost isn't paint
+
+Two short conversations got us to a usable idea. The first proposal showed 3,114 predicted changes; the revised fork reduced that to 2,808. Both were ghosts on the screen until I approved the revised stage. The native readback came back exact. Review without a receipt sensibly said it didn't have one; with a crop it spotted the skinny shoulder, and one small diagonal brace made the fork feel attached rather than pasted on.
+
+I reopened the art after the last measurement. The robots stayed; the calibration marks did not. Next time I’d spend less time deciding whether an adjective is technically ornate, more time seeing whether a joint looks like it can carry a load. [Results and links](RESULTS.md).
