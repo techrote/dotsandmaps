@@ -1,0 +1,82 @@
+{
+	"checks": 22,
+	"completed": true,
+	"control_sha": "366a356dcbfe48da035f500ab37dce8b919d8073081edf11160237652083ef62",
+	"failures": [],
+	"framebuffers": {
+		"hanging-gate-berth-close": {
+			"content_scale_factor": 1.0,
+			"crop": [
+				223,
+				146,
+				1035,
+				673
+			],
+			"pixels": [
+				1480,
+				832
+			],
+			"window_size": [
+				1480,
+				850
+			]
+		},
+		"hanging-gate-spawn": {
+			"content_scale_factor": 1.0,
+			"crop": [
+				285,
+				146,
+				910,
+				673
+			],
+			"pixels": [
+				1480,
+				832
+			],
+			"window_size": [
+				1480,
+				850
+			]
+		},
+		"hanging-gate-touch-and-go": {
+			"content_scale_factor": 1.0,
+			"crop": [
+				221,
+				146,
+				1039,
+				673
+			],
+			"pixels": [
+				1480,
+				832
+			],
+			"window_size": [
+				1480,
+				850
+			]
+		}
+	},
+	"material_sha": "da3192720d3ffde7620438b361494c92f69f9640d4dde6662f0c69da282f3338",
+	"pilot_id_after_load": 1,
+	"source_revision": "3af38ea9635445c4e415fef8acd688859fd26649",
+	"spawn": [
+		60,
+		1810
+	],
+	"start_sha": "320d8450be3fceca4837fb95298b022d270907adc50b41d997181d3c20014a6d",
+	"teardown": {
+		"cache_hits": 0,
+		"construction_usec": 65074,
+		"generation": 4,
+		"last_edit_usec": 0,
+		"layers": {},
+		"native_snapshot_calls": 9,
+		"native_world_count": 0,
+		"owns_play_world": false,
+		"pending_native_world_count": 0,
+		"pending_token": -1,
+		"retired_worlds": 9,
+		"session_id": "c5be3f5da44956d6d78c7d2c8e2ae007"
+	},
+	"test_only": true
+}

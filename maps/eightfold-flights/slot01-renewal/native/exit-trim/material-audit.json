@@ -1,0 +1,73 @@
+{
+  "control_sha": "366a356dcbfe48da035f500ab37dce8b919d8073081edf11160237652083ef62",
+  "result_sha": "da3192720d3ffde7620438b361494c92f69f9640d4dde6662f0c69da282f3338",
+  "source_material": {
+    "id": 114,
+    "name": "aluminium-panel",
+    "state": 1,
+    "density": 2700,
+    "rgba": [
+      184,
+      192,
+      200,
+      255
+    ],
+    "movable": false,
+    "valid": true,
+    "current_rule_available": true,
+    "kernel": 0,
+    "initial_state_a": 0,
+    "initial_state_b": 0,
+    "maximum_write_radius": 0,
+    "density_motion": 0,
+    "accepts_density_exchange": false,
+    "lateral_flow": 0,
+    "viscosity_index": 0
+  },
+  "candidate_material": {
+    "id": 119,
+    "name": "brass-panel",
+    "state": 1,
+    "density": 8500,
+    "rgba": [
+      196,
+      160,
+      72,
+      255
+    ],
+    "movable": false,
+    "valid": true,
+    "current_rule_available": true,
+    "kernel": 0,
+    "initial_state_a": 0,
+    "initial_state_b": 0,
+    "maximum_write_radius": 0,
+    "density_motion": 0,
+    "accepts_density_exchange": false,
+    "lateral_flow": 0,
+    "viscosity_index": 0
+  },
+  "rectangles_inclusive": [
+    [
+      1024,
+      2001,
+      1039,
+      2003
+    ],
+    [
+      1043,
+      2001,
+      1054,
+      2003
+    ],
+    [
+      1058,
+      2001,
+      1064,
+      2002
+    ]
+  ],
+  "cells_changed": 98,
+  "collision_mask_delta": 0,
+  "contact_face_delta": 0
+}
