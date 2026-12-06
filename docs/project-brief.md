@@ -1,8 +1,8 @@
 # Project brief: portrait canvases
 
-**Status: workshop and archive setup only. Production is on hold until the owner explicitly starts the first map.** This does not authorize a GEN experiment, an image-generation run, or a portrait build.
+**Status: the owner approved the three pilots tracked in [workshop issue #1](https://github.com/techrote/dotsandmaps/issues/1).** See the [pilot packages and exact qualification](../maps/portrait-pilots/README.md). This does not authorize a wider production batch or engine work.
 
-The goal is original, playable CyberSand sandmaps with extensive verticality. Start from genuine Architectural Generator outputs, then develop their visual language with image generation and hand-author the native canvas. The timing and size of the first batch and the intended traversal kit are still open. The suggestion of one pilot first is not a decision.
+The goal is original, playable CyberSand sandmaps with extensive verticality. Start from genuine Architectural Generator outputs, then develop their visual language with image generation and hand-author the native canvas. The first batch contains one pilot for each approved theme. Use the tested pilot kit per map, not one mandated mover for every lane.
 
 ## Standing workflow for the portrait project
 

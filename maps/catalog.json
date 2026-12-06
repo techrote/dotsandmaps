@@ -156,6 +156,72 @@
       "launcher": "Open Last Light.cmd",
       "upstream_source": "https://github.com/techrote/sandmapsreference/tree/1daff5081985d523ab3b146bfb6fd302e1f33cfc/cybersand-canvases/1664x960/orbit-0001-broken-biosphere/last-light",
       "native_graphical_run": "https://github.com/techrote/sandmapsreference/actions/runs/47583723732"
+    },
+    {
+      "edition": "o08",
+      "family": "portrait-pilots",
+      "title": "Underdeck Ball",
+      "engine_revision": "3af38ea9635445c4e415fef8acd688859fd26649",
+      "save_entries": {
+        "setup-o08-underdeck-ball.json": {
+          "sha256": "69676f3f90bbef80491bed0a6143ea423d0b93ae3161974017513cab2c2ecc78",
+          "format": "CYSSTRAT",
+          "version": 2,
+          "label": "o08-underdeck-ball"
+        }
+      },
+      "routes": "Afterimage: 35/35 stair, 39/39 overlook/rejoin, 38/38 independent altered-cadence fall/recovery",
+      "package": "packs/portrait-o08.zip",
+      "package_sha256": "fcf6f06884c07c0b314a43facb811ff3211e23e76f2b7bacf3ec1c4285daf251",
+      "preview": "media/portrait-o08.jpg",
+      "preview_kind": "native_workbench",
+      "launcher": "Install-Portrait-Saves.ps1",
+      "native_graphical_run": null,
+      "extent": "576\u00d7768"
+    },
+    {
+      "edition": "a07",
+      "family": "portrait-pilots",
+      "title": "Counterweight City: Ragline Transfer",
+      "engine_revision": "3af38ea9635445c4e415fef8acd688859fd26649",
+      "save_entries": {
+        "setup-a07-counterweight-city-interior.json": {
+          "sha256": "c4911ca72a2a89dca1021a478c1ba51fd13f56b09840812d45d5c7506e14aa68",
+          "format": "CYSSTRAT",
+          "version": 2,
+          "label": "a07-counterweight-city-interior"
+        }
+      },
+      "routes": "Gyrocrate: Freight and Needle descents, common 12-cell refuge climb; both independent reruns passed",
+      "package": "packs/portrait-a07.zip",
+      "package_sha256": "7e168b0bee2f0d37dba7e31b1d318dcf3b37801dae6cc1aa31c06ad3c2213fcc",
+      "preview": "media/portrait-a07.jpg",
+      "preview_kind": "native_workbench",
+      "launcher": "Install-Portrait-Saves.ps1",
+      "native_graphical_run": null,
+      "extent": "512\u00d7832"
+    },
+    {
+      "edition": "x11",
+      "family": "portrait-pilots",
+      "title": "Peristaltic Stair",
+      "engine_revision": "3af38ea9635445c4e415fef8acd688859fd26649",
+      "save_entries": {
+        "setup-x11-peristaltic-stair.json": {
+          "sha256": "7e38aeb6f188d03706c41c8a8367f06bb3ee6b169cefa91b3bbda3040a5e2005",
+          "format": "CYSSTRAT",
+          "version": 2,
+          "label": "x11-peristaltic-stair"
+        }
+      },
+      "routes": "Afterimage: 13/13 ascent supports (100 cells) + 5/5 continuous catch/duct/rejoin",
+      "package": "packs/portrait-x11.zip",
+      "package_sha256": "d5fadc8a0a6905bfd052d3800ea1fb5c09ccc237cf29ea5b2b9324b3b7cfdc5d",
+      "preview": "media/portrait-x11.jpg",
+      "preview_kind": "native_workbench",
+      "launcher": "Install-Portrait-Saves.ps1",
+      "native_graphical_run": null,
+      "extent": "512\u00d7768"
     }
   ]
 }

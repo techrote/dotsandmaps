@@ -72,3 +72,11 @@ Observed rise, cross/contact, stop/recovery, retries:
 Known miss or unresolved camera/controller issue:
 Practical map tradeoff / evidence link:
 ```
+
+## Workshop pilot findings: 2026-12-06
+
+- **Observed, Afterimage repeatability:** an independent Workbench ledge driver reached and stopped on an 8-cell riser with its single jump. Its first jump was arrested by a 16-cell face; a second press recovered to the top and settled. The 8-cell trial traveled about 85 cells horizontally from launch to landing under that test's continuous input. Reserve run-out and test braking on the authored deck instead of using the footprint as the clearance budget.
+- **Observed, matchup changes on a real chain:** Pouncer and Afterimage both reached and settled on separate 8- and 16-cell steps in independent tests. Pouncer cleared only six of thirteen in the X11 prototype route under the tested input, while Afterimage reached all thirteen. Pouncer's independent retreat needed a longer reverse interval to clear a lip. Keep detached fixture success separate from a chain of support transitions. This result supports Afterimage for this revision of X11, not a universal mover ranking.
+- **Observed, Gyrocrate on A07:** different Workbench input drivers completed the freight and east needle descents, with distinct stops at their catches and sustained settling after a shared 12-cell **terraced rise**. This is a gentler design than a 12-cell vertical lip. The paths rejoin in the refuge; no whole-course return to the top was shown. Use catch decks, reachable reverse inputs, and a climb that does not require a single-frame hop on the mandatory route.
+
+See the [three pilot evidence packs](../maps/portrait-pilots/README.md). Detached fixtures and real native scripted courses are different evidence classes; neither is a human controls verdict.

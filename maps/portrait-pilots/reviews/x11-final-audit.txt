@@ -1,0 +1,23 @@
+background    9886 rect   393216 nonzero cells hash a505bdc064d7c518f5174fb636a035a3730d2f472abc88f09a9d9bdc0f58689c
+effects      11123 rect    93172 nonzero cells hash 140b1b70167d2e41a5c0e4247edf041fef67477eb8d60829b19e0ababecc6481
+scripted     22509 rect   165598 nonzero cells hash 3eaf604c6eb15bbe7412eda96bc42210ae3f1ee0fbe22b70c0a12d0443eca490
+play          1754 rect     8911 nonzero cells hash f4be8fdbde9cfea5efb9ae1742d8d458eabb010068c87a9e8f6a4fb813e9623d
+GEN: 93 picker rows; independently hashed 6 material arrays; 3 tail + 2 earlier solo styles
+  spine-arcade: 2024 placed cells exactly match native material 85
+  barrel-arcade: 1881 placed cells exactly match native material 103
+  cascade-terrace: 3690 placed cells exactly match native material 85
+  rib-vault: 1140 placed cells exactly match native material 48
+  scalloped-vault: 1595 placed cells exactly match native material 53
+pilot-work/xeno/release/evidence/create.json: phase=create, failures=[]
+  plane hashes match this source: {'background': True, 'effects': True, 'scripted': True, 'play': True}
+pilot-work/xeno/release/evidence/reopen.json: phase=reopen, failures=[]
+  plane hashes match this source: {'background': True, 'effects': True, 'scripted': True, 'play': True}
+  acrobat: 13/13 witnessed gates; elapsed 1912 ticks; no motion error
+  return landmarks: ['Catch Deck', 'Dry Duct', 'Return Lip', 'Side Nook', 'Remeet Nacre Vestibule']
+pilot-work/xeno/release/evidence/capture.json: phase=capture, failures=[]
+  plane hashes match this source: {'background': True, 'effects': True, 'scripted': True, 'play': True}
+  rear toggle graphical delta: {'changed_samples': 40040, 'max_channel_delta': 0.89990234375, 'samples': 179595, 'scope': 'actual framebuffer pixels within the ordinary world view; UI labels excluded', 'stride': 2, 'threshold': 0.003}
+pilot-work/reviews/xeno/independent-polished/evidence/reopen.json: phase=reopen, failures=[]
+  plane hashes match this source: {'background': True, 'effects': True, 'scripted': True, 'play': True}
+  acrobat: 13/13 witnessed gates; elapsed 1912 ticks; no motion error
+  return landmarks: ['Catch Deck', 'Dry Duct', 'Return Lip', 'Side Nook', 'Remeet Nacre Vestibule']

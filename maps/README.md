@@ -10,3 +10,7 @@ These are prior builds, not new GEN output. Each ZIP contains an editable source
 | [Broken Orbital Biosphere: Polished](orbit-0001/README.md) | 1664×960 | [Download ZIP](../packs/orbit-0001-polished.zip) | Actual Workbench render |
 | [Ten Years Abandoned](orbit-0001/README.md) | 1664×960 | [Download ZIP](../packs/orbit-0001-abandoned.zip) | Actual Workbench render |
 | [Last Light](orbit-0001/README.md) | 1664×960 | [Download ZIP](../packs/orbit-0001-last-light.zip) | Actual Workbench render |
+
+## Portrait workshop
+
+[Open the first three portrait pilots and qualification notes](portrait-pilots/README.md).
