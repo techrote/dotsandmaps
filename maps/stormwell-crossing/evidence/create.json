@@ -1,0 +1,28 @@
+{
+	"checks": 16,
+	"completed": true,
+	"display": "headless",
+	"failures": [],
+	"generator_hash": "751a72a5a773683ed3c552e9619453ffabfa19a06305673fec3dab6f7016a2ae",
+	"godot": "4.7.2-stable (official)",
+	"material_clearance": {
+		"descent": 21.9317121994613,
+		"high": 26.0768096208106
+	},
+	"phase": "create",
+	"revision": "3af38ea9635445c4e415fef8acd688859fd26649",
+	"teardown": {
+		"cache_hits": 0,
+		"construction_usec": 204637,
+		"generation": 2,
+		"last_edit_usec": 0,
+		"layers": {},
+		"native_snapshot_calls": 3,
+		"native_world_count": 0,
+		"owns_play_world": false,
+		"pending_native_world_count": 0,
+		"pending_token": -1,
+		"retired_worlds": 3,
+		"session_id": "71c13e264729bef7af3bc0d86e95ddca"
+	}
+}
