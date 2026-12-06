@@ -27,6 +27,10 @@ Reference-mode append: “Infer the large silhouette, main voids, anchors and co
 
 First shared task: “Draw an abandoned side-view salvage robot statue on a low plinth. Give it a round sensor head with two aerials, a broad upper body, two arms attached visibly at the shoulders and two splayed legs attached visibly at the hips. Keep a readable gap between its legs and open air around its outline. No text or surrounding scenery.”
 
+### Tool and wording follow-up
+
+Use the [seven-tool JSON reference](tool-descriptions.json) and the [matched wording grid](wording-trials.md). The grid compares short and long plain, dense, figurative, and blended variants. Treat Scanline as model-backed in this evaluator; Direct JSON is the keyless fixture path. Do not call them both offline.
+
 ### Iteration and repair protocol
 
 The owner reports that models often leave Erase unused unless told about it and may plan more edit turns than granted. Treat these as hypotheses to check, not Terra results.
