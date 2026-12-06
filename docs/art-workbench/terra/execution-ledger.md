@@ -130,3 +130,14 @@ Saved and reopened `terra-tool-comparison`. Both basic winch arrays failed below
 ### Round 5 start protocol
 
 Use `terra-art-study-01-detail` as the read-only source, save a separate `terra-reference-studies` working copy. Ring drone source bounds (176,8,128,106), blank destination (320,8,128,106), joint Focus (176,8,272,106). For the crawler use its source (26,128,128,128) and blank destination (26,275,128,128); joint Focus (26,128,128,275). Enable Protect over the source only, set image scope to Focus and Context None. Test four combinations per subject: Image off/on × explicit landmarks absent/present. Use the same untouched target at the start of each, inspect and record before Undo, retain the winning outcome as a working milestone. IF source/target not visible as expected, adjust viewport and verify mapping before sending. ImageGen arbitrary attachment is unavailable here; this is native-reference following only. Do not overwrite owner, pilot or comparison saves.
+
+
+### Round 5 interim: drone, first three arms
+
+| Request | Image / anchors | Native changed | In / Out | Visual outcome |
+| --- | --- | ---: | ---: | --- |
+| 42 | Off / absent | 3028 | 542 / 1072 | Sideways tracked vehicle, no crescent or central aperture. |
+| 43 | On / absent | 2744 | 684 / 1886 | Readable open center and serrated right rim; left side opens up, fork drifts left rather than hanging below right. |
+| 44 | On / named | 5714 | 716 / 1623 | Smooth left and serrated right silhouette, but center almost completely solid despite naming negative space explicitly. |
+
+All three reached native application with zero exclusions/refusals. Wire inspection found one input message, no previous response ID, and `store:false` each time; only the Image arms carried an `input_image`. Undo restored the original empty target after each arm. #45 is the text-plus-anchors control; do not rank the full matrix until it and the crawler finish. An image can improve global silhouette without reliably preserving voids, and naming a feature is not proof that the model enacted it. Source Protect was enabled, but these zero-exclusion results do not establish overlap behavior.
