@@ -1,0 +1,11 @@
+# Hanging Gate: baked pilot and exit readability
+
+11:00 UTC wake, slot 01 only. Kept the verified chancel terrain byte-for-byte. Booted actual graphical Linux Workbench/Godot 4.7.2, built the same native setup with a stock Arcadelander at (60,1810) and Play-only Comfort, used the ordinary Save/Load controls, then ran the flight in a second process from that named save. Engine untouched and earlier chancel backup hash kept.
+
+- **21/21 graphical/save checks.** Named start `slot01-hanging-gate-pilot-draft`, SHA-256 `d458f3ce418f30a936807a7ad1f50ebe579e5aabc00489029f52e13e4c2b0b7b`. Ordinary reload restored actual actor position and pilot ID 1. Comfort visible play plane only. Exact material SHA-256 `366a356dcbfe48da035f500ab37dce8b919d8073081edf11160237652083ef62`.
+- **19/19 native route checks from that exact file.** Same 12/12 approach gates; real contact preceding t2519, lift gate t2657, 30 stable airborne exit ticks by t2893. Both ends match exact terrain. This verifies the touch-and-go, not parking.
+- **Actual player-scale graphics reviewed.** Spawn reads cleanly beside the tall rust truss; the berth and neighbouring ledges look almost identical in the native glass/metal crop. The exit currently lacks visual hierarchy, and the stock debug pilot label appears in the evidence view. Reject art admission, even with a working baked start. The review crop contains only Air, Aluminium Panel (114) and Grey Iron (62); it is nearly monochrome, not merely a bad preview palette.
+
+Next: test a small collision-neutral contrast marker on the underside/face of existing metal, not a new freehand structure or an in-world label. Select a contrasting stock material by name/ID/physical equivalence and actual native swatches (match the chancel's Brass only if the atlas and native checks support it). Keep the contact face and existing profile unchanged, compare matched actual crops, and rerun flights after promotion. Then exercise the ordinary portable launcher with a clean profile and verify the exact Windows BAT separately. No shipping ZIP, no settled berth, no low-speed camera comfort qualification, and no map 02 yet.
+
+[Graphical/save fixture](player-start.gd) · [Save receipt](native/player-start/receipt.json) · [Flight fixture](saved-berth-recovery.gd) · [Flight receipt](native/player-start/saved-flight-recovery.json).
