@@ -17,19 +17,19 @@ The current Model prompt flow is effectively one lane. The eight recent freehand
 
 **First acceptance demo:** A and B send to distinct regions or canvases; B can be edited while A waits; they return out of order and neither paints the other's target. Cancel B without cancelling A. Rearrange tabs and reopen saved results. Compare sequential versus overlapping time using the same two prompts.
 
-## 3. Let models react to each other’s art without racing
+## 3. Live jam: orchestration, prompts, Undo
 
-Start with **Propose against a named revision**, not unrestricted live writes. One model produces a proposed patch. A second may critique that revision or prepare a bounded replacement on a branch/scratch copy. Show side-by-side native previews, changed-cell overlays, seeds/settings and exact conflicts; let the operator accept one, combine disjoint edits, or send it back.
+Let 2–4 models directly edit the same canvas in a selected jam. Use the operator's prompt and optional roles (sculpt, carve, detail, revise) to coordinate. Let a lane see recent edits and choose whether to extend or overpaint them. Don't require reservations, branches, conflict approvals or a formal editor/critic hierarchy. A useful first scenario: one model carves vents while another reworks the hinge, then they have another look at the result.
 
-Once that works, try **live co-edit** in disjoint reserved regions. On overlap or a stale base revision, do not use last-writer-wins. Keep both proposals and require a fresh preview or explicit conflict decision. Route actual writes and Undo through the native history owner; preserve user edits. Cap model-to-model feedback rounds and charge the explicitly selected project for each request; no endless grading loop. A model message is an input, never permission to spend or write into another lane.
+Keep ordinary native **Undo/Redo** on the shared applied order. Attribute each applied batch to a model/lane, with its prompt, timestamp and actual edit result. When Undo would discard unrelated work, offer **optional action replay per model** from a named start: play every recorded batch or turn one model's edits off, scrub by turn, preview, then save the replay as a new variant. Replay applies recorded actions in their original order without making more API requests; it does not regenerate edits or promise other models would have chosen the same actions on a different history.
 
-**First acceptance demo:** lane A carves vents; lane B redesigns a nearby hinge. Both can preview against the same starting robot. Disjoint patches merge; two different edits to one cell are surfaced as a conflict and neither silently wins. Undoing an accepted change preserves unaffected work.
+**First acceptance demo:** two models work over the same robot, including an intentional edit to a previously drawn area. No modal conflict ceremony. Undo/Redo works. Replay from the saved start with one model omitted; preserve the original and label the replay as a counterfactual edit sequence.
 
 ## 4. Make the prompts and references easier to steer
 
 - **Attach reference…**: independent local PNG preview and removal; authoritative live canvas image remains separate from the visual reference. Only the live image gets a world-coordinate mapping.
 - **Prompt workbench**: named short Markdown Guidance profiles (freehand, carve, reference, revision); compact literal tool schemas, no conflicting built-in "paint" instruction during an erase-only run. Keep payload inspection and local logs separate from editable conversation. Offer a clear **omit history from this send** control instead of clearing history.
 - **Improve failure feedback**: distinguish malformed response, wrong operation fields, no-op and guard exclusions. Preserve the reply for a bounded repair and show expected schema by shape. No silent auto-fixing or retry that changes the benchmark.
-- **Collaboration ergonomics**: visible choice of Discuss / Propose / Develop / Review, then distinct preview/apply actions and clear stale-state explanations. Review and native approval are separate even with multiple lanes.
+- **Collaboration ergonomics**: visible choice of Discuss / Propose / Develop / Review, then distinct preview/apply actions and clear stale-state explanations. Keep proposal/review mode available when the operator wants it; it is not a requirement for live jam.
 
-I’d ship **rename + two lanes + independent receipt/Stop** first, then reference attachment, then bounded co-edit. Four simultaneous unreviewed writers would make the current failures harder to diagnose rather than fixing the wait.
+I’d ship **rename + two lanes + independent receipt/Stop** first, then reference attachment, then live jamming with optional per-model replay. Start with two lanes so we can check independence before opening it up to four.
