@@ -27,6 +27,17 @@ Reference-mode append: “Infer the large silhouette, main voids, anchors and co
 
 First shared task: “Draw an abandoned side-view salvage robot statue on a low plinth. Give it a round sensor head with two aerials, a broad upper body, two arms attached visibly at the shoulders and two splayed legs attached visibly at the hips. Keep a readable gap between its legs and open air around its outline. No text or surrounding scenery.”
 
+### Authoring-mode progression
+
+- **Direct first.** Use Direct JSON for the keyless fixture, then Model prompt for the first one-turn Terra run. Do not mix proposal mode into the baseline.
+- **Then a conversational trial, up to 12 turns.** Explore discussing composition and revising in small stages before committing the drawing. In this build, Direct Model prompt expects executable JSON, `[]` ends the run, and the Turns control sets an automatic request budget, not twelve review pauses. Do not grant a live canvas 12 unattended edits just to simulate a planning conversation. Start with short, manually reviewed exchanges and test what context can be retained without drawing; distinguish a genuine planning exchange from a sequence of paint batches.
+- **Collaborate after that.** Start with Guided on a disposable patch. Trace brief → proposal → preview → feedback/revision → approval → actual readback; record blocked transitions and distinguish preview from a native edit. Do not compare all collaboration modes before the Guided path is understood.
+- **Scanline is a separate repeatability check, not a shortcut to assume.** On matched simple filled shapes, repeat the same Scanline prompt/settings before comparing to ordinary primitives. Score local registration, malformed or empty responses, applied results and input/output tokens per usable result. Do not generalise from one successful bitmap.
+
+### Protect: separate the prompt from enforcement
+
+The owner previously saw models treat the protected rectangle as a target, and a one-cell overlap cause what appeared to be whole-operation refusal. Those are historical observations, not verified behavior on this evaluator. On disposable Hard Wall geometry, test three otherwise identical Direct JSON marks: no overlap, exactly one overlapping cell, and fully inside. Inspect both the in-bounds unprotected cells and protected cells; log refusal and skipped counters. This distinguishes clipping individual cells, rejecting an entire mark, and rejecting the entire edit batch; use a separate nonoverlapping sentinel mark in the same batch to tell the last two apart. Repeat with erase enabled. Then use matched model prompts that describe the boundary either just as a prohibition or as a positive writable target outside it, and score attempted targeting separately from whether the engine actually allowed a write.
+
 ### Tool and wording follow-up
 
 Use the [seven-tool JSON reference](tool-descriptions.json) and the [matched wording grid](wording-trials.md). The grid compares short and long plain, dense, figurative, and blended variants. Treat Scanline as model-backed in this evaluator; Direct JSON is the keyless fixture path. Do not call them both offline.
