@@ -1,0 +1,11 @@
+{
+  "willow-r3-backwater": {
+    "extent": [
+      2048,
+      1024
+    ],
+    "actor": "arcadelander",
+    "actor_id": 1,
+    "sha256": "eaa207917ee26398e5e06cd6fbbbe53a2b86dcc8a685501dae138979cbb1e260"
+  }
+}

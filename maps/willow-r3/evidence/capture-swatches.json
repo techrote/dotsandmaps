@@ -1,0 +1,57 @@
+{
+	"actor": "arcadelander",
+	"checks": 21,
+	"completed": true,
+	"display": "X11",
+	"failures": [],
+	"framebuffers": {
+		"native-material-swatches": {
+			"content_scale_factor": 1.0,
+			"pixels": [
+				1480,
+				832
+			],
+			"window_size": [
+				1480,
+				850
+			]
+		}
+	},
+	"godot": "4.7.2-stable (official)",
+	"hash_scope": {
+		"play": "native material readback",
+		"rear": "stored native scene layout, not instantiated until opt-in"
+	},
+	"hashes": {
+		"background": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+		"effects": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+		"play": "dd11ef4285682148fef9517f87e3c37dfe15b951a3f83711d0f32ff66b0c1098",
+		"scripted": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541"
+	},
+	"optics": {
+		"id": "willow-backwater-comfort",
+		"scene_version": 3,
+		"sha256": "088a067928d3e8c49a9fee95f100cc58120bababba6b083af0d95426bbb57bee",
+		"static_focus": true,
+		"zero_parallax": true
+	},
+	"phase": "capture-swatches",
+	"physics": "Rapier2D",
+	"rear_effective_visible": [],
+	"revision": "3af38ea9635445c4e415fef8acd688859fd26649",
+	"teardown": {
+		"cache_hits": 0,
+		"construction_usec": 25597,
+		"generation": 2,
+		"last_edit_usec": 0,
+		"layers": {},
+		"native_snapshot_calls": 3,
+		"native_world_count": 0,
+		"owns_play_world": false,
+		"pending_native_world_count": 0,
+		"pending_token": -1,
+		"retired_worlds": 3,
+		"session_id": "db903fa3ecf3b39c9838cba89827a340"
+	},
+	"world_x": 0.0
+}

@@ -1,0 +1,154 @@
+{
+	"actor": "arcadelander",
+	"checks": 39,
+	"completed": true,
+	"display": "X11",
+	"failures": [],
+	"framebuffers": {
+		"quiet-backwater-after": {
+			"content_scale_factor": 1.0,
+			"pixels": [
+				1480,
+				832
+			],
+			"window_size": [
+				1480,
+				850
+			]
+		},
+		"quiet-backwater-before": {
+			"content_scale_factor": 1.0,
+			"pixels": [
+				1480,
+				832
+			],
+			"window_size": [
+				1480,
+				850
+			]
+		},
+		"willow-crowns-after": {
+			"content_scale_factor": 1.0,
+			"pixels": [
+				1480,
+				832
+			],
+			"window_size": [
+				1480,
+				850
+			]
+		},
+		"willow-crowns-before": {
+			"content_scale_factor": 1.0,
+			"pixels": [
+				1480,
+				832
+			],
+			"window_size": [
+				1480,
+				850
+			]
+		}
+	},
+	"godot": "4.7.2-stable (official)",
+	"hash_scope": {
+		"play": "native material readback",
+		"rear": "stored native scene layout, not instantiated until opt-in"
+	},
+	"hashes": {
+		"background": "44d710ec895473fb82d03544a49e9a9d2f0fcaca10028c250ea62ab87f33957f",
+		"effects": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8",
+		"play": "8b5f60601a3e27af462fbaf5153e70e7e7c8fc1132aef02468189f2f9936b7ee",
+		"scripted": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8"
+	},
+	"hydrology": {
+		"after": {
+			"bank": [
+				1117,
+				1479
+			],
+			"crest_y": 782,
+			"outside_authored_bank_columns": 0,
+			"water_cells": 21147,
+			"wood_in_channel_columns": 0,
+			"xmax": 1478,
+			"xmin": 1117
+		},
+		"before": {
+			"bank": [
+				1117,
+				1479
+			],
+			"crest_y": 783,
+			"outside_authored_bank_columns": 0,
+			"water_cells": 21026,
+			"wood_in_channel_columns": 0,
+			"xmax": 1478,
+			"xmin": 1118
+		},
+		"native_ticks": 256
+	},
+	"matter": {
+		"11": {
+			"after": 96011,
+			"before": 32526,
+			"center_y_after": 597.44779244045,
+			"center_y_before": 587.168419110865,
+			"changed": 63485
+		},
+		"2": {
+			"after": 861,
+			"before": 861,
+			"center_y_after": 727.579558652729,
+			"center_y_before": 725.413472706156,
+			"changed": 190
+		},
+		"3": {
+			"after": 21147,
+			"before": 21026,
+			"center_y_after": 817.025819265144,
+			"center_y_before": 817.076286502426,
+			"changed": 143
+		},
+		"7": {
+			"after": 3670,
+			"before": 3670,
+			"center_y_after": 568.244686648501,
+			"center_y_before": 568.244686648501,
+			"changed": 0
+		},
+		"83": {
+			"after": 14341,
+			"before": 14341,
+			"center_y_after": 601.83055574925,
+			"center_y_before": 601.83055574925,
+			"changed": 0
+		}
+	},
+	"optics": {
+		"id": "willow-backwater-comfort",
+		"scene_version": 3,
+		"sha256": "088a067928d3e8c49a9fee95f100cc58120bababba6b083af0d95426bbb57bee",
+		"static_focus": true,
+		"zero_parallax": true
+	},
+	"phase": "capture-flow",
+	"physics": "Rapier2D",
+	"rear_effective_visible": [],
+	"revision": "3af38ea9635445c4e415fef8acd688859fd26649",
+	"teardown": {
+		"cache_hits": 0,
+		"construction_usec": 95765,
+		"generation": 2,
+		"last_edit_usec": 0,
+		"layers": {},
+		"native_snapshot_calls": 3,
+		"native_world_count": 0,
+		"owns_play_world": false,
+		"pending_native_world_count": 0,
+		"pending_token": -1,
+		"retired_worlds": 3,
+		"session_id": "2db6a3ce946ed53d55196f7d767b62ef"
+	},
+	"world_x": 0.0
+}
