@@ -1,0 +1,71 @@
+@echo off
+setlocal EnableExtensions DisableDelayedExpansion
+set "LABEL=@LABEL@"
+set "REVISION=3af38ea9635445c4e415fef8acd688859fd26649"
+set "MAPDIR=%~dp0"
+set "KIT=%MAPDIR%.."
+if not exist "%KIT%\evaluation-manifest.json" set "KIT=%MAPDIR%..\.."
+if not exist "%KIT%\evaluation-manifest.json" set "KIT=%MAPDIR%."
+if not exist "%KIT%\Open Workbench.cmd" goto wrongkit
+if not exist "%KIT%\Godot_v4.7-stable_win64_console.exe" goto wrongkit
+if not exist "%KIT%\godot\project.godot" goto wrongkit
+findstr /I /C:"%REVISION%" "%KIT%\evaluation-manifest.json" >nul 2>&1
+if errorlevel 1 goto wrongkit
+if not exist "%MAPDIR%setup-%LABEL%.json" goto missing
+if not exist "%MAPDIR%launch-portrait.gd" goto missing
+pushd "%KIT%" || goto wrongkit
+set "KIT=%CD%"
+set "APPDATA=%KIT%\userdata\roaming"
+set "LOCALAPPDATA=%KIT%\userdata\local"
+set "XDG_DATA_HOME=%APPDATA%"
+set "CYBERSAND_SOURCE_REVISION=%REVISION%"
+set "EXE=%KIT%\Godot_v4.7-stable_win64_console.exe"
+set "SAVE=setup-%LABEL%.json"
+set "DEST=%APPDATA%\Godot\app_userdata\Cyber Sand Reference Sandbox\workbench"
+if not exist "%DEST%\." mkdir "%DEST%"
+if not exist "%DEST%\." goto installerror
+if not exist "%DEST%\%SAVE%" goto copy
+fc /b "%MAPDIR%%SAVE%" "%DEST%\%SAVE%" >nul 2>&1
+if errorlevel 1 goto conflict
+goto game
+:copy
+copy /b /-y "%MAPDIR%%SAVE%" "%DEST%\%SAVE%" <nul >nul
+if errorlevel 1 goto installerror
+:game
+echo Preparing the Strata 004 Workbench...
+"%EXE%" --headless --audio-driver Dummy --path "%KIT%\godot" --editor --import
+if errorlevel 1 goto launcherror
+if not exist "%KIT%\godot\.godot\extension_list.cfg" goto launcherror
+if /i "%~1"=="--smoke" goto smoke
+"%EXE%" --path "%KIT%\godot" --rendering-method gl_compatibility --rendering-driver opengl3 --script "%MAPDIR%launch-portrait.gd" -- --portrait "%LABEL%"
+goto returned
+:smoke
+"%EXE%" --headless --audio-driver Dummy --path "%KIT%\godot" --script "%MAPDIR%launch-portrait.gd" -- --portrait "%LABEL%" --check-only
+:returned
+set "CODE=%ERRORLEVEL%"
+popd
+if "%CODE%"=="0" exit /b 0
+goto failure
+:conflict
+echo A different save named %SAVE% already exists. It was NOT overwritten.
+echo Rename or back up that save first, then double-click this BAT again.
+goto stop
+:installerror
+echo Could not copy the pilot save into the evaluator's portable userdata.
+echo Check that the extracted evaluator folder is writable.
+goto stop
+:launcherror
+echo Workbench preparation failed. See the Godot output above.
+:stop
+popd
+:failure
+if /i not "%~1"=="--smoke" pause
+exit /b 1
+:missing
+echo Extract the whole launcher ZIP. The BAT, GDScript and save must stay together.
+goto failure
+:wrongkit
+echo Move the entire pilot folder inside the extracted Strata 004 build folder.
+echo It must be the matching evaluator, revision %REVISION%.
+echo The build folder contains Open Workbench.cmd, evaluation-manifest.json and godot.
+goto failure

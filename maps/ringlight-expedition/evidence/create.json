@@ -1,0 +1,38 @@
+{
+	"actor": "arcadelander",
+	"checks": 215,
+	"completed": true,
+	"display": "headless",
+	"failures": [],
+	"godot": "4.7.2-stable (official)",
+	"hashes": {
+		"background": "0e238fabc75df6a1efa01a71a6a4389b7be40374f2871c2256f1a3c4ab6a994a",
+		"effects": "653fd3362aa49d8f513ccccd9af1e7a481c8b9ebdbf5b99cbbaf426af6256dfe",
+		"play": "4b6d11e7ba850811f2824d8d18da07619a5cb7e7fe2e8f34d7fe17b15682be5c",
+		"scripted": "f088d8fa9ed50eb18919a7b50e3859c7d6207cbf55666b54ae9f1b0b2771420d"
+	},
+	"optics": {
+		"id": "ringlight-sky-static",
+		"scene_version": 3,
+		"sha256": "d3d8437f9e57b96758ca26507df79f784e774b242715f9672a570552acac8b0c",
+		"static_focus": true,
+		"zero_parallax": true
+	},
+	"phase": "create",
+	"physics": "Rapier2D",
+	"revision": "3af38ea9635445c4e415fef8acd688859fd26649",
+	"teardown": {
+		"cache_hits": 0,
+		"construction_usec": 281414,
+		"generation": 2,
+		"last_edit_usec": 16233,
+		"layers": {},
+		"native_snapshot_calls": 3,
+		"native_world_count": 0,
+		"owns_play_world": false,
+		"pending_native_world_count": 0,
+		"pending_token": -1,
+		"retired_worlds": 3,
+		"session_id": "69cd90e46b2ecc3d9da0d1ac578dda39"
+	}
+}

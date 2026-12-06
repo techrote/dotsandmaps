@@ -1,0 +1,20 @@
+{
+  "v1_sha256": "793c9c82552b202e58e62ac50eb9ee3bdef63f7ed1f1b1cb25ac87046c15bae0",
+  "shipped_sha256": "56c09778c26b564975d1f0ebf9e4ba8797772407031a37b982eda66efd712176",
+  "same_starting_setup": true,
+  "same_play_plane": true,
+  "same_play_material_le16": "4b6d11e7ba850811f2824d8d18da07619a5cb7e7fe2e8f34d7fe17b15682be5c",
+  "same_scene_extent_and_presentation": true,
+  "v1_materials": {
+    "background": "647e687c8a4f6b971db343405a30f4e6f551aea28687d390456b7487d997b8e0",
+    "effects": "2f6e76a177c2bd9f97087d5e748018080d8b2aca759bd6ddc4a2314dc45ffc22",
+    "play": "4b6d11e7ba850811f2824d8d18da07619a5cb7e7fe2e8f34d7fe17b15682be5c",
+    "scripted": "4301fb9afc3e9d517429f5425de3cbb0e00705e003d78fd70d67e726b451fbf5"
+  },
+  "shipped_materials": {
+    "background": "0e238fabc75df6a1efa01a71a6a4389b7be40374f2871c2256f1a3c4ab6a994a",
+    "effects": "653fd3362aa49d8f513ccccd9af1e7a481c8b9ebdbf5b99cbbaf426af6256dfe",
+    "play": "4b6d11e7ba850811f2824d8d18da07619a5cb7e7fe2e8f34d7fe17b15682be5c",
+    "scripted": "f088d8fa9ed50eb18919a7b50e3859c7d6207cbf55666b54ae9f1b0b2771420d"
+  }
+}

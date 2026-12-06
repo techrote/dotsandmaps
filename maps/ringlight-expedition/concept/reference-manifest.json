@@ -1,0 +1,195 @@
+{
+  "public_repo": "techrote/sandmapsreference",
+  "revision": "cf8b8f9e7bb4c4d22312be141555bc41250d3c6a",
+  "strip": [
+    3840,
+    285
+  ],
+  "strip_sha256": "5e134ac5295732c2e8c1cdecfd14165bdd9ae8598c67860bf9e169ba97e86baa",
+  "sources": [
+    {
+      "id": "shore-0011",
+      "beat": "Nacre shoals",
+      "title": "porous_reef_lagoons",
+      "sha256": "0c23bbcaa64a2ef962a45cdf66d9f2a9dcefd34c4afe8b44501f2d2d4e92f6bd",
+      "url": "https://raw.githubusercontent.com/techrote/sandmapsreference/cf8b8f9e7bb4c4d22312be141555bc41250d3c6a/artwork/shorelines_wetlands/batch1/porous_reef_lagoons-limestone_marsh-bright_mist.png",
+      "original_size": [
+        1774,
+        887
+      ],
+      "crop_original_px": [
+        140.05263157894728,
+        0.0,
+        1633.9473684210527,
+        887.0
+      ],
+      "strip_box_px": [
+        0,
+        0,
+        480,
+        285
+      ]
+    },
+    {
+      "id": "biome-0039",
+      "beat": "Sail meadow",
+      "title": "Low alien sail garden",
+      "sha256": "56e96528e5f3c469d760f14b49b14564434d40700d7bf3a1e3cac03d2f71b73c",
+      "url": "https://raw.githubusercontent.com/techrote/sandmapsreference/cf8b8f9e7bb4c4d22312be141555bc41250d3c6a/artwork/living_landscapes/batch2/low_alien_sail_garden.png",
+      "original_size": [
+        1672,
+        941
+      ],
+      "crop_original_px": [
+        43.578947368421154,
+        5.684341886080802e-14,
+        1628.4210526315787,
+        941.0
+      ],
+      "strip_box_px": [
+        480,
+        0,
+        960,
+        285
+      ]
+    },
+    {
+      "id": "strat-0039a",
+      "beat": "Crystal rain",
+      "title": "crystal_cascade_rootwood",
+      "sha256": "83667b29a1536e264a704f27892ae788aa052ee26b1a8e04b67bedc0ac93472c",
+      "url": "https://raw.githubusercontent.com/techrote/sandmapsreference/cf8b8f9e7bb4c4d22312be141555bc41250d3c6a/artwork/rock_ice_caverns/batch1/crystal_cascade_rootwood-crystal_cave_route-luminous_mystery.png",
+      "original_size": [
+        1672,
+        941
+      ],
+      "crop_original_px": [
+        43.578947368421154,
+        5.684341886080802e-14,
+        1628.4210526315787,
+        941.0
+      ],
+      "strip_box_px": [
+        960,
+        0,
+        1440,
+        285
+      ]
+    },
+    {
+      "id": "biome-0007",
+      "beat": "Lantern forest",
+      "title": "bioluminescent_moonlit_forest",
+      "sha256": "0ab1ed5ad27e32424accf6ee6d48f1824e93dd9f68033772ba9467c4ed2dee91",
+      "url": "https://raw.githubusercontent.com/techrote/sandmapsreference/cf8b8f9e7bb4c4d22312be141555bc41250d3c6a/artwork/living_landscapes/batch1/bioluminescent_moonlit_forest-moonlit_forest_steps-eerie_solitude.png",
+      "original_size": [
+        1672,
+        941
+      ],
+      "crop_original_px": [
+        43.578947368421154,
+        5.684341886080802e-14,
+        1628.4210526315787,
+        941.0
+      ],
+      "strip_box_px": [
+        1440,
+        0,
+        1920,
+        285
+      ]
+    },
+    {
+      "id": "techn-0012",
+      "beat": "Leviathan bones",
+      "title": "xenofossil_observatory",
+      "sha256": "d0854552b20b3d45c9312748e8e704f88bdb23cc999d86f9349fd386c3c306df",
+      "url": "https://raw.githubusercontent.com/techrote/sandmapsreference/cf8b8f9e7bb4c4d22312be141555bc41250d3c6a/artwork/technical_interiors/batch1/xenofossil_observatory-fossil_research_cavern-eerie_bioluminescence.png",
+      "original_size": [
+        1672,
+        941
+      ],
+      "crop_original_px": [
+        43.578947368421154,
+        5.684341886080802e-14,
+        1628.4210526315787,
+        941.0
+      ],
+      "strip_box_px": [
+        1920,
+        0,
+        2400,
+        285
+      ]
+    },
+    {
+      "id": "strat-0090",
+      "beat": "Blackglass reach",
+      "title": "cinderfall_hollow",
+      "sha256": "5abb0aecc19d2afba643744dc744674860c3687cacd0453fa0dd74140de1731e",
+      "url": "https://raw.githubusercontent.com/techrote/sandmapsreference/cf8b8f9e7bb4c4d22312be141555bc41250d3c6a/artwork/rock_ice_caverns/batch1/cinderfall_hollow-lava_arch-molten_dread.png",
+      "original_size": [
+        1672,
+        941
+      ],
+      "crop_original_px": [
+        43.578947368421154,
+        5.684341886080802e-14,
+        1628.4210526315787,
+        941.0
+      ],
+      "strip_box_px": [
+        2400,
+        0,
+        2880,
+        285
+      ]
+    },
+    {
+      "id": "strat-0003",
+      "beat": "Aurora scar",
+      "title": "alien_energy_scar",
+      "sha256": "13bf4e86bc508cf4b74bd703799fa58b8a5d9d59f433ed6d34a0b52600eff962",
+      "url": "https://raw.githubusercontent.com/techrote/sandmapsreference/cf8b8f9e7bb4c4d22312be141555bc41250d3c6a/artwork/rock_ice_caverns/batch1/alien_energy_scar-energy_fissure-alien_sublimity.png",
+      "original_size": [
+        1672,
+        941
+      ],
+      "crop_original_px": [
+        43.578947368421154,
+        5.684341886080802e-14,
+        1628.4210526315787,
+        941.0
+      ],
+      "strip_box_px": [
+        2880,
+        0,
+        3360,
+        285
+      ]
+    },
+    {
+      "id": "techn-0013",
+      "beat": "Ringlight haven",
+      "title": "ringworld_crystal_colony",
+      "sha256": "873f4d51b15cb77a0b4d2dc5130fef0f6f3bbdedec5fea786790930c16f41626",
+      "url": "https://raw.githubusercontent.com/techrote/sandmapsreference/cf8b8f9e7bb4c4d22312be141555bc41250d3c6a/artwork/technical_interiors/batch1/ringworld_crystal_colony-xenobiome_colony-violet_frontier.png",
+      "original_size": [
+        1672,
+        941
+      ],
+      "crop_original_px": [
+        43.578947368421154,
+        5.684341886080802e-14,
+        1628.4210526315787,
+        941.0
+      ],
+      "strip_box_px": [
+        3360,
+        0,
+        3840,
+        285
+      ]
+    }
+  ]
+}
