@@ -1,0 +1,33 @@
+# Terra test programme: execution ledger
+
+Owner authorized the full programme and continuous lunch work on 2026-12-06. The issue visible in dotsandmaps is the older portrait-map programme (#1), not this experiment. Follow the agreed [Terra protocol](RESEARCH.md), eight-round coverage below and any more recent owner corrections. No CyberSand edits or ChatGPT Work/Codex Work. Windows evaluator source `933871a1381bc0c5283886bacde718dfd77cbed9`. Graphical Art Workbench, owner-configured `gpt-5.6-terra`; no alternate API path.
+
+| Round | Planned checks | Status at 10:00 UTC |
+| --- | --- | --- |
+| 1. Keyless native control | Draw + erase, Focus edge, Undo/Redo | Done in [baseline](direct-baseline.md). Further direct authoring uses Model prompt, not Direct JSON. |
+| 2. Freehand Guidance | Stock/F1; two briefs; swap positions, eight patches | Active in `terra-freehand-comparison`; first stock request started. |
+| 3. Wording | Short/long × plain/precise/figurative/blended × two subjects | [Prompt arms](wording-trials.md) prepared; no scored run yet. |
+| 4. Tool instructions | Stock vs supplemental compact glossary; fixed shapes then simple/expanded sets | [Tool notes](tool-descriptions.json) ready. Explicit field names fixed a pilot schema failure, not a matched comparison. |
+| 5. Reference following | Native local synthetic reference crop + anchors and matched text-only controls | Available via focused Image; independent ImageGen PNG attachment is not supported in this build. See [bridge options](imagegen-reference-bridge.md). |
+| 6. Erase and Protect | Stock/erase-specific, protected boundary, one-cell overlap and sentinel, native versus model behavior | [Matched hand-cut witness](playbooks/hand-cut.md) completed (0 vs 40 removed). Protect checkbox live check and matched repeats remain. |
+| 7. Layering and continuity | Image, context and finite turns; record cap-state before extension; native depth roles independently checked | Wire Context None confirmed for earlier requests. Multi-turn/plane checks still open. |
+| 8. Other modes | Repeated Scanline, Stop, Structured Collaborate request/preview/revision/write boundaries | [Source audit](collaborate-workflow.md), live witnesses still open. |
+
+## Round 2 grid (all 128×128)
+
+Hard Wall 58; Rectangle, Disc, Line, Pixels only; same exact material and tool contract; Image, Full view, Erase, Protect off; Context None; 1 turn; 4,096 max output; 180 s timeout. The lower cap is a fixed small-patch control, not a cap for detailed art. Use 16K for art/detail work away from this fixed comparison. Stock and F1 are the only Guidance variants here.
+
+| Row | Brief | First patch | Second patch |
+| --- | --- | --- | --- |
+| y20 | A, salvage statue | stock x20 | F1 x175 |
+| y20 | A repeat, roles reversed | F1 x330 | stock x485 |
+| y175 | B, inspection crawler | F1 x20 | stock x175 |
+| y175 | B repeat, roles reversed | stock x330 | F1 x485 |
+
+A: “Draw an abandoned side-view salvage robot statue on a low plinth. Give it a round sensor head with two aerials, a broad upper body, two arms attached visibly at the shoulders and two splayed legs attached visibly at the hips. Keep a readable gap between its legs and open air around its outline. No text or surrounding scenery.”
+
+B: “Draw one squat scrap inspection crawler in side view, with an asymmetric wedge shell, a short periscope, three bent legs visibly attached to the shell and three distinct feet. Leave clear air between the legs and beneath the shell. No text, ground or scenery.”
+
+Preserve failed rows, never retry one unilaterally into a benchmark patch. Change one variable at a time. Coded logs identify mode/focus/variant and native outcome; don't publish local traffic, credentials or old conversations. Inspect saved outputs visually before accepting. Working save plus selected checkpoints only; exact original robot studies remain separate. Finish four authored canvases if the live controls permit, not one file per test tile.
+
+Fallback wake is only to resume an interrupted/incomplete run; no duplicate active Windows input. Stop at owner request, pause/takeover or real blocker. Continue from the most recent durable row and verified named save. Cost display is not account billing evidence; use finite reviewed runs and do not escalate into high-volume unattended use while complimentary classification is unknown.
