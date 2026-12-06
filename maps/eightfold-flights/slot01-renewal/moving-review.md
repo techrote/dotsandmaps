@@ -1,0 +1,7 @@
+# Slot 01 moving Follow Selected review
+
+Pinned Strata 004 3af38ea9635445c4e415fef8acd688859fd26649, Godot 4.7.2 with Linux graphical llvmpipe and Rapier, stock Arcadelander and Play-only Comfort. Candidate exact named save SHA-256 320d8450be3fceca4837fb95298b022d270907adc50b41d997181d3c20014a6d; control exact named save d458f3ce418f30a936807a7ad1f50ebe579e5aabc00489029f52e13e4c2b0b7b. Candidate changes 98 underside cells only, Aluminium Panel 114 to Brass Panel 119.
+
+Both real graphical passes returned 21/21, with all 12 flown approach gates, 12+ consecutive true contact ticks, subsequent lift, and 30 stable exit ticks without teleporting. Candidate lift/airborne/exit at t2518/2692/2930; control t2516/2662/2899. The scheduled graphical camera and timing differ, so these are successful trials, not deterministic equivalence. No settled parking. Both runs produced Follow Selected screenshots at t2100/2424/2657/2893. Matched inspection at t2424 and t2657: the brass tip distinctly singles out the lowest lip and does not obscure the pilot, but does not itself communicate the exit direction. Retain it as local landmark, not route signage.
+
+Next: clean isolated profile using the stock graphical application and normal save load (no custom launch script for this check), then fresh flown coverage of both primary and alternate routes from this exact deliverable. Windows BAT remains unqualified; no finished map yet.
