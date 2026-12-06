@@ -5,6 +5,10 @@ Original CyberSand canvases, playable archives, and field notes for going from *
 **Three maps · six archived editions**  
 [Browse the map archive](maps/README.md) · [Open the authoring knowledge base](docs/README.md) · [Material atlas](material-atlas-12-26.png)
 
+## Concept gallery
+
+[Portrait Atlas and shared tags](gallery/README.md): 36 source studies across three portrait themes, filterable by layout, route, open space, materials and atmosphere. These are art references, not playable saves.
+
 ## Map shelf
 
 | **Last Light** | **Sandfall Aquifer** |
