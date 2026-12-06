@@ -165,3 +165,19 @@ The matched live erase test already ran as #6/#7 (see the hand-cut playbook): sa
 ## Round 7: Short layered paint sequences
 
 Start with the saved reference canvas, using a blank 128-square Focus at (320,128). Image on, Full view off, 16K cap, three automatic turns, only the test Focus crop. Stages are shell with an open core, lower-right forked wrist, then upper-left short sensor stalk, one per response. Keep no more than one in-place milestone per canvas. Inspect which requests carry a refreshed crop and whether the next reply really builds on it. Begin with Context None; before testing Compacted independently verify that prior request state can be isolated without leaking unrelated owner content. One entry in the output ledger per actual provider request, not per requested turn.
+
+
+| Request | Crop | Native result | In / Out |
+| --- | --- | --- | ---: |
+| 51 | Image | 2,868 changed: open C-shell | 690 / 505 |
+| 52 | Refreshed Image | 254 changed: lower-right fork | 754 / 367 |
+| 53 | Refreshed Image | 66 changed: upper-left sensor | 752 / 450 |
+| 54 | None | 3,150 changed: broader C-shell | 590 / 260 |
+| 55 | None | 392 changed: fork with less convincing attachment | 654 / 358 |
+| 56 | None | Drawing array rejected; top-left sensor absent | 652 / 275 |
+
+All admitted turns had zero exclusions/refusals. Both arms Context None, same three-turn instruction, adjacent Focus origins (320,128) and (470,128), same size. Saved both in place on `terra-reference-studies` as finished baseline and experimental incomplete comparison. Image PNG hashes differ across 51/52/53, confirming refresh on actual edits. Separately, measured a finite injected prior **native result summary** in both arms after turn one, even when Context None suppresses prior conversation. The image arm had one input message each, no previous response ID and `store:false`. Thus “None” is not “no continuity” within an automatic run. Neither arm inherited the prior guard-test prompt. These are single runs at different origins; compare actual joins and negative space visually, don't generalize the one parser failure to image vs text. The three requested image stages finished; no additional automatic turns granted. Compacted and Full were not sent against this existing mixed traffic session.
+
+## Round 8: Scanline and Collaborate
+
+Exact Scanline coupon, separate 64×64 blank patches, Context None and Image off: 12×4 top bar, 4×12 vertical stem, one detached dot, 97 expected native cells using Focus-local coordinates. Repeat the same brief, then use Model prompt to compare the ordinary primitive path. Verify exact material readback per cell, no off-patch or accidental prior use. Only genuinely new process/form results earn a durable snapshot; the coupon is not a piece of art. Structured Collaborate is the test for a prose planning loop with no native writes before explicit approval, not a 12-turn Direct substitute.
