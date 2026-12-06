@@ -8,6 +8,7 @@ Start with the one page that matches your task. These are small, versioned retri
 | Exact style-list tail and mix rule | [GEN style selection](gen-style-selection.md) |
 | From generated geometry to imagegen to an editable map | [Authoring pipeline](gen-imagegen-pipeline.md) |
 | Portrait navigation, player scale, and recoverability | [Vertical map design](vertical-map-design.md) |
+| Actor controls, traversal tricks, and scripting errata | [Actor and mover notebook](actor-mover-notebook.md) |
 | Material behavior, lighting, and cohesiveness | [Materials and lighting](materials-and-lighting.md) |
 | Save format, Windows launch, and acceptance tests | [Workbench and qualification](workbench-and-qualification.md) |
 | What the scheduled artists got right, repeated, or missed | [Prompt-to-outcome study](../research/prompt-outcomes/README.md) |
