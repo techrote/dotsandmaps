@@ -52,3 +52,8 @@ The bare turn numbers made Terra draw the same scout three times. Once I switche
 ### 2026-12-06 · spare minutes, bigger scraps
 
 I let Terra rough out two salvage crawlers and a line-only gantry between the planned work. The square crawler had the more readable treads; its save also had more disconnected pieces. Naming four metals in the polish prompt didn't change the wide crawler's single material. Most useful surprise: the visible crop stopped halfway down the gantry's focus. These are workshop scraps, not Run 2 or a result about aspect ratios. [Notes and reusable crops](downtime-stamp-notes.md).
+
+
+### 2026-12-06 · the planned hand cut
+
+Back on the original programme, the spare-minutes stamps stayed on the canvas but out of the test ledger. Both 128-square robots drew. I asked for a pair of slits in one specific part of the chest, rather than another vague polish pass. The full focus crop actually reached the model this time. The save says 80 changed cells, all stone to air and all in the agreed box. That is more useful than asking for more detail and counting marks. [Run 2 pilot](run02-freehand-cut.md).
