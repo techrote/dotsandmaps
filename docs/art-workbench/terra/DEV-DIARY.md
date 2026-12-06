@@ -28,3 +28,10 @@ The scrapyard crawler was already the keeper. Terra drew all the right cut marks
 ### 2026-12-06 · a crescent with nothing in it
 
 Without an image, “salvage drone” became a tracked vehicle. With the crop on, I got the recognizable ring back, but the nearer claw moved across the opening. I then named the smooth left rim, serrated right rim and empty middle, and Terra drew the two rims and filled the middle. Same reference pixels. That’s a better argument for scoring the hole itself than for stuffing more adjectives into the brief. Next up: see if the short crawler holds onto its legs and vent slashes, then test a separate cut pass where a silhouette alone isn't enough. The [ledger](execution-ledger.md) has the native counts and the controls.
+
+
+### 2026-12-06 · three turns, three actual pictures
+
+The C-shaped drone finally got drafted the way I’d ask a person to do it: shell, claw, sensor. The preview sent to Terra actually changed between turns. Even with Context None the panel tells Terra what the last batch did, so the text-only run nearly made it too. It drew the shell and the claw, then the last reply wouldn't parse. I kept both on one sheet, not six versions. A separate check crossed a disposable guard line: Protect clipped precisely two cells and let the rest through. Don't confuse that with the stricter Collaborate preview policy.
+
+Scanline and ordinary shapes both placed the little L and its detached dot exactly. The two Scanline replies used more than a twofold spread in output tokens to make the same 97 cells. Optimising the format looks useful, but a single nice run still isn't a benchmark.
