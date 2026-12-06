@@ -1,0 +1,424 @@
+{
+	"berth": {
+		"contact_ticks": 12,
+		"deck_y": 1998,
+		"handoff_tick": 2428,
+		"longest_unpowered_dwell": 0,
+		"samples": [
+			{
+				"contacts": 1,
+				"event": "lift_requested_from_confirmed_deck_contact",
+				"position": [
+					1060.89538574219,
+					1990.90600585938
+				],
+				"rotation": -0.121858179569244,
+				"tick": 2522,
+				"velocity": [
+					-10.5498151779175,
+					-9.34563446044922
+				]
+			},
+			{
+				"contacts": 1,
+				"exit_dwell": 0,
+				"position": [
+					1060.89538574219,
+					1990.90600585938
+				],
+				"rotation": -0.121858179569244,
+				"speed": 14.0939521789551,
+				"tick": 2522
+			},
+			{
+				"contacts": 0,
+				"exit_dwell": 0,
+				"position": [
+					1055.58715820312,
+					1984.22021484375
+				],
+				"rotation": 0.0590534061193466,
+				"speed": 19.7829151153564,
+				"tick": 2552
+			},
+			{
+				"contacts": 0,
+				"exit_dwell": 0,
+				"position": [
+					1051.17150878906,
+					1975.22973632812
+				],
+				"rotation": 0.40601322054863,
+				"speed": 19.2469825744629,
+				"tick": 2582
+			},
+			{
+				"contacts": 0,
+				"exit_dwell": 0,
+				"position": [
+					1049.89575195312,
+					1966.12573242188
+				],
+				"rotation": 0.454420983791351,
+				"speed": 17.2327194213867,
+				"tick": 2612
+			},
+			{
+				"contacts": 0,
+				"exit_dwell": 0,
+				"position": [
+					1051.97338867188,
+					1958.40124511719
+				],
+				"rotation": 0.28865572810173,
+				"speed": 14.5559167861938,
+				"tick": 2642
+			},
+			{
+				"contacts": 0,
+				"exit_dwell": 0,
+				"position": [
+					1055.75561523438,
+					1953.01550292969
+				],
+				"rotation": 0.0435986779630184,
+				"speed": 11.6407976150513,
+				"tick": 2672
+			},
+			{
+				"contacts": 0,
+				"event": "airborne_above_deck",
+				"position": [
+					1056.38488769531,
+					1952.27856445312
+				],
+				"tick": 2677
+			},
+			{
+				"contacts": 0,
+				"exit_dwell": 0,
+				"position": [
+					1058.71240234375,
+					1949.41174316406
+				],
+				"rotation": -0.533046722412109,
+				"speed": 6.1498818397522,
+				"tick": 2702
+			},
+			{
+				"contacts": 0,
+				"exit_dwell": 0,
+				"position": [
+					1057.4384765625,
+					1947.15661621094
+				],
+				"rotation": -0.974145412445068,
+				"speed": 11.0116186141968,
+				"tick": 2732
+			},
+			{
+				"contacts": 0,
+				"exit_dwell": 0,
+				"position": [
+					1047.85266113281,
+					1945.25842285156
+				],
+				"rotation": -0.698507964611053,
+				"speed": 25.8276042938232,
+				"tick": 2762
+			},
+			{
+				"contacts": 0,
+				"exit_dwell": 0,
+				"position": [
+					1033.73510742188,
+					1944.328125
+				],
+				"rotation": -0.0176390372216702,
+				"speed": 29.0416221618652,
+				"tick": 2792
+			},
+			{
+				"contacts": 0,
+				"exit_dwell": 0,
+				"position": [
+					1020.15179443359,
+					1944.52990722656
+				],
+				"rotation": 0.44611382484436,
+				"speed": 24.2467517852783,
+				"tick": 2822
+			},
+			{
+				"contacts": 0,
+				"exit_dwell": 0,
+				"position": [
+					1010.30023193359,
+					1944.94958496094
+				],
+				"rotation": 0.483203023672104,
+				"speed": 15.3238086700439,
+				"tick": 2852
+			},
+			{
+				"contacts": 0,
+				"exit_dwell": 2,
+				"position": [
+					1004.74859619141,
+					1945.40637207031
+				],
+				"rotation": 0.343192040920258,
+				"speed": 7.70136117935181,
+				"tick": 2882
+			},
+			{
+				"contacts": 0,
+				"exit_dwell": 30,
+				"position": [
+					1002.41625976562,
+					1945.85437011719
+				],
+				"rotation": 0.220964580774307,
+				"speed": 3.11813688278198,
+				"tick": 2910
+			}
+		],
+		"target": [
+			1064,
+			1962
+		]
+	},
+	"checks": 21,
+	"completed": true,
+	"end_hash": "da3192720d3ffde7620438b361494c92f69f9640d4dde6662f0c69da282f3338",
+	"failures": [],
+	"initial_hash": "da3192720d3ffde7620438b361494c92f69f9640d4dde6662f0c69da282f3338",
+	"recovery": {
+		"airborne_gate_tick": 2677,
+		"exit_dwell": 30,
+		"exit_gate_tick": 2910,
+		"lift_request_tick": 2522,
+		"peak_ascent": 46.598388671875
+	},
+	"route": {
+		"expected": 12,
+		"reached": [
+			{
+				"gate": 1,
+				"position": [
+					60.0,
+					1866.18359375
+				],
+				"target": [
+					60.0,
+					1880.0
+				],
+				"tick": 180
+			},
+			{
+				"gate": 2,
+				"position": [
+					67.7641067504883,
+					1916.29736328125
+				],
+				"target": [
+					70.0,
+					1930.0
+				],
+				"tick": 312
+			},
+			{
+				"gate": 3,
+				"position": [
+					186.468017578125,
+					1953.16516113281
+				],
+				"target": [
+					200.0,
+					1950.0
+				],
+				"tick": 532
+			},
+			{
+				"gate": 4,
+				"position": [
+					316.324737548828,
+					1949.94079589844
+				],
+				"target": [
+					330.0,
+					1950.0
+				],
+				"tick": 742
+			},
+			{
+				"gate": 5,
+				"position": [
+					446.05712890625,
+					1929.13366699219
+				],
+				"target": [
+					460.0,
+					1930.0
+				],
+				"tick": 961
+			},
+			{
+				"gate": 6,
+				"position": [
+					606.416809082031,
+					1929.90771484375
+				],
+				"target": [
+					620.0,
+					1930.0
+				],
+				"tick": 1213
+			},
+			{
+				"gate": 7,
+				"position": [
+					786.187927246094,
+					1930.03063964844
+				],
+				"target": [
+					800.0,
+					1930.0
+				],
+				"tick": 1491
+			},
+			{
+				"gate": 8,
+				"position": [
+					906.401550292969,
+					1919.76159667969
+				],
+				"target": [
+					920.0,
+					1920.0
+				],
+				"tick": 1692
+			},
+			{
+				"gate": 9,
+				"position": [
+					976.462707519531,
+					1911.58618164062
+				],
+				"target": [
+					990.0,
+					1910.0
+				],
+				"tick": 1833
+			},
+			{
+				"gate": 10,
+				"position": [
+					990.386962890625,
+					1951.10913085938
+				],
+				"target": [
+					980.0,
+					1960.0
+				],
+				"tick": 1993
+			},
+			{
+				"gate": 11,
+				"position": [
+					1011.43029785156,
+					1964.07983398438
+				],
+				"target": [
+					1025.0,
+					1961.0
+				],
+				"tick": 2126
+			},
+			{
+				"gate": 12,
+				"position": [
+					1066.41796875,
+					1961.44274902344
+				],
+				"target": [
+					1064.0,
+					1962.0
+				],
+				"tick": 2428
+			}
+		],
+		"ticks": 2910
+	},
+	"saved_sha": "320d8450be3fceca4837fb95298b022d270907adc50b41d997181d3c20014a6d",
+	"source": "3af38ea9635445c4e415fef8acd688859fd26649",
+	"teardown": {
+		"cache_hits": 0,
+		"construction_usec": 61949,
+		"generation": 2,
+		"last_edit_usec": 0,
+		"layers": {},
+		"native_snapshot_calls": 3,
+		"native_world_count": 0,
+		"owns_play_world": false,
+		"pending_native_world_count": 0,
+		"pending_token": -1,
+		"retired_worlds": 3,
+		"session_id": "e341e5c7c55112326949a7599686056d"
+	},
+	"test_only": true,
+	"views": [
+		{
+			"origin": [
+				761.394653320312,
+				1778.0
+			],
+			"position": [
+				1001.77960205078,
+				1963.65539550781
+			],
+			"requested": 2100,
+			"status": 0,
+			"tick": 2100
+		},
+		{
+			"origin": [
+				826.642333984375,
+				1778.0
+			],
+			"position": [
+				1066.59790039062,
+				1961.43151855469
+			],
+			"requested": 2424,
+			"status": 0,
+			"tick": 2424
+		},
+		{
+			"origin": [
+				813.657958984375,
+				1778.0
+			],
+			"position": [
+				1053.78723144531,
+				1955.42346191406
+			],
+			"requested": 2657,
+			"status": 0,
+			"tick": 2657
+		},
+		{
+			"origin": [
+				763.660583496094,
+				1778.0
+			],
+			"position": [
+				1003.56878662109,
+				1945.58410644531
+			],
+			"requested": 2893,
+			"status": 0,
+			"tick": 2893
+		}
+	]
+}
