@@ -4,7 +4,7 @@ Proposed product changes, not implemented. Source of examples: live CyberSand Cr
 
 ## Design posture
 
-Treat CyberSand design decisions here as reversible defaults and experiments, not permanent doctrine. Prefer orchestration, prompting and Undo over a new behavioural rule. If testing reveals a genuine constraint, record the observed failure, the smallest necessary boundary, its scope, and what would justify revisiting it. A proposed acceptance demo is evidence for a prototype, not a mandatory product contract.
+**CyberSand doctrine: avoid hard rules and declarations wherever practical.** The specific options below are reversible defaults and experiments, not doctrine. Prefer orchestration, prompting and Undo over a new behavioural rule. If testing reveals a genuine constraint, record the observed failure, the smallest necessary boundary, its scope, and what would justify revisiting it. A proposed acceptance demo is evidence for a prototype, not a mandatory product contract.
 
 ## 1. Rename the panel
 
