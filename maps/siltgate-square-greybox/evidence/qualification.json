@@ -1,0 +1,88 @@
+{
+  "dimension": [
+    2048,
+    2048
+  ],
+  "route_phase_results": {
+    "wet": {
+      "checkpoints": 14,
+      "ticks": 3228,
+      "water_before": {
+        "count": 52469,
+        "crest_y": 1298,
+        "outside_basin_margin": 0,
+        "xspan": [
+          579,
+          1033
+        ]
+      },
+      "water_after": {
+        "count": 52469,
+        "crest_y": 1298,
+        "outside_basin_margin": 0,
+        "xspan": [
+          579,
+          1033
+        ]
+      }
+    },
+    "dry": {
+      "checkpoints": 14,
+      "ticks": 3410,
+      "water_before": {
+        "count": 52469,
+        "crest_y": 1298,
+        "outside_basin_margin": 0,
+        "xspan": [
+          579,
+          1033
+        ]
+      },
+      "water_after": {
+        "count": 52469,
+        "crest_y": 1298,
+        "outside_basin_margin": 0,
+        "xspan": [
+          579,
+          1033
+        ]
+      }
+    },
+    "shortcut": {
+      "checkpoints": 15,
+      "ticks": 3186,
+      "water_before": {
+        "count": 52469,
+        "crest_y": 1298,
+        "outside_basin_margin": 0,
+        "xspan": [
+          579,
+          1033
+        ]
+      },
+      "water_after": {
+        "count": 52469,
+        "crest_y": 1298,
+        "outside_basin_margin": 0,
+        "xspan": [
+          579,
+          1033
+        ]
+      }
+    }
+  },
+  "render_notes": [],
+  "shortcut": {
+    "after_ordinary_eraser": {
+      "plug_count": 1356,
+      "solid_in_center": 0
+    },
+    "before": {
+      "plug_count": 3356,
+      "solid_in_center": 1444
+    },
+    "method": "Workbench Eraser drag, radius 24"
+  },
+  "save_sha256": "ae1cf9275666cc808fc59676a1a03e9747a8c9146ca08cbea6aece922dee65e1",
+  "play_comfort_default": true
+}

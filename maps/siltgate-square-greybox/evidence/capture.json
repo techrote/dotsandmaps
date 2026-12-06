@@ -1,0 +1,112 @@
+{
+	"actor": "arcadelander",
+	"checks": 33,
+	"completed": true,
+	"display": "X11",
+	"editor_message": "Brush completed · 4929 cells confirmed and recorded.",
+	"failures": [],
+	"framebuffers": {
+		"flooded-gallery": {
+			"content_scale_factor": 1.0,
+			"pixels": [
+				1480,
+				832
+			],
+			"window_size": [
+				1480,
+				850
+			]
+		},
+		"shortcut-closed": {
+			"content_scale_factor": 1.0,
+			"pixels": [
+				1480,
+				832
+			],
+			"window_size": [
+				1480,
+				850
+			]
+		},
+		"shortcut-open": {
+			"content_scale_factor": 1.0,
+			"pixels": [
+				1480,
+				832
+			],
+			"window_size": [
+				1480,
+				850
+			]
+		},
+		"temple-reveal": {
+			"content_scale_factor": 1.0,
+			"pixels": [
+				1480,
+				832
+			],
+			"window_size": [
+				1480,
+				850
+			]
+		},
+		"whole-greybox": {
+			"content_scale_factor": 1.0,
+			"pixels": [
+				1480,
+				832
+			],
+			"window_size": [
+				1480,
+				850
+			]
+		}
+	},
+	"godot": "4.7.2-stable (official)",
+	"hash_scope": {
+		"play": "native material readback",
+		"rear": "stored native scene layout, not instantiated until opt-in"
+	},
+	"hashes": {
+		"background": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+		"effects": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+		"play": "871c42da4fef9f120b3f7b07833f38213039059497f45f75a734363be1b6d9eb",
+		"scripted": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74"
+	},
+	"optics": {
+		"id": "siltgate-greybox-comfort",
+		"scene_version": 3,
+		"sha256": "abf1c7baa277921ca702e144e5b977e9d5d3cff7c2becbd90ea1462fb0800d55",
+		"static_focus": true,
+		"zero_parallax": true
+	},
+	"phase": "capture",
+	"physics": "Rapier2D",
+	"rear_effective_visible": [],
+	"repair_input_cells": [
+		[
+			922,
+			704
+		],
+		[
+			986,
+			704
+		]
+	],
+	"revision": "3af38ea9635445c4e415fef8acd688859fd26649",
+	"teardown": {
+		"cache_hits": 0,
+		"construction_usec": 86485,
+		"generation": 2,
+		"last_edit_usec": 0,
+		"layers": {},
+		"native_snapshot_calls": 3,
+		"native_world_count": 0,
+		"owns_play_world": false,
+		"pending_native_world_count": 0,
+		"pending_token": -1,
+		"retired_worlds": 3,
+		"session_id": "9e1ef63967b9c15367e50408fa70bdd3"
+	},
+	"world_x": 0.0
+}

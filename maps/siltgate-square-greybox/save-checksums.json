@@ -1,0 +1,11 @@
+{
+  "square-mine-2048-greybox": {
+    "extent": [
+      2048,
+      2048
+    ],
+    "actor": "arcadelander",
+    "actor_id": 1,
+    "sha256": "ae1cf9275666cc808fc59676a1a03e9747a8c9146ca08cbea6aece922dee65e1"
+  }
+}
