@@ -61,7 +61,7 @@ func run()->void:
 	if phase=="create":
 		wb._name.text=CASE
 		check(wb.save_setup(),"ordinary Workbench writes named CYSSTRAT save")
-	elif phase in ["descent","high"]:
+	elif phase in ["descent","high","landing"]:
 		await fly(data)
 	elif not diagnostic_headless:
 		await pictures()
@@ -97,7 +97,8 @@ func control(p: Dictionary,target: Vector2,drift_toggle: bool=false, slow: bool=
 
 
 func fly(data:PackedByteArray)->void:
-	var flight:Array=spec.routes[phase]
+	var flight:Array=spec.routes["high" if phase=="landing" else phase].duplicate(true)
+	if phase=="landing":flight.append([920,450])
 	var session:Node=host.physical_actor_session
 	var start:=int(session.tick)
 	var i:=1;var reached:=[]
@@ -123,6 +124,17 @@ func fly(data:PackedByteArray)->void:
 			if i==flight.size():break
 			target=Vector2(flight[i][0],flight[i][1])
 		if t-mark>500:break
+	if phase=="landing" and i==flight.size():
+		# Let the ordinary airframe settle on the actual collision pad without
+		# force injection or a pose reset.
+		host.qualification_action={"move":Vector2.ZERO,"effort":1.0}
+		var target_tick:=int(session.tick)+140
+		await until(func()->bool:return int(session.tick)>=target_tick,"settling at eastern berth",30000)
+		var landed:Dictionary=session.workbench_actor_state(1)
+		var at:Vector2=landed.position
+		var speed:float=landed.linear_velocity.length()
+		record.berth={"position":[at.x,at.y],"speed":speed,"angle":landed.rotation}
+		check(at.x>=849 and at.x<=983 and at.y>=452 and at.y<=477 and speed<3.5,"Arcadelander settles on the physical eastern berth")
 	host.qualification_action={}
 	check(wb.toggle_pause(),"ordinary Workbench pauses at route end")
 	record.route={"expected":flight.size()-1,"reached":reached,"ticks":seen}
