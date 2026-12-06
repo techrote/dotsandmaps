@@ -6,7 +6,11 @@
 
 There is no independent PNG attachment in the Art Workbench Model prompt form. **Image** captures the rendered Workbench viewport, normally intersected with Focus. **Full view** changes it to the visible canvas. The outgoing model message receives that PNG and its world-coordinate mapping; the longest side is capped at 768 pixels. We already audited actual text+image transmission on the hand-cut trials. A local path or a Markdown link in the prompt is only text. Collaborate's selected-region / viewport options use the same render-capture idea, not a file picker.
 
-## Try a disposable registration guide, not imported play geometry
+## Preferred path: attach a reference directly
+
+The owner clarified that putting the guide into the canvas is not a requirement. Prefer a dedicated local PNG picker in Model prompt. The API already accepts an image; extend the Workbench adapter to serialize a separately labelled reference image, optionally alongside the current canvas capture. Give only the canvas capture a world-coordinate mapping. Keep the reference independently previewable/removable and require a fresh explicit send, not an automatic request. Verify one text-only, one reference-only and one two-image outgoing payload against a keyless fixture. These are proposed changes, not implemented.
+
+## Fallback only: disposable registration guide, not imported play geometry
 
 1. Start from our squat inspection crawler. Give ImageGen its actual silhouette crop. Ask it to keep the straight-on side view, periscope, three foot contacts and wedge outline registered, and suggest **one** vent group, a recessed hatch, a mismatched valve and one cable route. Use no labels, perspective or background. Ask for a simple high-contrast guide with 2–4 flat colours and transparent surroundings rather than a photoreal render.
 2. In a separate saved Strata scratch scene, try **Strata Theatre → Import**. This tool maps PNG colours into native material cells; it is **not** a faithful arbitrary bitmap overlay. Use an explicit crop and palette, **Overlay · no write into cutouts**, and a decorative plane, never Play. Keep the original PNG separately. Prefer a recognizable contour and internal landmarks over a full-colour conversion. Preview before applying; lock the decorative plane after import if needed. Don't save the temporary guide into the finished robot canvas.
