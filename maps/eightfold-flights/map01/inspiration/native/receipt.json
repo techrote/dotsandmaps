@@ -1,0 +1,128 @@
+{
+	"cases": {
+		"gen": "273efe3d97dded37bd80a9df20fe2bf89b264177aca8247453f17c87fad14715",
+		"route": "d47ba7aebf259ef37a0618c6439b00d4fd9b512e7b6c13485cd55c388c82f52e"
+	},
+	"checks": 23,
+	"completed": true,
+	"failures": [],
+	"framebuffers": {
+		"gen-full": {
+			"content_scale_factor": 1.0,
+			"crop": [
+				403,
+				146,
+				674,
+				673
+			],
+			"pixels": [
+				1480,
+				832
+			],
+			"window_size": [
+				1480,
+				850
+			]
+		},
+		"gen-spillway": {
+			"content_scale_factor": 1.0,
+			"crop": [
+				218,
+				146,
+				1045,
+				673
+			],
+			"pixels": [
+				1480,
+				832
+			],
+			"window_size": [
+				1480,
+				850
+			]
+		},
+		"gen-transition": {
+			"content_scale_factor": 1.0,
+			"crop": [
+				329,
+				146,
+				823,
+				673
+			],
+			"pixels": [
+				1480,
+				832
+			],
+			"window_size": [
+				1480,
+				850
+			]
+		},
+		"route-full": {
+			"content_scale_factor": 1.0,
+			"crop": [
+				403,
+				146,
+				674,
+				673
+			],
+			"pixels": [
+				1480,
+				832
+			],
+			"window_size": [
+				1480,
+				850
+			]
+		},
+		"route-spillway": {
+			"content_scale_factor": 1.0,
+			"crop": [
+				218,
+				146,
+				1045,
+				673
+			],
+			"pixels": [
+				1480,
+				832
+			],
+			"window_size": [
+				1480,
+				850
+			]
+		},
+		"route-transition": {
+			"content_scale_factor": 1.0,
+			"crop": [
+				329,
+				146,
+				823,
+				673
+			],
+			"pixels": [
+				1480,
+				832
+			],
+			"window_size": [
+				1480,
+				850
+			]
+		}
+	},
+	"source_revision": "3af38ea9635445c4e415fef8acd688859fd26649",
+	"teardown": {
+		"cache_hits": 0,
+		"construction_usec": 112968,
+		"generation": 3,
+		"last_edit_usec": 0,
+		"layers": {},
+		"native_snapshot_calls": 6,
+		"native_world_count": 0,
+		"owns_play_world": false,
+		"pending_native_world_count": 0,
+		"pending_token": -1,
+		"retired_worlds": 6,
+		"session_id": "2e58a21ff8d60efbcbadc0bca01b5da1"
+	}
+}
