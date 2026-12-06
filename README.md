@@ -7,7 +7,7 @@ Original CyberSand canvases, playable archives, and field notes for going from *
 
 ## Concept gallery
 
-[Open the live Portrait Atlas](https://techrote.github.io/dotsandmaps/) · [Gallery source and shared tags](gallery/README.md): 48 studies across four portrait themes, filterable by layout, route, open space, materials and atmosphere. These are art references, not playable saves.
+[Open the live Portrait Atlas](https://techrote.github.io/dotsandmaps/) · [Gallery source and shared tags](gallery/README.md): 48 studies across four portrait themes, filterable by layout, route, open space, materials and atmosphere. These are art references, not playable saves. [Backrooms layer lab](https://techrote.github.io/dotsandmaps/backrooms/) explores twelve of the studies as registered plates.
 
 ## Map shelf
 
