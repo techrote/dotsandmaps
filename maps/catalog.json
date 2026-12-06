@@ -288,6 +288,72 @@
       "launcher": "Install-Portrait-Saves.ps1",
       "native_graphical_run": null,
       "extent": "512\u00d7768"
+    },
+    {
+      "edition": "delta",
+      "family": "wide-landscapes",
+      "title": "Salt Antler Delta",
+      "engine_revision": "3af38ea9635445c4e415fef8acd688859fd26649",
+      "save_entries": {
+        "setup-wide-salt-antler-delta.json": {
+          "sha256": "2b77a0ea87bc81008eb4f7583da1a751a3827fe21bd734de9cf3cee48505420a",
+          "format": "CYSSTRAT",
+          "version": 2,
+          "label": "wide-salt-antler-delta"
+        }
+      },
+      "routes": "Dry ridge and sheltered tidal channel, low pullout/relaunch, both settled east docks; Water and Sand stayed in their catches",
+      "package": "packs/landscape-delta.zip",
+      "package_sha256": "f30807f80e3a81ef0b2dead0cc923b9a389f9f86f1da1bbe635611b26a829f9d",
+      "preview": "media/landscape-delta.jpg",
+      "preview_kind": "native_workbench",
+      "launcher": "Install-Portrait-Saves.ps1",
+      "native_graphical_run": null,
+      "extent": "2048\u00d7512"
+    },
+    {
+      "edition": "glacial",
+      "family": "wide-landscapes",
+      "title": "Frostbraid Outwash",
+      "engine_revision": "3af38ea9635445c4e415fef8acd688859fd26649",
+      "save_entries": {
+        "setup-frostbraid-outwash.json": {
+          "sha256": "c81e71ecf3069dd11224d3da616a344c3c0096d762471105018274f81017cf75",
+          "format": "CYSSTRAT",
+          "version": 2,
+          "label": "frostbraid-outwash"
+        }
+      },
+      "routes": "Calm Ridge 11/11 and Scree & Meltwater 14/14, both near-rest at east dock, native Water/Brine confluence",
+      "package": "packs/landscape-glacial.zip",
+      "package_sha256": "6021ed092494944d5e48064f7ea2fc8b29e5a88a085a8488f24a71caf591adf1",
+      "preview": "media/landscape-glacial.jpg",
+      "preview_kind": "native_workbench",
+      "launcher": "Install-Portrait-Saves.ps1",
+      "native_graphical_run": null,
+      "extent": "2048\u00d7512"
+    },
+    {
+      "edition": "reef",
+      "family": "wide-landscapes",
+      "title": "Nacre Breakwater",
+      "engine_revision": "3af38ea9635445c4e415fef8acd688859fd26649",
+      "save_entries": {
+        "setup-nacre-breakwater-ultrawide.json": {
+          "sha256": "937bc10d899749401f7155811d9e16d17658363524caaf025779628b8707081c",
+          "format": "CYSSTRAT",
+          "version": 3,
+          "label": "nacre-breakwater-ultrawide"
+        }
+      },
+      "routes": "Outward shelf / low arch return, both docks and mounted capsule; 22/22 on identical Play + pilot configuration before static rear optical polish",
+      "package": "packs/landscape-reef.zip",
+      "package_sha256": "dc264a88f8a0a1c942d31550972cdbb2f7d710a15b73398a036b7934a1cd7430",
+      "preview": "media/landscape-reef.jpg",
+      "preview_kind": "native_workbench",
+      "launcher": "Install-Portrait-Saves.ps1",
+      "native_graphical_run": null,
+      "extent": "2048\u00d7512"
     }
   ]
 }

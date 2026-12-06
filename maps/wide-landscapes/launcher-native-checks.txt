@@ -1,0 +1,6 @@
+STATIC LAYER PAN: 16 positions, moved=true, max relative px 0.000000000
+PORTRAIT READY: frostbraid-outwash / arcadelander / c81e71ecf3069dd11224d3da616a344c3c0096d762471105018274f81017cf75 / paused=true
+STATIC LAYER PAN: 16 positions, moved=true, max relative px 0.000000000
+PORTRAIT READY: wide-salt-antler-delta / arcadelander / 2b77a0ea87bc81008eb4f7583da1a751a3827fe21bd734de9cf3cee48505420a / paused=true
+STATIC LAYER PAN: 16 positions, moved=true, max relative px 0.000000000
+PORTRAIT READY: nacre-breakwater-ultrawide / arcadelander / 937bc10d899749401f7155811d9e16d17658363524caaf025779628b8707081c / paused=true

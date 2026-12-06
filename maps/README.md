@@ -18,3 +18,7 @@ These are prior builds, not new GEN output. Each ZIP contains an editable source
 ## Living Portraits
 
 [Flyer, NPC and material-simulation editions](portrait-living/README.md). Original portrait saves remain intact.
+
+## Ultrawide Landscapes
+
+[Three natural 4:1 maps authored after Sandmapreference collage studies](wide-landscapes/README.md).
