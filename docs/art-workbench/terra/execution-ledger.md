@@ -74,3 +74,7 @@ The `terra-wording-grid` save contains the two rendered short controls and the c
 | 23 | D-long | Sent before switching away briefly; read result and save before any rerun | pending at checkpoint |
 
 Next run F-long (175,175), B-long (20,175), then all eight exosuit arms. The two missing-array failures happened below the 4K cap and do not by themselves show that either wording style is worse. Don't alter syntax wording mid-factorial. Do not initiate a request in two Workbench sessions at once.
+
+### Protect fixture note
+
+The pinned evaluator’s [Direct native regression](https://github.com/techrote/cybersand/blob/933871a1381bc0c5283886bacde718dfd77cbed9/godot/tests/test_art_batch_native.gd#L181-L192) uses a 5×5 mark across a 2×5 guard: it preserves guard cells and an occupied Sand cell, paints the allowed area and counts exclusions. [Collaborate](https://github.com/techrote/cybersand/blob/933871a1381bc0c5283886bacde718dfd77cbed9/docs/systems/art-native-context-proposals.md#L225-L241) has a different, stage-level preview conflict policy. Don't infer that the live Windows checkbox behaves identically until checked, or call Focus edge clipping a Protect test. In live Model prompt the Protect checkbox exposes its own rectangle X/Y/W/H fields. Use a disposable patch and an independent sentinel stroke. Measure whether the model generated an overlap and whether the native guard excluded it separately. If Terra avoids the guard entirely, score prompt adherence, not native overlap enforcement, and keep the pinned regression as separate evidence.
