@@ -128,7 +128,7 @@ func fly(data:PackedByteArray)->void:
 		# Let the ordinary airframe settle on the actual collision pad without
 		# force injection or a pose reset.
 		host.qualification_action={"move":Vector2.ZERO,"effort":1.0}
-		var target_tick:=int(session.tick)+140
+		var target_tick:=int(session.tick)+275
 		await until(func()->bool:return int(session.tick)>=target_tick,"settling at eastern berth",30000)
 		var landed:Dictionary=session.workbench_actor_state(1)
 		var at:Vector2=landed.position
