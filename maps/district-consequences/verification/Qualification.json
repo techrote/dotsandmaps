@@ -1,0 +1,1212 @@
+{
+  "summary": {
+    "false_alarm": {
+      "stone_persists": 38,
+      "steam_highest_y": 605,
+      "liquid_cup_top_y": 742
+    },
+    "executive_laundry": {
+      "wood_at_load": 21,
+      "wood_immediately_after_stamp": 21,
+      "wood_after_native_reaction": 13,
+      "peak_sand_in_catch": 394
+    },
+    "performance_review": {
+      "inert_powder_cells_in_control": 3480,
+      "after_ignition": 0,
+      "smoke_peak": 1803
+    },
+    "board_meeting": {
+      "second_barrel_drop_cells": 141.9,
+      "third_barrel_wobble_radians": 0.0842246562242508,
+      "no_trigger_second_barrel_drop": 0
+    }
+  },
+  "cases": {
+    "false-alarm": {
+      "treatment": {
+        "after_click": {
+          "counts": {
+            "13": 0,
+            "22": 0,
+            "3": 2786,
+            "8": 1596
+          },
+          "sand_low": 0,
+          "steam_high_y": 2048,
+          "water_low": 0
+        },
+        "baseline": {
+          "counts": {
+            "13": 0,
+            "22": 0,
+            "3": 2867,
+            "8": 1596
+          },
+          "sand_low": 0,
+          "steam_high_y": 2048,
+          "water_low": 0
+        },
+        "checks": 44,
+        "completed": true,
+        "display": "headless",
+        "editor_message": "Human brush completed \u00b7 253 cells confirmed and recorded.",
+        "failures": [],
+        "generated_sha256": "5155889cb5d16c2a319dde5f35afbe944c72d05f32060f6cdba3f7d79d66476e",
+        "godot": "4.7.2-stable (official)",
+        "material_trace": [
+          {
+            "counts": {
+              "13": 28,
+              "22": 28,
+              "3": 2477,
+              "8": 1568
+            },
+            "sand_low": 0,
+            "steam_high_y": 724,
+            "tick": 25,
+            "water_low": 493
+          },
+          {
+            "counts": {
+              "13": 38,
+              "22": 38,
+              "3": 2881,
+              "8": 1558
+            },
+            "sand_low": 0,
+            "steam_high_y": 688,
+            "tick": 60,
+            "water_low": 1076
+          },
+          {
+            "counts": {
+              "13": 38,
+              "22": 38,
+              "3": 2792,
+              "8": 1558
+            },
+            "sand_low": 0,
+            "steam_high_y": 633,
+            "tick": 115,
+            "water_low": 1582
+          },
+          {
+            "counts": {
+              "13": 38,
+              "22": 38,
+              "3": 2699,
+              "8": 1558
+            },
+            "sand_low": 0,
+            "steam_high_y": 605,
+            "tick": 180,
+            "water_low": 2019
+          },
+          {
+            "counts": {
+              "13": 38,
+              "22": 0,
+              "3": 2938,
+              "8": 1558
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 270,
+            "water_low": 2716
+          },
+          {
+            "counts": {
+              "13": 38,
+              "22": 0,
+              "3": 3056,
+              "8": 1558
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 390,
+            "water_low": 2998
+          }
+        ],
+        "phase": "firecheck",
+        "seed": 161803.0,
+        "source": "3af38ea9635445c4e415fef8acd688859fd26649",
+        "teardown": {
+          "cache_hits": 0,
+          "construction_usec": 152789,
+          "generation": 2,
+          "last_edit_usec": 0,
+          "layers": {},
+          "native_snapshot_calls": 3,
+          "native_world_count": 0,
+          "owns_play_world": false,
+          "pending_native_world_count": 0,
+          "pending_token": -1,
+          "retired_worlds": 3,
+          "session_id": "84bf009c2783899b3d546a8844781f4b"
+        },
+        "trigger": [
+          864,
+          702,
+          9.0,
+          0
+        ]
+      },
+      "control": {
+        "after_click": {
+          "counts": {
+            "13": 0,
+            "22": 0,
+            "3": 2867,
+            "8": 1596
+          },
+          "sand_low": 0,
+          "steam_high_y": 2048,
+          "water_low": 0
+        },
+        "baseline": {
+          "counts": {
+            "13": 0,
+            "22": 0,
+            "3": 2867,
+            "8": 1596
+          },
+          "sand_low": 0,
+          "steam_high_y": 2048,
+          "water_low": 0
+        },
+        "checks": 43,
+        "completed": true,
+        "display": "headless",
+        "failures": [],
+        "generated_sha256": "5155889cb5d16c2a319dde5f35afbe944c72d05f32060f6cdba3f7d79d66476e",
+        "godot": "4.7.2-stable (official)",
+        "material_trace": [
+          {
+            "counts": {
+              "13": 0,
+              "22": 0,
+              "3": 2867,
+              "8": 1596
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 25,
+            "water_low": 0
+          },
+          {
+            "counts": {
+              "13": 0,
+              "22": 0,
+              "3": 2867,
+              "8": 1596
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 60,
+            "water_low": 0
+          },
+          {
+            "counts": {
+              "13": 0,
+              "22": 0,
+              "3": 2867,
+              "8": 1596
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 115,
+            "water_low": 0
+          },
+          {
+            "counts": {
+              "13": 0,
+              "22": 0,
+              "3": 2867,
+              "8": 1596
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 180,
+            "water_low": 0
+          },
+          {
+            "counts": {
+              "13": 0,
+              "22": 0,
+              "3": 2867,
+              "8": 1596
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 270,
+            "water_low": 0
+          },
+          {
+            "counts": {
+              "13": 0,
+              "22": 0,
+              "3": 2867,
+              "8": 1596
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 390,
+            "water_low": 0
+          }
+        ],
+        "phase": "control",
+        "seed": 161803.0,
+        "source": "3af38ea9635445c4e415fef8acd688859fd26649",
+        "teardown": {
+          "cache_hits": 0,
+          "construction_usec": 160031,
+          "generation": 2,
+          "last_edit_usec": 0,
+          "layers": {},
+          "native_snapshot_calls": 3,
+          "native_world_count": 0,
+          "owns_play_world": false,
+          "pending_native_world_count": 0,
+          "pending_token": -1,
+          "retired_worlds": 3,
+          "session_id": "dd704f849623041adfbba7aec785820c"
+        }
+      }
+    },
+    "executive-laundry": {
+      "treatment": {
+        "after_click": {
+          "counts": {
+            "0": 25441,
+            "12": 81,
+            "2": 2819,
+            "7": 21
+          },
+          "sand_low": 0,
+          "steam_high_y": 2048,
+          "water_low": 0
+        },
+        "baseline": {
+          "counts": {
+            "0": 25441,
+            "12": 0,
+            "2": 2900,
+            "7": 21
+          },
+          "sand_low": 0,
+          "steam_high_y": 2048,
+          "water_low": 0
+        },
+        "checks": 44,
+        "completed": true,
+        "display": "headless",
+        "editor_message": "Human brush completed \u00b7 81 cells confirmed and recorded.",
+        "failures": [],
+        "generated_sha256": "b339831c336cff7f13cb4eb4010400023c7ce65b95a18d4c5665a0d63f2b3a0d",
+        "godot": "4.7.2-stable (official)",
+        "material_trace": [
+          {
+            "counts": {
+              "0": 25617,
+              "12": 81,
+              "2": 2650,
+              "7": 14
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 25,
+            "water_low": 0
+          },
+          {
+            "counts": {
+              "0": 25775,
+              "12": 75,
+              "2": 2499,
+              "7": 13
+            },
+            "sand_low": 112,
+            "steam_high_y": 2048,
+            "tick": 60,
+            "water_low": 0
+          },
+          {
+            "counts": {
+              "0": 25949,
+              "12": 63,
+              "2": 2362,
+              "7": 13
+            },
+            "sand_low": 394,
+            "steam_high_y": 2048,
+            "tick": 115,
+            "water_low": 0
+          },
+          {
+            "counts": {
+              "0": 26345,
+              "12": 21,
+              "2": 2056,
+              "7": 13
+            },
+            "sand_low": 256,
+            "steam_high_y": 2048,
+            "tick": 180,
+            "water_low": 0
+          },
+          {
+            "counts": {
+              "0": 26413,
+              "12": 0,
+              "2": 2022,
+              "7": 13
+            },
+            "sand_low": 241,
+            "steam_high_y": 2048,
+            "tick": 270,
+            "water_low": 0
+          },
+          {
+            "counts": {
+              "0": 26413,
+              "12": 0,
+              "2": 2022,
+              "7": 13
+            },
+            "sand_low": 241,
+            "steam_high_y": 2048,
+            "tick": 390,
+            "water_low": 0
+          }
+        ],
+        "phase": "firecheck",
+        "seed": 162521.0,
+        "source": "3af38ea9635445c4e415fef8acd688859fd26649",
+        "teardown": {
+          "cache_hits": 0,
+          "construction_usec": 316269,
+          "generation": 2,
+          "last_edit_usec": 0,
+          "layers": {},
+          "native_snapshot_calls": 3,
+          "native_world_count": 0,
+          "owns_play_world": false,
+          "pending_native_world_count": 0,
+          "pending_token": -1,
+          "retired_worlds": 3,
+          "session_id": "123128a4e02a7227fbcd075f207b1734"
+        },
+        "trigger": [
+          1429,
+          859,
+          5.0,
+          12
+        ]
+      },
+      "control": {
+        "after_click": {
+          "counts": {
+            "0": 25441,
+            "12": 0,
+            "2": 2900,
+            "7": 21
+          },
+          "sand_low": 0,
+          "steam_high_y": 2048,
+          "water_low": 0
+        },
+        "baseline": {
+          "counts": {
+            "0": 25441,
+            "12": 0,
+            "2": 2900,
+            "7": 21
+          },
+          "sand_low": 0,
+          "steam_high_y": 2048,
+          "water_low": 0
+        },
+        "checks": 43,
+        "completed": true,
+        "display": "headless",
+        "failures": [],
+        "generated_sha256": "b339831c336cff7f13cb4eb4010400023c7ce65b95a18d4c5665a0d63f2b3a0d",
+        "godot": "4.7.2-stable (official)",
+        "material_trace": [
+          {
+            "counts": {
+              "0": 25441,
+              "12": 0,
+              "2": 2900,
+              "7": 21
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 25,
+            "water_low": 0
+          },
+          {
+            "counts": {
+              "0": 25441,
+              "12": 0,
+              "2": 2900,
+              "7": 21
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 60,
+            "water_low": 0
+          },
+          {
+            "counts": {
+              "0": 25441,
+              "12": 0,
+              "2": 2900,
+              "7": 21
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 115,
+            "water_low": 0
+          },
+          {
+            "counts": {
+              "0": 25441,
+              "12": 0,
+              "2": 2900,
+              "7": 21
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 180,
+            "water_low": 0
+          },
+          {
+            "counts": {
+              "0": 25441,
+              "12": 0,
+              "2": 2900,
+              "7": 21
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 270,
+            "water_low": 0
+          },
+          {
+            "counts": {
+              "0": 25441,
+              "12": 0,
+              "2": 2900,
+              "7": 21
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 390,
+            "water_low": 0
+          }
+        ],
+        "phase": "control",
+        "seed": 162521.0,
+        "source": "3af38ea9635445c4e415fef8acd688859fd26649",
+        "teardown": {
+          "cache_hits": 0,
+          "construction_usec": 154266,
+          "generation": 2,
+          "last_edit_usec": 0,
+          "layers": {},
+          "native_snapshot_calls": 3,
+          "native_world_count": 0,
+          "owns_play_world": false,
+          "pending_native_world_count": 0,
+          "pending_token": -1,
+          "retired_worlds": 3,
+          "session_id": "9e2192b2d99e0df5472fbd3c7d34dac2"
+        }
+      }
+    },
+    "performance-review": {
+      "treatment": {
+        "after_click": {
+          "counts": {
+            "26": 3476,
+            "4": 0,
+            "47": 6615,
+            "6": 13,
+            "94": 5510
+          },
+          "sand_low": 0,
+          "steam_high_y": 2048,
+          "water_low": 0
+        },
+        "baseline": {
+          "counts": {
+            "26": 3480,
+            "4": 0,
+            "47": 6615,
+            "6": 0,
+            "94": 5510
+          },
+          "sand_low": 0,
+          "steam_high_y": 2048,
+          "water_low": 0
+        },
+        "checks": 44,
+        "completed": true,
+        "display": "headless",
+        "editor_message": "Human brush completed \u00b7 13 cells confirmed and recorded.",
+        "failures": [],
+        "generated_sha256": "03da3dcba57a4c917165e7c4dd4e1c3c73d047c7b1e86be65982fa3136cdeb7d",
+        "godot": "4.7.2-stable (official)",
+        "material_trace": [
+          {
+            "counts": {
+              "26": 2165,
+              "4": 0,
+              "47": 6615,
+              "6": 1324,
+              "94": 5510
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 25,
+            "water_low": 0
+          },
+          {
+            "counts": {
+              "26": 312,
+              "4": 0,
+              "47": 6615,
+              "6": 3177,
+              "94": 5510
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 60,
+            "water_low": 0
+          },
+          {
+            "counts": {
+              "26": 0,
+              "4": 883,
+              "47": 6615,
+              "6": 2614,
+              "94": 5510
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 115,
+            "water_low": 0
+          },
+          {
+            "counts": {
+              "26": 0,
+              "4": 1154,
+              "47": 6615,
+              "6": 2316,
+              "94": 5510
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 180,
+            "water_low": 0
+          },
+          {
+            "counts": {
+              "26": 0,
+              "4": 1715,
+              "47": 6615,
+              "6": 1278,
+              "94": 5510
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 270,
+            "water_low": 0
+          },
+          {
+            "counts": {
+              "26": 0,
+              "4": 1803,
+              "47": 6615,
+              "6": 45,
+              "94": 5510
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 390,
+            "water_low": 0
+          }
+        ],
+        "phase": "firecheck",
+        "seed": 165600.0,
+        "source": "3af38ea9635445c4e415fef8acd688859fd26649",
+        "teardown": {
+          "cache_hits": 0,
+          "construction_usec": 142528,
+          "generation": 2,
+          "last_edit_usec": 0,
+          "layers": {},
+          "native_snapshot_calls": 3,
+          "native_world_count": 0,
+          "owns_play_world": false,
+          "pending_native_world_count": 0,
+          "pending_token": -1,
+          "retired_worlds": 3,
+          "session_id": "a627030c64c03311f1399098d13a751c"
+        },
+        "trigger": [
+          878,
+          1328,
+          2.0,
+          6
+        ]
+      },
+      "control": {
+        "after_click": {
+          "counts": {
+            "26": 3480,
+            "4": 0,
+            "47": 6615,
+            "6": 0,
+            "94": 5510
+          },
+          "sand_low": 0,
+          "steam_high_y": 2048,
+          "water_low": 0
+        },
+        "baseline": {
+          "counts": {
+            "26": 3480,
+            "4": 0,
+            "47": 6615,
+            "6": 0,
+            "94": 5510
+          },
+          "sand_low": 0,
+          "steam_high_y": 2048,
+          "water_low": 0
+        },
+        "checks": 43,
+        "completed": true,
+        "display": "headless",
+        "failures": [],
+        "generated_sha256": "03da3dcba57a4c917165e7c4dd4e1c3c73d047c7b1e86be65982fa3136cdeb7d",
+        "godot": "4.7.2-stable (official)",
+        "material_trace": [
+          {
+            "counts": {
+              "26": 3480,
+              "4": 0,
+              "47": 6615,
+              "6": 0,
+              "94": 5510
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 25,
+            "water_low": 0
+          },
+          {
+            "counts": {
+              "26": 3480,
+              "4": 0,
+              "47": 6615,
+              "6": 0,
+              "94": 5510
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 60,
+            "water_low": 0
+          },
+          {
+            "counts": {
+              "26": 3480,
+              "4": 0,
+              "47": 6615,
+              "6": 0,
+              "94": 5510
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 115,
+            "water_low": 0
+          },
+          {
+            "counts": {
+              "26": 3480,
+              "4": 0,
+              "47": 6615,
+              "6": 0,
+              "94": 5510
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 180,
+            "water_low": 0
+          },
+          {
+            "counts": {
+              "26": 3480,
+              "4": 0,
+              "47": 6615,
+              "6": 0,
+              "94": 5510
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 270,
+            "water_low": 0
+          },
+          {
+            "counts": {
+              "26": 3480,
+              "4": 0,
+              "47": 6615,
+              "6": 0,
+              "94": 5510
+            },
+            "sand_low": 0,
+            "steam_high_y": 2048,
+            "tick": 390,
+            "water_low": 0
+          }
+        ],
+        "phase": "control",
+        "seed": 165600.0,
+        "source": "3af38ea9635445c4e415fef8acd688859fd26649",
+        "teardown": {
+          "cache_hits": 0,
+          "construction_usec": 162643,
+          "generation": 2,
+          "last_edit_usec": 0,
+          "layers": {},
+          "native_snapshot_calls": 3,
+          "native_world_count": 0,
+          "owns_play_world": false,
+          "pending_native_world_count": 0,
+          "pending_token": -1,
+          "retired_worlds": 3,
+          "session_id": "654f5d1a853dd79d1fcf4467a9bc9951"
+        }
+      }
+    },
+    "board-meeting": {
+      "treatment": {
+        "after_click": {
+          "counts": {
+            "2": 1190,
+            "58": 5613
+          },
+          "sand_low": 1190,
+          "steam_high_y": 2048,
+          "water_low": 0
+        },
+        "baseline": {
+          "counts": {
+            "2": 1190,
+            "58": 5613
+          },
+          "sand_low": 1190,
+          "steam_high_y": 2048,
+          "water_low": 0
+        },
+        "checks": 44,
+        "completed": true,
+        "display": "headless",
+        "failures": [],
+        "generated_sha256": "0c54422ba778e511fbbf074021fc32205e7a7fecc5a328c9391618ea1641532c",
+        "godot": "4.7.2-stable (official)",
+        "material_trace": [
+          {
+            "barrels": [
+              [
+                1274.67236328125,
+                1323.16333007812,
+                -3.02280020713806
+              ],
+              [
+                1279.15002441406,
+                1342.36804199219,
+                1.05463862419128
+              ],
+              [
+                1341.99426269531,
+                1372.00012207031,
+                -4.71750136057381e-05
+              ]
+            ],
+            "counts": {
+              "2": 1190,
+              "58": 5613
+            },
+            "sand_low": 1190,
+            "steam_high_y": 2048,
+            "tick": 25,
+            "water_low": 0
+          },
+          {
+            "barrels": [
+              [
+                1301.10546875,
+                1318.46057128906,
+                -1.21985864639282
+              ],
+              [
+                1294.68078613281,
+                1362.00524902344,
+                2.15680289268494
+              ],
+              [
+                1341.99426269531,
+                1372.00012207031,
+                -4.46517078671604e-05
+              ]
+            ],
+            "counts": {
+              "2": 1190,
+              "58": 5613
+            },
+            "sand_low": 1190,
+            "steam_high_y": 2048,
+            "tick": 60,
+            "water_low": 0
+          },
+          {
+            "barrels": [
+              [
+                1334.96240234375,
+                1366.58703613281,
+                -0.0125555414706469
+              ],
+              [
+                1315.24963378906,
+                1443.25219726562,
+                2.83834600448608
+              ],
+              [
+                1342.72521972656,
+                1371.82287597656,
+                0.0658246800303459
+              ]
+            ],
+            "counts": {
+              "2": 1190,
+              "58": 5613
+            },
+            "sand_low": 1190,
+            "steam_high_y": 2048,
+            "tick": 115,
+            "water_low": 0
+          },
+          {
+            "barrels": [
+              [
+                1331.41223144531,
+                1370.99670410156,
+                -0.412982761859894
+              ],
+              [
+                1323.46301269531,
+                1486.1962890625,
+                3.07067179679871
+              ],
+              [
+                1341.84045410156,
+                1371.68859863281,
+                -0.0842246562242508
+              ]
+            ],
+            "counts": {
+              "2": 1190,
+              "58": 5613
+            },
+            "sand_low": 1190,
+            "steam_high_y": 2048,
+            "tick": 180,
+            "water_low": 0
+          },
+          {
+            "barrels": [
+              [
+                1334.50341796875,
+                1371.99951171875,
+                -0.00033847164013423
+              ],
+              [
+                1323.46301269531,
+                1486.07055664062,
+                3.06919145584106
+              ],
+              [
+                1342.50036621094,
+                1372.00012207031,
+                -3.03139022435062e-05
+              ]
+            ],
+            "counts": {
+              "2": 1190,
+              "58": 5613
+            },
+            "sand_low": 1190,
+            "steam_high_y": 2048,
+            "tick": 270,
+            "water_low": 0
+          },
+          {
+            "barrels": [
+              [
+                1334.50341796875,
+                1371.99951171875,
+                -0.00033847164013423
+              ],
+              [
+                1323.46301269531,
+                1485.89050292969,
+                3.0671112537384
+              ],
+              [
+                1342.50036621094,
+                1372.00012207031,
+                -3.03139022435062e-05
+              ]
+            ],
+            "counts": {
+              "2": 1190,
+              "58": 5613
+            },
+            "sand_low": 1190,
+            "steam_high_y": 2048,
+            "tick": 390,
+            "water_low": 0
+          }
+        ],
+        "phase": "bnudge",
+        "seed": 170910.0,
+        "source": "3af38ea9635445c4e415fef8acd688859fd26649",
+        "teardown": {
+          "cache_hits": 0,
+          "construction_usec": 182061,
+          "generation": 2,
+          "last_edit_usec": 0,
+          "layers": {},
+          "native_snapshot_calls": 3,
+          "native_world_count": 0,
+          "owns_play_world": false,
+          "pending_native_world_count": 0,
+          "pending_token": -1,
+          "retired_worlds": 3,
+          "session_id": "d45b0de82b9e44aba2e1779e1d30c33a"
+        }
+      },
+      "control": {
+        "after_click": {
+          "counts": {
+            "2": 1190,
+            "58": 5613
+          },
+          "sand_low": 1190,
+          "steam_high_y": 2048,
+          "water_low": 0
+        },
+        "baseline": {
+          "counts": {
+            "2": 1190,
+            "58": 5613
+          },
+          "sand_low": 1190,
+          "steam_high_y": 2048,
+          "water_low": 0
+        },
+        "checks": 43,
+        "completed": true,
+        "display": "headless",
+        "failures": [],
+        "generated_sha256": "0c54422ba778e511fbbf074021fc32205e7a7fecc5a328c9391618ea1641532c",
+        "godot": "4.7.2-stable (official)",
+        "material_trace": [
+          {
+            "barrels": [
+              [
+                1247.0,
+                1344.0,
+                0.0
+              ],
+              [
+                1269.0,
+                1344.0,
+                0.0
+              ],
+              [
+                1341.99426269531,
+                1372.00012207031,
+                -4.71750136057381e-05
+              ]
+            ],
+            "counts": {
+              "2": 1190,
+              "58": 5613
+            },
+            "sand_low": 1190,
+            "steam_high_y": 2048,
+            "tick": 25,
+            "water_low": 0
+          },
+          {
+            "barrels": [
+              [
+                1247.0,
+                1344.0,
+                0.0
+              ],
+              [
+                1269.0,
+                1344.0,
+                0.0
+              ],
+              [
+                1341.99426269531,
+                1372.00012207031,
+                -4.46517078671604e-05
+              ]
+            ],
+            "counts": {
+              "2": 1190,
+              "58": 5613
+            },
+            "sand_low": 1190,
+            "steam_high_y": 2048,
+            "tick": 60,
+            "water_low": 0
+          },
+          {
+            "barrels": [
+              [
+                1247.0,
+                1344.0,
+                0.0
+              ],
+              [
+                1269.0,
+                1344.0,
+                0.0
+              ],
+              [
+                1341.99426269531,
+                1372.00012207031,
+                -4.46517078671604e-05
+              ]
+            ],
+            "counts": {
+              "2": 1190,
+              "58": 5613
+            },
+            "sand_low": 1190,
+            "steam_high_y": 2048,
+            "tick": 115,
+            "water_low": 0
+          },
+          {
+            "barrels": [
+              [
+                1247.0,
+                1344.0,
+                0.0
+              ],
+              [
+                1269.0,
+                1344.0,
+                0.0
+              ],
+              [
+                1341.99426269531,
+                1372.00012207031,
+                -4.46517078671604e-05
+              ]
+            ],
+            "counts": {
+              "2": 1190,
+              "58": 5613
+            },
+            "sand_low": 1190,
+            "steam_high_y": 2048,
+            "tick": 180,
+            "water_low": 0
+          },
+          {
+            "barrels": [
+              [
+                1247.0,
+                1344.0,
+                0.0
+              ],
+              [
+                1269.0,
+                1344.0,
+                0.0
+              ],
+              [
+                1341.99426269531,
+                1372.00012207031,
+                -4.46517078671604e-05
+              ]
+            ],
+            "counts": {
+              "2": 1190,
+              "58": 5613
+            },
+            "sand_low": 1190,
+            "steam_high_y": 2048,
+            "tick": 270,
+            "water_low": 0
+          },
+          {
+            "barrels": [
+              [
+                1247.0,
+                1344.0,
+                0.0
+              ],
+              [
+                1269.0,
+                1344.0,
+                0.0
+              ],
+              [
+                1341.99426269531,
+                1372.00012207031,
+                -4.46517078671604e-05
+              ]
+            ],
+            "counts": {
+              "2": 1190,
+              "58": 5613
+            },
+            "sand_low": 1190,
+            "steam_high_y": 2048,
+            "tick": 390,
+            "water_low": 0
+          }
+        ],
+        "phase": "bhold",
+        "seed": 170910.0,
+        "source": "3af38ea9635445c4e415fef8acd688859fd26649",
+        "teardown": {
+          "cache_hits": 0,
+          "construction_usec": 166012,
+          "generation": 2,
+          "last_edit_usec": 0,
+          "layers": {},
+          "native_snapshot_calls": 3,
+          "native_world_count": 0,
+          "owns_play_world": false,
+          "pending_native_world_count": 0,
+          "pending_token": -1,
+          "retired_worlds": 3,
+          "session_id": "8f014c3ff05051f0c1d845c790d05053"
+        }
+      }
+    }
+  }
+}
