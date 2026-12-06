@@ -1,0 +1,1109 @@
+{
+  "method": "linear segments between authored gates, Euclidean distance to initially occupied Play cells; not actual pilot clearance or dynamics",
+  "reports": [
+    {
+      "label": "fl32-01-willow-country",
+      "min": 85.329,
+      "segments": [
+        {
+          "first": "Willow Country / 120",
+          "last": "Willow Country / 390",
+          "xy": [
+            121,
+            622
+          ],
+          "minimum": 102.611
+        },
+        {
+          "first": "Willow Country / 390",
+          "last": "Willow Country / 672",
+          "xy": [
+            628,
+            510
+          ],
+          "minimum": 139.0
+        },
+        {
+          "first": "Willow Country / 672",
+          "last": "Willow Country / 946",
+          "xy": [
+            871,
+            570
+          ],
+          "minimum": 99.328
+        },
+        {
+          "first": "Willow Country / 946",
+          "last": "Willow Country / 1226",
+          "xy": [
+            1222,
+            621
+          ],
+          "minimum": 96.0
+        },
+        {
+          "first": "Willow Country / 1226",
+          "last": "Willow Country / 1484",
+          "xy": [
+            1226,
+            621
+          ],
+          "minimum": 96.0
+        },
+        {
+          "first": "Willow Country / 1484",
+          "last": "Willow Country / 1760",
+          "xy": [
+            1693,
+            557
+          ],
+          "minimum": 85.329
+        },
+        {
+          "first": "Willow Country / 1760",
+          "last": "Willow Country / 1945",
+          "xy": [
+            1893,
+            543
+          ],
+          "minimum": 93.0
+        }
+      ]
+    },
+    {
+      "label": "fl32-02-bracken-shoulder",
+      "min": 84.0,
+      "segments": [
+        {
+          "first": "Bracken Shoulder / 120",
+          "last": "Bracken Shoulder / 390",
+          "xy": [
+            163,
+            584
+          ],
+          "minimum": 95.126
+        },
+        {
+          "first": "Bracken Shoulder / 390",
+          "last": "Bracken Shoulder / 672",
+          "xy": [
+            672,
+            714
+          ],
+          "minimum": 95.047
+        },
+        {
+          "first": "Bracken Shoulder / 672",
+          "last": "Bracken Shoulder / 946",
+          "xy": [
+            673,
+            714
+          ],
+          "minimum": 95.021
+        },
+        {
+          "first": "Bracken Shoulder / 946",
+          "last": "Bracken Shoulder / 1226",
+          "xy": [
+            1178,
+            597
+          ],
+          "minimum": 91.22
+        },
+        {
+          "first": "Bracken Shoulder / 1226",
+          "last": "Bracken Shoulder / 1484",
+          "xy": [
+            1382,
+            587
+          ],
+          "minimum": 84.0
+        },
+        {
+          "first": "Bracken Shoulder / 1484",
+          "last": "Bracken Shoulder / 1760",
+          "xy": [
+            1506,
+            594
+          ],
+          "minimum": 100.245
+        },
+        {
+          "first": "Bracken Shoulder / 1760",
+          "last": "Bracken Shoulder / 1945",
+          "xy": [
+            1876,
+            677
+          ],
+          "minimum": 94.191
+        }
+      ]
+    },
+    {
+      "label": "fl32-03-red-sand-fans",
+      "min": 66.91,
+      "segments": [
+        {
+          "first": "Red Sand Fans / 120",
+          "last": "Red Sand Fans / 390",
+          "xy": [
+            186,
+            640
+          ],
+          "minimum": 92.195
+        },
+        {
+          "first": "Red Sand Fans / 390",
+          "last": "Red Sand Fans / 672",
+          "xy": [
+            483,
+            596
+          ],
+          "minimum": 83.0
+        },
+        {
+          "first": "Red Sand Fans / 672",
+          "last": "Red Sand Fans / 946",
+          "xy": [
+            715,
+            610
+          ],
+          "minimum": 89.739
+        },
+        {
+          "first": "Red Sand Fans / 946",
+          "last": "Red Sand Fans / 1226",
+          "xy": [
+            1226,
+            677
+          ],
+          "minimum": 96.005
+        },
+        {
+          "first": "Red Sand Fans / 1226",
+          "last": "Red Sand Fans / 1484",
+          "xy": [
+            1347,
+            661
+          ],
+          "minimum": 66.91
+        },
+        {
+          "first": "Red Sand Fans / 1484",
+          "last": "Red Sand Fans / 1760",
+          "xy": [
+            1584,
+            670
+          ],
+          "minimum": 80.957
+        },
+        {
+          "first": "Red Sand Fans / 1760",
+          "last": "Red Sand Fans / 1945",
+          "xy": [
+            1760,
+            718
+          ],
+          "minimum": 95.037
+        }
+      ]
+    },
+    {
+      "label": "fl32-04-shale-slot",
+      "min": 77.929,
+      "segments": [
+        {
+          "first": "Shale Slot / 120",
+          "last": "Shale Slot / 390",
+          "xy": [
+            344,
+            552
+          ],
+          "minimum": 100.623
+        },
+        {
+          "first": "Shale Slot / 390",
+          "last": "Shale Slot / 672",
+          "xy": [
+            571,
+            516
+          ],
+          "minimum": 86.006
+        },
+        {
+          "first": "Shale Slot / 672",
+          "last": "Shale Slot / 946",
+          "xy": [
+            879,
+            615
+          ],
+          "minimum": 79.605
+        },
+        {
+          "first": "Shale Slot / 946",
+          "last": "Shale Slot / 1226",
+          "xy": [
+            946,
+            649
+          ],
+          "minimum": 97.581
+        },
+        {
+          "first": "Shale Slot / 1226",
+          "last": "Shale Slot / 1484",
+          "xy": [
+            1313,
+            624
+          ],
+          "minimum": 77.929
+        },
+        {
+          "first": "Shale Slot / 1484",
+          "last": "Shale Slot / 1760",
+          "xy": [
+            1526,
+            616
+          ],
+          "minimum": 94.048
+        },
+        {
+          "first": "Shale Slot / 1760",
+          "last": "Shale Slot / 1945",
+          "xy": [
+            1898,
+            651
+          ],
+          "minimum": 94.021
+        }
+      ]
+    },
+    {
+      "label": "fl32-05-desert-ramp",
+      "min": 77.0,
+      "segments": [
+        {
+          "first": "Desert Ramp / 120",
+          "last": "Desert Ramp / 390",
+          "xy": [
+            313,
+            571
+          ],
+          "minimum": 93.941
+        },
+        {
+          "first": "Desert Ramp / 390",
+          "last": "Desert Ramp / 672",
+          "xy": [
+            545,
+            549
+          ],
+          "minimum": 77.0
+        },
+        {
+          "first": "Desert Ramp / 672",
+          "last": "Desert Ramp / 946",
+          "xy": [
+            844,
+            612
+          ],
+          "minimum": 81.597
+        },
+        {
+          "first": "Desert Ramp / 946",
+          "last": "Desert Ramp / 1226",
+          "xy": [
+            1213,
+            659
+          ],
+          "minimum": 99.0
+        },
+        {
+          "first": "Desert Ramp / 1226",
+          "last": "Desert Ramp / 1484",
+          "xy": [
+            1363,
+            618
+          ],
+          "minimum": 95.21
+        },
+        {
+          "first": "Desert Ramp / 1484",
+          "last": "Desert Ramp / 1760",
+          "xy": [
+            1645,
+            547
+          ],
+          "minimum": 82.765
+        },
+        {
+          "first": "Desert Ramp / 1760",
+          "last": "Desert Ramp / 1945",
+          "xy": [
+            1864,
+            518
+          ],
+          "minimum": 89.359
+        }
+      ]
+    },
+    {
+      "label": "fl32-06-granite-cord",
+      "min": 81.222,
+      "segments": [
+        {
+          "first": "Granite Cord / 120",
+          "last": "Granite Cord / 390",
+          "xy": [
+            196,
+            455
+          ],
+          "minimum": 85.615
+        },
+        {
+          "first": "Granite Cord / 390",
+          "last": "Granite Cord / 672",
+          "xy": [
+            502,
+            418
+          ],
+          "minimum": 81.222
+        },
+        {
+          "first": "Granite Cord / 672",
+          "last": "Granite Cord / 946",
+          "xy": [
+            729,
+            449
+          ],
+          "minimum": 85.071
+        },
+        {
+          "first": "Granite Cord / 946",
+          "last": "Granite Cord / 1226",
+          "xy": [
+            946,
+            524
+          ],
+          "minimum": 103.407
+        },
+        {
+          "first": "Granite Cord / 1226",
+          "last": "Granite Cord / 1484",
+          "xy": [
+            1328,
+            446
+          ],
+          "minimum": 95.854
+        },
+        {
+          "first": "Granite Cord / 1484",
+          "last": "Granite Cord / 1760",
+          "xy": [
+            1741,
+            327
+          ],
+          "minimum": 92.396
+        },
+        {
+          "first": "Granite Cord / 1760",
+          "last": "Granite Cord / 1945",
+          "xy": [
+            1861,
+            343
+          ],
+          "minimum": 86.122
+        }
+      ]
+    },
+    {
+      "label": "fl32-07-crown-saddle",
+      "min": 72.277,
+      "segments": [
+        {
+          "first": "Crown Saddle / 120",
+          "last": "Crown Saddle / 390",
+          "xy": [
+            390,
+            444
+          ],
+          "minimum": 103.947
+        },
+        {
+          "first": "Crown Saddle / 390",
+          "last": "Crown Saddle / 672",
+          "xy": [
+            630,
+            344
+          ],
+          "minimum": 96.177
+        },
+        {
+          "first": "Crown Saddle / 672",
+          "last": "Crown Saddle / 946",
+          "xy": [
+            835,
+            289
+          ],
+          "minimum": 72.277
+        },
+        {
+          "first": "Crown Saddle / 946",
+          "last": "Crown Saddle / 1226",
+          "xy": [
+            1084,
+            295
+          ],
+          "minimum": 73.246
+        },
+        {
+          "first": "Crown Saddle / 1226",
+          "last": "Crown Saddle / 1484",
+          "xy": [
+            1226,
+            327
+          ],
+          "minimum": 98.234
+        },
+        {
+          "first": "Crown Saddle / 1484",
+          "last": "Crown Saddle / 1760",
+          "xy": [
+            1629,
+            294
+          ],
+          "minimum": 83.726
+        },
+        {
+          "first": "Crown Saddle / 1760",
+          "last": "Crown Saddle / 1945",
+          "xy": [
+            1944,
+            333
+          ],
+          "minimum": 100.0
+        }
+      ]
+    },
+    {
+      "label": "fl32-08-ash-fall",
+      "min": 82.71,
+      "segments": [
+        {
+          "first": "Ash Fall / 120",
+          "last": "Ash Fall / 390",
+          "xy": [
+            367,
+            441
+          ],
+          "minimum": 99.639
+        },
+        {
+          "first": "Ash Fall / 390",
+          "last": "Ash Fall / 672",
+          "xy": [
+            552,
+            487
+          ],
+          "minimum": 82.71
+        },
+        {
+          "first": "Ash Fall / 672",
+          "last": "Ash Fall / 946",
+          "xy": [
+            945,
+            588
+          ],
+          "minimum": 96.0
+        },
+        {
+          "first": "Ash Fall / 946",
+          "last": "Ash Fall / 1226",
+          "xy": [
+            1209,
+            564
+          ],
+          "minimum": 93.343
+        },
+        {
+          "first": "Ash Fall / 1226",
+          "last": "Ash Fall / 1484",
+          "xy": [
+            1387,
+            560
+          ],
+          "minimum": 93.648
+        },
+        {
+          "first": "Ash Fall / 1484",
+          "last": "Ash Fall / 1760",
+          "xy": [
+            1517,
+            566
+          ],
+          "minimum": 99.202
+        },
+        {
+          "first": "Ash Fall / 1760",
+          "last": "Ash Fall / 1945",
+          "xy": [
+            1890,
+            633
+          ],
+          "minimum": 98.127
+        }
+      ]
+    },
+    {
+      "label": "fl32-09-mount-doom",
+      "min": 101.119,
+      "segments": [
+        {
+          "first": "Mount Doom / 120",
+          "last": "Mount Doom / 390",
+          "xy": [
+            120,
+            609
+          ],
+          "minimum": 111.647
+        },
+        {
+          "first": "Mount Doom / 390",
+          "last": "Mount Doom / 672",
+          "xy": [
+            648,
+            310
+          ],
+          "minimum": 113.877
+        },
+        {
+          "first": "Mount Doom / 672",
+          "last": "Mount Doom / 946",
+          "xy": [
+            794,
+            284
+          ],
+          "minimum": 101.242
+        },
+        {
+          "first": "Mount Doom / 946",
+          "last": "Mount Doom / 1226",
+          "xy": [
+            1030,
+            312
+          ],
+          "minimum": 101.119
+        },
+        {
+          "first": "Mount Doom / 1226",
+          "last": "Mount Doom / 1484",
+          "xy": [
+            1231,
+            417
+          ],
+          "minimum": 117.414
+        },
+        {
+          "first": "Mount Doom / 1484",
+          "last": "Mount Doom / 1760",
+          "xy": [
+            1760,
+            618
+          ],
+          "minimum": 113.217
+        },
+        {
+          "first": "Mount Doom / 1760",
+          "last": "Mount Doom / 1945",
+          "xy": [
+            1839,
+            606
+          ],
+          "minimum": 112.147
+        }
+      ]
+    },
+    {
+      "label": "fl32-10-glass-caldera",
+      "min": 76.42,
+      "segments": [
+        {
+          "first": "Glass Caldera / 120",
+          "last": "Glass Caldera / 390",
+          "xy": [
+            223,
+            628
+          ],
+          "minimum": 78.16
+        },
+        {
+          "first": "Glass Caldera / 390",
+          "last": "Glass Caldera / 672",
+          "xy": [
+            410,
+            682
+          ],
+          "minimum": 96.302
+        },
+        {
+          "first": "Glass Caldera / 672",
+          "last": "Glass Caldera / 946",
+          "xy": [
+            859,
+            741
+          ],
+          "minimum": 93.0
+        },
+        {
+          "first": "Glass Caldera / 946",
+          "last": "Glass Caldera / 1226",
+          "xy": [
+            1065,
+            730
+          ],
+          "minimum": 76.42
+        },
+        {
+          "first": "Glass Caldera / 1226",
+          "last": "Glass Caldera / 1484",
+          "xy": [
+            1226,
+            714
+          ],
+          "minimum": 96.0
+        },
+        {
+          "first": "Glass Caldera / 1484",
+          "last": "Glass Caldera / 1760",
+          "xy": [
+            1640,
+            632
+          ],
+          "minimum": 91.088
+        },
+        {
+          "first": "Glass Caldera / 1760",
+          "last": "Glass Caldera / 1945",
+          "xy": [
+            1766,
+            627
+          ],
+          "minimum": 98.234
+        }
+      ]
+    },
+    {
+      "label": "fl32-11-deep-dive-pool",
+      "min": 32.28,
+      "segments": [
+        {
+          "first": "Deep Dive Pool / 120",
+          "last": "Deep Dive Pool / 390",
+          "xy": [
+            355,
+            705
+          ],
+          "minimum": 112.0
+        },
+        {
+          "first": "Deep Dive Pool / 390",
+          "last": "Deep Dive Pool / 672",
+          "xy": [
+            619,
+            638
+          ],
+          "minimum": 108.522
+        },
+        {
+          "first": "Deep Dive Pool / 672",
+          "last": "Deep Dive Pool / 946",
+          "xy": [
+            839,
+            631
+          ],
+          "minimum": 97.129
+        },
+        {
+          "first": "Deep Dive Pool / 946",
+          "last": "Deep Dive Pool / 1226",
+          "xy": [
+            1218,
+            653
+          ],
+          "minimum": 111.0
+        },
+        {
+          "first": "Deep Dive Pool / 1226",
+          "last": "Deep Dive Pool / 1484",
+          "xy": [
+            1226,
+            653
+          ],
+          "minimum": 111.0
+        },
+        {
+          "first": "Deep Dive Pool / 1484",
+          "last": "Deep Dive Pool / 1760",
+          "xy": [
+            1734,
+            732
+          ],
+          "minimum": 32.28
+        },
+        {
+          "first": "Deep Dive Pool / 1760",
+          "last": "Deep Dive Pool / 1945",
+          "xy": [
+            1760,
+            740
+          ],
+          "minimum": 41.881
+        }
+      ]
+    },
+    {
+      "label": "fl32-12-brine-mouth",
+      "min": 147.031,
+      "segments": [
+        {
+          "first": "Brine Mouth / 120",
+          "last": "Brine Mouth / 390",
+          "xy": [
+            120,
+            633
+          ],
+          "minimum": 151.344
+        },
+        {
+          "first": "Brine Mouth / 390",
+          "last": "Brine Mouth / 672",
+          "xy": [
+            452,
+            643
+          ],
+          "minimum": 178.0
+        },
+        {
+          "first": "Brine Mouth / 672",
+          "last": "Brine Mouth / 946",
+          "xy": [
+            790,
+            627
+          ],
+          "minimum": 201.249
+        },
+        {
+          "first": "Brine Mouth / 946",
+          "last": "Brine Mouth / 1226",
+          "xy": [
+            1226,
+            626
+          ],
+          "minimum": 159.662
+        },
+        {
+          "first": "Brine Mouth / 1226",
+          "last": "Brine Mouth / 1484",
+          "xy": [
+            1323,
+            624
+          ],
+          "minimum": 147.031
+        },
+        {
+          "first": "Brine Mouth / 1484",
+          "last": "Brine Mouth / 1760",
+          "xy": [
+            1488,
+            622
+          ],
+          "minimum": 167.192
+        },
+        {
+          "first": "Brine Mouth / 1760",
+          "last": "Brine Mouth / 1945",
+          "xy": [
+            1923,
+            666
+          ],
+          "minimum": 163.077
+        }
+      ]
+    },
+    {
+      "label": "fl32-13-violet-comb",
+      "min": 122.004,
+      "segments": [
+        {
+          "first": "Violet Comb / 120",
+          "last": "Violet Comb / 390",
+          "xy": [
+            348,
+            580
+          ],
+          "minimum": 122.004
+        },
+        {
+          "first": "Violet Comb / 390",
+          "last": "Violet Comb / 672",
+          "xy": [
+            390,
+            568
+          ],
+          "minimum": 127.456
+        },
+        {
+          "first": "Violet Comb / 672",
+          "last": "Violet Comb / 946",
+          "xy": [
+            672,
+            523
+          ],
+          "minimum": 181.408
+        },
+        {
+          "first": "Violet Comb / 946",
+          "last": "Violet Comb / 1226",
+          "xy": [
+            1226,
+            635
+          ],
+          "minimum": 193.706
+        },
+        {
+          "first": "Violet Comb / 1226",
+          "last": "Violet Comb / 1484",
+          "xy": [
+            1414,
+            655
+          ],
+          "minimum": 154.635
+        },
+        {
+          "first": "Violet Comb / 1484",
+          "last": "Violet Comb / 1760",
+          "xy": [
+            1699,
+            619
+          ],
+          "minimum": 139.635
+        },
+        {
+          "first": "Violet Comb / 1760",
+          "last": "Violet Comb / 1945",
+          "xy": [
+            1770,
+            604
+          ],
+          "minimum": 140.918
+        }
+      ]
+    },
+    {
+      "label": "fl32-14-white-fissure",
+      "min": 118.258,
+      "segments": [
+        {
+          "first": "White Fissure / 120",
+          "last": "White Fissure / 390",
+          "xy": [
+            180,
+            533
+          ],
+          "minimum": 145.0
+        },
+        {
+          "first": "White Fissure / 390",
+          "last": "White Fissure / 672",
+          "xy": [
+            668,
+            523
+          ],
+          "minimum": 172.0
+        },
+        {
+          "first": "White Fissure / 672",
+          "last": "White Fissure / 946",
+          "xy": [
+            784,
+            501
+          ],
+          "minimum": 155.913
+        },
+        {
+          "first": "White Fissure / 946",
+          "last": "White Fissure / 1226",
+          "xy": [
+            1223,
+            431
+          ],
+          "minimum": 160.0
+        },
+        {
+          "first": "White Fissure / 1226",
+          "last": "White Fissure / 1484",
+          "xy": [
+            1481,
+            394
+          ],
+          "minimum": 152.266
+        },
+        {
+          "first": "White Fissure / 1484",
+          "last": "White Fissure / 1760",
+          "xy": [
+            1760,
+            384
+          ],
+          "minimum": 131.529
+        },
+        {
+          "first": "White Fissure / 1760",
+          "last": "White Fissure / 1945",
+          "xy": [
+            1945,
+            391
+          ],
+          "minimum": 118.258
+        }
+      ]
+    },
+    {
+      "label": "fl32-15-chalk-strand",
+      "min": 97.985,
+      "segments": [
+        {
+          "first": "Chalk Strand / 120",
+          "last": "Chalk Strand / 390",
+          "xy": [
+            237,
+            404
+          ],
+          "minimum": 102.825
+        },
+        {
+          "first": "Chalk Strand / 390",
+          "last": "Chalk Strand / 672",
+          "xy": [
+            538,
+            432
+          ],
+          "minimum": 97.985
+        },
+        {
+          "first": "Chalk Strand / 672",
+          "last": "Chalk Strand / 946",
+          "xy": [
+            934,
+            464
+          ],
+          "minimum": 115.0
+        },
+        {
+          "first": "Chalk Strand / 946",
+          "last": "Chalk Strand / 1226",
+          "xy": [
+            993,
+            465
+          ],
+          "minimum": 110.0
+        },
+        {
+          "first": "Chalk Strand / 1226",
+          "last": "Chalk Strand / 1484",
+          "xy": [
+            1403,
+            502
+          ],
+          "minimum": 98.153
+        },
+        {
+          "first": "Chalk Strand / 1484",
+          "last": "Chalk Strand / 1760",
+          "xy": [
+            1725,
+            594
+          ],
+          "minimum": 103.73
+        },
+        {
+          "first": "Chalk Strand / 1760",
+          "last": "Chalk Strand / 1945",
+          "xy": [
+            1760,
+            605
+          ],
+          "minimum": 106.892
+        }
+      ]
+    },
+    {
+      "label": "fl32-16-open-sea",
+      "min": 111.0,
+      "segments": [
+        {
+          "first": "Open Sea / 120",
+          "last": "Open Sea / 390",
+          "xy": [
+            120,
+            638
+          ],
+          "minimum": 111.0
+        },
+        {
+          "first": "Open Sea / 390",
+          "last": "Open Sea / 672",
+          "xy": [
+            390,
+            638
+          ],
+          "minimum": 111.0
+        },
+        {
+          "first": "Open Sea / 672",
+          "last": "Open Sea / 946",
+          "xy": [
+            672,
+            638
+          ],
+          "minimum": 111.0
+        },
+        {
+          "first": "Open Sea / 946",
+          "last": "Open Sea / 1226",
+          "xy": [
+            946,
+            638
+          ],
+          "minimum": 111.0
+        },
+        {
+          "first": "Open Sea / 1226",
+          "last": "Open Sea / 1484",
+          "xy": [
+            1226,
+            638
+          ],
+          "minimum": 111.0
+        },
+        {
+          "first": "Open Sea / 1484",
+          "last": "Open Sea / 1760",
+          "xy": [
+            1484,
+            638
+          ],
+          "minimum": 111.0
+        },
+        {
+          "first": "Open Sea / 1760",
+          "last": "Open Sea / 1945",
+          "xy": [
+            1760,
+            638
+          ],
+          "minimum": 111.0
+        }
+      ]
+    }
+  ]
+}

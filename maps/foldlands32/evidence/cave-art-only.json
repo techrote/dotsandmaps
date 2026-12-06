@@ -1,0 +1,91 @@
+{
+  "play_cells_routes_spawn_unchanged": true,
+  "checks": [
+    {
+      "label": "fl32-01-willow-country",
+      "unchanged_play_hash": "c4a5c17093271c011adda87cc944b6cbe1c504c4c7ba2ad3416d1a9c3ecbbb8f",
+      "changed_rear_planes": []
+    },
+    {
+      "label": "fl32-02-bracken-shoulder",
+      "unchanged_play_hash": "985f0fcafc2555d5d43b5d68724437cc8653aafa9a26e328dfe161f3dbd0d773",
+      "changed_rear_planes": []
+    },
+    {
+      "label": "fl32-03-red-sand-fans",
+      "unchanged_play_hash": "e86daa454c111a27ebce9f327223ff26c1ddd99f6e54617c2bb930d8e399ac32",
+      "changed_rear_planes": []
+    },
+    {
+      "label": "fl32-04-shale-slot",
+      "unchanged_play_hash": "3da7c37064349fed04d4b35059c583edb6884316447212a620dce8122cf7240d",
+      "changed_rear_planes": []
+    },
+    {
+      "label": "fl32-05-desert-ramp",
+      "unchanged_play_hash": "d945178be744eee461d04b7d83cc6f63d6687d10b846c7d5689f333e3e76ad65",
+      "changed_rear_planes": []
+    },
+    {
+      "label": "fl32-06-granite-cord",
+      "unchanged_play_hash": "7efe66c1a676282938327a4cfaa4ce5060188103f9c6e27b3a6be15d9bc94795",
+      "changed_rear_planes": []
+    },
+    {
+      "label": "fl32-07-crown-saddle",
+      "unchanged_play_hash": "1d3eb7fbe7c204a4a260c3c0b5fa294e8efec0a83c78d6a131df654f76e3e7cb",
+      "changed_rear_planes": []
+    },
+    {
+      "label": "fl32-08-ash-fall",
+      "unchanged_play_hash": "5c332a23ac0efb3a926f70ad90bf37caac560052e44d80d2eb92dc1d49bd6262",
+      "changed_rear_planes": []
+    },
+    {
+      "label": "fl32-09-mount-doom",
+      "unchanged_play_hash": "4d045f4cf9eadb44abe9e32830aa0d64b3bef29561eebdb84a4124ede110a5b9",
+      "changed_rear_planes": []
+    },
+    {
+      "label": "fl32-10-glass-caldera",
+      "unchanged_play_hash": "82dba3514d3d96e030af10d6b17d83834f15d379a9532d8ce2efda91395b3dbb",
+      "changed_rear_planes": []
+    },
+    {
+      "label": "fl32-11-deep-dive-pool",
+      "unchanged_play_hash": "8f4e898095ae11173c8408a7094b596d15897ecbfbc22aeace0b7d66b47903fc",
+      "changed_rear_planes": []
+    },
+    {
+      "label": "fl32-12-brine-mouth",
+      "unchanged_play_hash": "495c4e26418f5a687fec372dd87124510276f426b80c44fe48418154dbb045e7",
+      "changed_rear_planes": [
+        "background"
+      ]
+    },
+    {
+      "label": "fl32-13-violet-comb",
+      "unchanged_play_hash": "1c796effbb467a8d9cc7dbc9de6c255af64a485abf80ea738ea963c7586e6922",
+      "changed_rear_planes": [
+        "background",
+        "effects",
+        "scripted"
+      ]
+    },
+    {
+      "label": "fl32-14-white-fissure",
+      "unchanged_play_hash": "4776a9b5a3ef9d27abc3a61748077702935f8ee1eb3827fc16adb7e9a8a5fd76",
+      "changed_rear_planes": []
+    },
+    {
+      "label": "fl32-15-chalk-strand",
+      "unchanged_play_hash": "edcfba6012c55e09a393a5d479730f4aac5467fa8ffdb50b301300f383700148",
+      "changed_rear_planes": []
+    },
+    {
+      "label": "fl32-16-open-sea",
+      "unchanged_play_hash": "da362c3e0d66314ea63f1c45989fb33834a6a543ddfa44565c45fb215d3555c7",
+      "changed_rear_planes": []
+    }
+  ]
+}

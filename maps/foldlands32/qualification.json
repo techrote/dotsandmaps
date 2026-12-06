@@ -1,0 +1,536 @@
+{
+  "created": 16,
+  "opened": 16,
+  "native_route_passed": 16,
+  "pending_or_failed": [],
+  "sectors": [
+    {
+      "label": "fl32-01-willow-country",
+      "title": "Willow Country",
+      "sha256": "0f374e7e9982f07c58330ab1a07269064376133d8efba28c086305931804d5fe",
+      "bytes": 932604,
+      "fresh_named_open": true,
+      "reached": 8,
+      "targets": 8,
+      "flight_pass": true,
+      "play_matter": {
+        "3": {
+          "after": 10685,
+          "before": 10523,
+          "bounding_after": [
+            1053,
+            512,
+            1461,
+            759
+          ],
+          "bounding_before": [
+            1061,
+            512,
+            1435,
+            759
+          ],
+          "center_y_after": 732.126813289658,
+          "center_y_before": 732.339541955716,
+          "changed": 342,
+          "outside": 6
+        }
+      },
+      "graphics_pass": true
+    },
+    {
+      "label": "fl32-02-bracken-shoulder",
+      "title": "Bracken Shoulder",
+      "sha256": "e651be3ddefa151ac3da01d9a63e1ae59c78c0aad4fce6e278b318bfe86e472a",
+      "bytes": 980861,
+      "fresh_named_open": true,
+      "reached": 8,
+      "targets": 8,
+      "flight_pass": true,
+      "play_matter": {
+        "3": {
+          "after": 5123,
+          "before": 4949,
+          "bounding_after": [
+            490,
+            512,
+            807,
+            843
+          ],
+          "bounding_before": [
+            562,
+            512,
+            772,
+            843
+          ],
+          "center_y_after": 822.328323248097,
+          "center_y_before": 822.195393008689,
+          "changed": 948,
+          "outside": 175
+        }
+      },
+      "graphics_pass": false
+    },
+    {
+      "label": "fl32-03-red-sand-fans",
+      "title": "Red Sand Fans",
+      "sha256": "d901b4f21867ff149414c3ec305c682f55c0e45a27d6996da6cedebcb9d4a9c1",
+      "bytes": 638671,
+      "fresh_named_open": true,
+      "reached": 8,
+      "targets": 8,
+      "flight_pass": true,
+      "play_matter": {
+        "2": {
+          "after": 3168,
+          "before": 3168,
+          "bounding_after": [
+            1189,
+            512,
+            1601,
+            792
+          ],
+          "bounding_before": [
+            1189,
+            512,
+            1601,
+            792
+          ],
+          "center_y_after": 745.584911616162,
+          "center_y_before": 745.578914141414,
+          "changed": 28,
+          "outside": 0
+        }
+      },
+      "graphics_pass": false
+    },
+    {
+      "label": "fl32-04-shale-slot",
+      "title": "Shale Slot",
+      "sha256": "9e222133752bc6c6a84c0455b843c719ef016ba4dfe855bd6d98b2b446097b0c",
+      "bytes": 775333,
+      "fresh_named_open": true,
+      "reached": 8,
+      "targets": 8,
+      "flight_pass": true,
+      "play_matter": {
+        "2": {
+          "after": 1293,
+          "before": 1293,
+          "bounding_after": [
+            784,
+            512,
+            954,
+            772
+          ],
+          "bounding_before": [
+            784,
+            512,
+            953,
+            771
+          ],
+          "center_y_after": 713.029389017788,
+          "center_y_before": 712.8437741686,
+          "changed": 34,
+          "outside": 0
+        }
+      },
+      "graphics_pass": false
+    },
+    {
+      "label": "fl32-05-desert-ramp",
+      "title": "Desert Ramp",
+      "sha256": "613a6f615f1af9eedf969c744181374333b975a70e73cf13359d564358cae665",
+      "bytes": 792786,
+      "fresh_named_open": true,
+      "reached": 8,
+      "targets": 8,
+      "flight_pass": true,
+      "play_matter": {
+        "2": {
+          "after": 1533,
+          "before": 1533,
+          "bounding_after": [
+            1081,
+            512,
+            1270,
+            807
+          ],
+          "bounding_before": [
+            1082,
+            512,
+            1270,
+            806
+          ],
+          "center_y_after": 781.904761904762,
+          "center_y_before": 781.895629484671,
+          "changed": 16,
+          "outside": 0
+        }
+      },
+      "graphics_pass": false
+    },
+    {
+      "label": "fl32-06-granite-cord",
+      "title": "Granite Cord",
+      "sha256": "2dddb556f4f9730b8b32ac28c7b1e4f879f1a9c387490797977922456a38dbd4",
+      "bytes": 1199678,
+      "fresh_named_open": true,
+      "reached": 8,
+      "targets": 8,
+      "flight_pass": true,
+      "play_matter": {
+        "2": {
+          "after": 1172,
+          "before": 1172,
+          "bounding_after": [
+            893,
+            512,
+            1008,
+            686
+          ],
+          "bounding_before": [
+            893,
+            512,
+            1005,
+            681
+          ],
+          "center_y_after": 646.383959044369,
+          "center_y_before": 646.259385665529,
+          "changed": 30,
+          "outside": 0
+        }
+      },
+      "graphics_pass": false
+    },
+    {
+      "label": "fl32-07-crown-saddle",
+      "title": "Crown Saddle",
+      "sha256": "79a5ab87fe832a91dd8879bbbed22dffe5401c866244a7afefe1bc7c33041dc5",
+      "bytes": 1098069,
+      "fresh_named_open": true,
+      "reached": 8,
+      "targets": 8,
+      "flight_pass": true,
+      "play_matter": {
+        "2": {
+          "after": 602,
+          "before": 602,
+          "bounding_after": [
+            1169,
+            418,
+            1251,
+            455
+          ],
+          "bounding_before": [
+            1169,
+            418,
+            1249,
+            453
+          ],
+          "center_y_after": 433.056478405316,
+          "center_y_before": 433.053156146179,
+          "changed": 2,
+          "outside": 0
+        }
+      },
+      "graphics_pass": false
+    },
+    {
+      "label": "fl32-08-ash-fall",
+      "title": "Ash Fall",
+      "sha256": "78d834581c92011b4c36557d7b6051912784770c938856f97d45db6796125a42",
+      "bytes": 1058650,
+      "fresh_named_open": true,
+      "reached": 8,
+      "targets": 8,
+      "flight_pass": true,
+      "play_matter": {
+        "2": {
+          "after": 2322,
+          "before": 2322,
+          "bounding_after": [
+            711,
+            512,
+            987,
+            696
+          ],
+          "bounding_before": [
+            711,
+            512,
+            987,
+            696
+          ],
+          "center_y_after": 675.212747631352,
+          "center_y_before": 675.210163652024,
+          "changed": 10,
+          "outside": 0
+        }
+      },
+      "graphics_pass": false
+    },
+    {
+      "label": "fl32-09-mount-doom",
+      "title": "Mount Doom",
+      "sha256": "cea69df8e4ba66dbffeba36d845ad2712963bdbc1c4ec13e027cf0c01a308839",
+      "bytes": 757424,
+      "fresh_named_open": true,
+      "reached": 8,
+      "targets": 8,
+      "flight_pass": true,
+      "play_matter": {
+        "2": {
+          "after": 1477,
+          "before": 1477,
+          "bounding_after": [
+            1255,
+            512,
+            1414,
+            705
+          ],
+          "bounding_before": [
+            1255,
+            512,
+            1412,
+            703
+          ],
+          "center_y_after": 658.643872714963,
+          "center_y_before": 658.585646580907,
+          "changed": 22,
+          "outside": 0
+        }
+      },
+      "graphics_pass": false
+    },
+    {
+      "label": "fl32-10-glass-caldera",
+      "title": "Glass Caldera",
+      "sha256": "5f137c497b3acbf52018c2f298b8eed8618ee884bd81e20237b167bf91359b20",
+      "bytes": 622841,
+      "fresh_named_open": true,
+      "reached": 8,
+      "targets": 8,
+      "flight_pass": true,
+      "play_matter": {
+        "8": {
+          "after": 5772,
+          "before": 2663,
+          "bounding_after": [
+            953,
+            512,
+            1319,
+            853
+          ],
+          "bounding_before": [
+            1014,
+            512,
+            1303,
+            834
+          ],
+          "center_y_after": 827.823977823978,
+          "center_y_before": 815.767930904994,
+          "changed": 6389,
+          "outside": 299
+        }
+      },
+      "graphics_pass": false
+    },
+    {
+      "label": "fl32-11-deep-dive-pool",
+      "title": "Deep Dive Pool",
+      "sha256": "feb3d209725716638068a2217a87d1492f72e6568fc754265a2b2ae941e4a1ed",
+      "bytes": 652318,
+      "fresh_named_open": true,
+      "reached": 8,
+      "targets": 8,
+      "flight_pass": true,
+      "play_matter": {
+        "3": {
+          "after": 122529,
+          "before": 122017,
+          "bounding_after": [
+            963,
+            512,
+            1906,
+            961
+          ],
+          "bounding_before": [
+            1068,
+            512,
+            1725,
+            958
+          ],
+          "center_y_after": 871.737857976479,
+          "center_y_before": 856.303342976798,
+          "changed": 49864,
+          "outside": 19912
+        }
+      },
+      "graphics_pass": true
+    },
+    {
+      "label": "fl32-12-brine-mouth",
+      "title": "Brine Mouth",
+      "sha256": "0ca2d935e2e9022ac41ebf14bed8c8bb1e28a2df0b224b82d1daebed84c245c0",
+      "bytes": 920188,
+      "fresh_named_open": true,
+      "reached": 8,
+      "targets": 8,
+      "flight_pass": true,
+      "play_matter": {
+        "24": {
+          "after": 10300,
+          "before": 10300,
+          "bounding_after": [
+            461,
+            512,
+            886,
+            915
+          ],
+          "bounding_before": [
+            560,
+            512,
+            871,
+            915
+          ],
+          "center_y_after": 886.780291262136,
+          "center_y_before": 885.525145631068,
+          "changed": 1818,
+          "outside": 371
+        }
+      },
+      "graphics_pass": false
+    },
+    {
+      "label": "fl32-13-violet-comb",
+      "title": "Violet Comb",
+      "sha256": "de1c084630c6479d2cc44a0af337f54262af876f6d44180ca7db7100ea4ec730",
+      "bytes": 1157240,
+      "fresh_named_open": true,
+      "reached": 8,
+      "targets": 8,
+      "flight_pass": true,
+      "play_matter": {
+        "3": {
+          "after": 5276,
+          "before": 4968,
+          "bounding_after": [
+            988,
+            512,
+            1501,
+            882
+          ],
+          "bounding_before": [
+            1045,
+            512,
+            1288,
+            882
+          ],
+          "center_y_after": 864.023313115997,
+          "center_y_before": 860.274154589372,
+          "changed": 4836,
+          "outside": 2195
+        }
+      },
+      "graphics_pass": true
+    },
+    {
+      "label": "fl32-14-white-fissure",
+      "title": "White Fissure",
+      "sha256": "067ace142a414b6247005b87cf94acb1965541e6c3c8ec3675403957b4bb4e10",
+      "bytes": 1028022,
+      "fresh_named_open": true,
+      "reached": 8,
+      "targets": 8,
+      "flight_pass": true,
+      "play_matter": {
+        "24": {
+          "after": 2179,
+          "before": 2179,
+          "bounding_after": [
+            491,
+            512,
+            925,
+            746
+          ],
+          "bounding_before": [
+            814,
+            512,
+            955,
+            680
+          ],
+          "center_y_after": 701.243230839835,
+          "center_y_before": 663.925653969711,
+          "changed": 3198,
+          "outside": 1489
+        }
+      },
+      "graphics_pass": false
+    },
+    {
+      "label": "fl32-15-chalk-strand",
+      "title": "Chalk Strand",
+      "sha256": "28c6e9c3ee8206e1ac1adb45771287c6fab0924d021760875a850bcb0fce21c1",
+      "bytes": 885056,
+      "fresh_named_open": true,
+      "reached": 8,
+      "targets": 8,
+      "flight_pass": true,
+      "play_matter": {
+        "2": {
+          "after": 1733,
+          "before": 1733,
+          "bounding_after": [
+            1607,
+            512,
+            1851,
+            743
+          ],
+          "bounding_before": [
+            1607,
+            512,
+            1851,
+            743
+          ],
+          "center_y_after": 711.929024812464,
+          "center_y_before": 711.926139642239,
+          "changed": 10,
+          "outside": 0
+        }
+      },
+      "graphics_pass": false
+    },
+    {
+      "label": "fl32-16-open-sea",
+      "title": "Open Sea",
+      "sha256": "a3baeb696a40f6a22aa4b71cf4378d6fe59b6064d476ba81ce7260b693189416",
+      "bytes": 377703,
+      "fresh_named_open": true,
+      "reached": 8,
+      "targets": 8,
+      "flight_pass": true,
+      "play_matter": {
+        "3": {
+          "after": 463484,
+          "before": 462322,
+          "bounding_after": [
+            0,
+            512,
+            2047,
+            1009
+          ],
+          "bounding_before": [
+            0,
+            512,
+            2047,
+            1006
+          ],
+          "center_y_after": 866.132356240992,
+          "center_y_before": 864.296144245785,
+          "changed": 7452,
+          "outside": 0
+        }
+      },
+      "graphics_pass": false
+    }
+  ]
+}

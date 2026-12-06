@@ -1,0 +1,7 @@
+# Mount Doom / outwash to crystal grotto
+
+- Region: global x 16,384–22,527, sectors 8–10. Native visual material cells; no image reference was copied into the map and the painter never writes the physical Play plane.
+- Composition: distant slate graphite ridges against negative sky, a near purple-black obsidian cone with paired broken crown remnants and broad sagged crater, asymmetrical cinder/slate slump fans, then a low oxidized apron into the native dive basin. Copper, rusty iron and smaller sulfur glints are restrained at mineral hotspots. Fractures break up long facets and follow the cone’s actual downhill axes rather than a repeating texture grid.
+- The real floor trace anchors localized low foreground shingle to physical terrain. Region x 21,500–22,380 remains clear of foreground passes. Pool/background geometry recedes to the far lip, and narrow verdigris seams anticipate the neighbouring crystal palette rather than drawing another occluding ledge.
+- Suggested captures: crown/caldera x 17,600–19,880, y 180–770; final oxidized basin and cave approach x 20,970–22,520, y 550–990. A crop of sector 9 with the real physical floor makes the cliff-scale contour legible.
+- Offline sanity check against shared terrain: upper bound from contiguous horizontal runs with vertical identical-span merging, B/S/F per sector: 8 = 1,909/4,156/679; 9 = 2,070/8,803/296; 10 = 5,441/2,526/161. This is not a native framebuffer or gameplay receipt. Neither active material simulation nor routes are claimed by this decorative pass.
