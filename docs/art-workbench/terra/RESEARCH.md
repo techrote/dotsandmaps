@@ -1,5 +1,7 @@
 # Terra in CyberSand Art Workbench
 
+**Completed run:** [Results and recommendations](RESULTS.md) · [Exact execution ledger](execution-ledger.md) · [Dev diary](DEV-DIARY.md).
+
 ## 2026-12-06 · initial setup
 
 Purpose: find prompt structures that produce strong material geometry, both freehand and from a reference. Target: Terra through the real Art Batches panel, not an equivalent API mock or image generator. Initial application is the independently qualified [Creative Workflow 003 Windows evaluator](https://github.com/techrote/cybersand/pull/944#issuecomment-7438910465), source `933871a1381bc0c5283886bacde718dfd77cbed9`, running on the owner-authorized Ryzen 2600X / 32 GB / GTX 1650 Super. Requested alias `gpt-5.6-terra`. This is separate from the Eightfold Flights map pack.
@@ -36,7 +38,7 @@ First shared task: “Draw an abandoned side-view salvage robot statue on a low 
 
 ### Protect: separate the prompt from enforcement
 
-The owner previously saw models treat the protected rectangle as a target, and a one-cell overlap cause what appeared to be whole-operation refusal. Those are historical observations, not verified behavior on this evaluator. On disposable Hard Wall geometry, test three otherwise identical Direct JSON marks: no overlap, exactly one overlapping cell, and fully inside. Inspect both the in-bounds unprotected cells and protected cells; log refusal and skipped counters. This distinguishes clipping individual cells, rejecting an entire mark, and rejecting the entire edit batch; use a separate nonoverlapping sentinel mark in the same batch to tell the last two apart. Repeat with erase enabled. Then use matched model prompts that describe the boundary either just as a prohibition or as a positive writable target outside it, and score attempted targeting separately from whether the engine actually allowed a write.
+The owner previously saw models treat the protected rectangle as a target, and a one-cell overlap cause what appeared to be whole-operation refusal. Those are historical observations, not verified behavior on this evaluator. On disposable Hard Wall geometry, test three otherwise identical marks (use Model prompt and verify the returned coordinates, per owner direction): no overlap, exactly one overlapping cell, and fully inside. Inspect both the in-bounds unprotected cells and protected cells; log refusal and skipped counters. This distinguishes clipping individual cells, rejecting an entire mark, and rejecting the entire edit batch; use a separate nonoverlapping sentinel mark in the same batch to tell the last two apart. Repeat with erase enabled. Then use matched model prompts that describe the boundary either just as a prohibition or as a positive writable target outside it, and score attempted targeting separately from whether the engine actually allowed a write.
 
 ### Tool and wording follow-up
 
@@ -55,4 +57,4 @@ The owner reports that models often leave Erase unused unless told about it and 
 
 Run ID, source/build, requested/returned model, task, exact guidance variant, focus and protected geometry, material and tool roster, reference crop identity and mapping, context, Image/Full view/Erase settings, target layer, planned versus actual turns, extension rationale and delta, requested/completed tokens and latency when visible, native checked/changed/refused counts, assessment of silhouette/attachment/negative space/reference anchors, milestone filename if retained. Record quota classification as verified or unknown separately from the drawing.
 
-Live Windows trials have started. See the [Direct baseline and pilot robots](direct-baseline.md) for exact settings, results, and the on-wire Context None check. Use Model prompt for ongoing runs; the one earlier keyless fixture is a control, not an ongoing authoring path. The [execution ledger](execution-ledger.md) has the current matched results and verified save names.
+The first Windows programme is complete. See the [Direct baseline and pilot robots](direct-baseline.md) for exact settings, results, and the on-wire Context None check. Use Model prompt for ongoing runs; the one earlier keyless fixture is a control, not an ongoing authoring path. The [execution ledger](execution-ledger.md) has the current matched results and verified save names.
