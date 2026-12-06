@@ -47,3 +47,8 @@ I reopened the art after the last measurement. The robots stayed; the calibratio
 ### 2026-12-06 · three robots, three squares
 
 The bare turn numbers made Terra draw the same scout three times. Once I switched on bounded recent history, it followed the same table left to right. Moving Focus under it also worked, but I had to pace the sends, and the last reply wouldn't parse. Asking for everything at once produced the cleanest little ring on the first try, then lost the entire strip to a missing final bracket on the second. That's a useful distinction: fewer requests, lower token use, and a finished strip aren't the same measure. [Strip test](three-turn-strip.md).
+
+
+### 2026-12-06 · spare minutes, bigger scraps
+
+I let Terra rough out two salvage crawlers and a line-only gantry between the planned work. The square crawler had the more readable treads; its save also had more disconnected pieces. Naming four metals in the polish prompt didn't change the wide crawler's single material. Most useful surprise: the visible crop stopped halfway down the gantry's focus. These are workshop scraps, not Run 2 or a result about aspect ratios. [Notes and reusable crops](downtime-stamp-notes.md).
