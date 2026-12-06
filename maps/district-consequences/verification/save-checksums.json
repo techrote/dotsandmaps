@@ -1,0 +1,94 @@
+{
+  "district-false-alarm": {
+    "extent": [
+      2048,
+      2048
+    ],
+    "actor": "arcadelander",
+    "sha256": "e4ae0e2a03a2a46de08a6a38cde48529dbe74f92f2df13fc2b7425270cd70db8",
+    "title": "FALSE ALARM",
+    "trigger": [
+      864,
+      702
+    ],
+    "radius": 9,
+    "material": 0,
+    "button": "Pull QUENCH",
+    "view": [
+      550,
+      451,
+      662,
+      565
+    ],
+    "kind": "brush"
+  },
+  "district-executive-laundry": {
+    "extent": [
+      2048,
+      2048
+    ],
+    "actor": "arcadelander",
+    "sha256": "46f8d97c20f3ff9a189118571dc015690c5fefbd898fa49128a01f7df614694d",
+    "title": "EXECUTIVE LAUNDRY",
+    "trigger": [
+      1429,
+      859
+    ],
+    "radius": 5,
+    "material": 12,
+    "button": "Spill DYE",
+    "view": [
+      1095,
+      606,
+      662,
+      565
+    ],
+    "kind": "brush"
+  },
+  "district-performance-review": {
+    "extent": [
+      2048,
+      2048
+    ],
+    "actor": "arcadelander",
+    "sha256": "5125d0184b2dc8001b305f87b827524376ff07d0f2a0599da35fc0de4fc40a1b",
+    "title": "PERFORMANCE REVIEW",
+    "trigger": [
+      878,
+      1328
+    ],
+    "radius": 2,
+    "material": 6,
+    "button": "Send MEMO",
+    "view": [
+      705,
+      1051,
+      662,
+      565
+    ],
+    "kind": "brush"
+  },
+  "district-board-meeting": {
+    "extent": [
+      2048,
+      2048
+    ],
+    "actor": "arcadelander",
+    "sha256": "3727d67010294b95592543a46150bf61725a2847e803f50e38034cb884c2a438",
+    "title": "BOARD MEETING",
+    "trigger": [
+      1247,
+      1344
+    ],
+    "radius": 22,
+    "material": 0,
+    "button": "Topple first barrel",
+    "view": [
+      1000,
+      1126,
+      662,
+      565
+    ],
+    "kind": "topple"
+  }
+}
