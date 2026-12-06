@@ -87,12 +87,38 @@
     add.dataset.compare=x.id;add.setAttribute("aria-pressed",String(compare.includes(x.id)));b.append(add);c.append(b);return c;
   }
   let returnFocus=null;
+  function fullLink(asset,label="Download full image"){
+    const a=elt("a","",label);
+    a.href=asset.url;
+    const u=new URL(asset.url,location.href);
+    a.setAttribute("download",u.pathname.split("/").pop());
+    if(u.origin!==location.origin&&/^https?:$/.test(u.protocol)){
+      a.target="_blank";a.rel="noopener";
+      a.addEventListener("click",async event=>{
+        if(event.altKey||event.ctrlKey||event.metaKey||event.shiftKey||event.button!==0)return;
+        event.preventDefault();
+        try{
+          const response=await fetch(a.href);
+          if(!response.ok)throw Error("Image fetch failed");
+          const url=URL.createObjectURL(await response.blob());
+          const save=elt("a");save.href=url;save.download=u.pathname.split("/").pop();
+          document.body.append(save);save.click();save.remove();
+          setTimeout(()=>URL.revokeObjectURL(url),3000);
+        }catch{
+          const fallback=elt("a","","Open image in new tab");
+          fallback.href=a.href;fallback.target="_blank";fallback.rel="noopener";
+          a.replaceWith(fallback);
+        }
+      });
+    }
+    return a;
+  }
   function workflowGrid(x){
     const body=elt("div","workflow-grid"), stages=[x.source,...(x.variants||[]),...(x.refined?[x.refined]:[])];
     for(const stage of stages){
       const cell=elt("figure");cell.append(picture(stage,x));
       const cap=elt("figcaption","",(stage.label||"Refinement")+" · "+stage.width+" × "+stage.height);
-      const link=elt("a","","Download");link.href=stage.url;link.setAttribute("download","");
+      const link=fullLink(stage,"Download");
       cell.append(cap,link);body.append(cell);
     }
     const back=btn("Back to concept view","",()=>{ $("viewer").close();open([x]); });
@@ -106,9 +132,8 @@
       const image=elt("div"), info=elt("div");
       if(list.length>1)image.append(elt("h3","",x.id+" / "+x.title));
       const view=elt("div");image.append(view);
-      const details=elt("p","",x.description), size=elt("p"), download=elt("a","","Download full image");
-      download.setAttribute("download","");
-      const state=asset=>{view.replaceChildren(picture(asset,x));size.textContent=(asset.label||(asset===x.source?"Original study":"Standalone refinement"))+" · "+asset.width+" × "+asset.height;download.href=asset.url;};
+      const details=elt("p","",x.description), size=elt("p"), download=elt("span");
+      const state=asset=>{view.replaceChildren(picture(asset,x));size.textContent=(asset.label||(asset===x.source?"Original study":"Standalone refinement"))+" · "+asset.width+" × "+asset.height;download.replaceChildren(fullLink(asset));};
       info.append(details,size);
       info.append(btn("Original","",()=>state(x.source)));
       if(x.refined)info.append(btn(x.variants?.length?"Individual refinement":"Refinement","",()=>state(x.refined)));
