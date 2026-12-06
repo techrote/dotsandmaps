@@ -193,3 +193,20 @@ Exact native 0→58 matched the expected normalized set each time. No exclusions
 
 
 Structured Collaborate was verified live through Discuss ×2, Propose, Develop, visual preview, approval of one native stage, and Review ×2; see [the recorded workflow](collaborate-workflow.md). The preview predicted 2,808 changes and the native stage made exactly that many. Caption-only Review didn't see the receipt; supplying exact counts plus current selected-region image gave a specific, usable shoulder-brace suggestion. Saved the original baseline, then used one separate Image-on Model prompt #68 to implement just that improvement: 118 checked, 65 changed, 53 unchanged, no exclusions or refusals (646 / 38 tokens). The fork opening remained visibly clear. Saved in place on `terra-reference-studies`, not an extra map copy.
+
+
+## Closure: Protect/Erase exact follow-up and phrasing
+
+Fixture Focus (575,275,32,24), guard (585,282,4,8), three width-1 strokes A fully outside (3 cells), B with exactly one inside (4 cells), C fully inside (3 cells). Same emitted coordinates verified on paint, seed, erase and final readback. Model prompt throughout, not Direct JSON window.
+
+| Request | Condition | Checked / changed / excluded | Outcome |
+| --- | --- | ---: | --- |
+| 69 | Paint, guard on | 10 / 6 / 4 | A applied, B partially applied, C excluded; one overlapping cell did not reject B or the batch. |
+| 70 | Paint, guard off on a reset fixture | 10 / 10 / 0 | All exact Hard Wall seed cells written. |
+| 71 | Erase, guard on, generic explicit coordinates | No write | Model returned `[]`. It did not exercise native enforcement. |
+| 72 | Erase, guard on, explicit native-mask semantics | 10 / 6 / 4 | Correct material 0 operations; all six writable seeded cells erased, no refusals. |
+| 75 | Paint all ten again, guard off | 10 / 6 / 0 | Readback found the four exact guarded cells still 58→58, while the other six were 0→58. |
+
+On a separate identical-background 32×24 Focus at (575,315), guard blocked x585–606 across all rows. Equivalent negative “Do not draw on world columns x=585–606” (#73) and positive “Draw only in world columns x=575–584” (#74) applied 33 and 59 cells respectively with zero exclusions and zero refused. Both stayed on the permitted side; one sample each, no wording reliability winner. Positive happened to give a chunkier, easier to see fork. These are model-targeting trials, separate from the exact native guard fixture.
+
+Reopened the saved `terra-reference-studies` after the last readback. Polish, the retained crawler, both turn-budget variants, and all original study figures were still present; no disposable guard/Scanline marks persisted. Earlier freehand, wording and tool sheets were each saved and reopened. Failed sample slots remain blank rather than being silently rerolled. Measurements across request IDs 2–75: 73 provider sends (including the cancelled attempt), 72 usage reports, **48,677 input + 75,395 output tokens**. This is measured workbench throughput, not a billing statement.
