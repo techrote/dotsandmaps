@@ -1,0 +1,156 @@
+{
+	"automatic_doors": true,
+	"automatic_tunnels": false,
+	"automatic_windows": true,
+	"corridor_width": 12,
+	"extent": [
+		1024,
+		1024
+	],
+	"format": "cybersand.architectural-project",
+	"origin": [
+		0,
+		0
+	],
+	"planner": "connected-hilbert-v1",
+	"seed": 161803,
+	"styles": [
+		{
+			"enabled": true,
+			"preset": {
+				"apertures": {},
+				"deterioration": 0.0,
+				"format": "cybersand.architectural-style",
+				"geometry": {
+					"door_width": 10,
+					"floor_height": 72,
+					"room_size": 80,
+					"shaft_width": 0,
+					"wall_thickness": 3
+				},
+				"id": "suspended-arcology",
+				"materials": {
+					"floor": 65,
+					"wall": 58,
+					"window": 121
+				},
+				"module": "suspended_arcology",
+				"module_version": 1,
+				"name": "Suspended Arcology",
+				"theme": "industrial",
+				"version": 1
+			},
+			"share": 50.0
+		},
+		{
+			"enabled": true,
+			"preset": {
+				"apertures": {},
+				"deterioration": 0.0,
+				"format": "cybersand.architectural-style",
+				"geometry": {
+					"door_width": 10,
+					"floor_height": 72,
+					"room_size": 80,
+					"shaft_width": 0,
+					"wall_thickness": 3
+				},
+				"id": "interlock-brutalism",
+				"materials": {
+					"floor": 114,
+					"wall": 62,
+					"window": 121
+				},
+				"module": "interlock_brutalism",
+				"module_version": 1,
+				"name": "Interlock Brutalism",
+				"theme": "industrial",
+				"version": 1
+			},
+			"share": 30.0
+		},
+		{
+			"enabled": true,
+			"preset": {
+				"apertures": {},
+				"deterioration": 0.2,
+				"format": "cybersand.architectural-style",
+				"geometry": {
+					"door_width": 14,
+					"floor_height": 64,
+					"room_size": 96,
+					"shaft_width": 10,
+					"wall_thickness": 3
+				},
+				"id": "overgrown-ruins",
+				"materials": {
+					"floor": 97,
+					"wall": 42,
+					"window": 55
+				},
+				"module": "arcology",
+				"module_version": 2,
+				"name": "Overgrown / Ruined Construction",
+				"theme": "garden",
+				"version": 1
+			},
+			"share": 20.0
+		},
+		{
+			"enabled": false,
+			"preset": {
+				"apertures": {},
+				"deterioration": 0.0,
+				"format": "cybersand.architectural-style",
+				"geometry": {
+					"door_width": 18,
+					"floor_height": 56,
+					"room_size": 80,
+					"shaft_width": 0,
+					"wall_thickness": 2
+				},
+				"id": "civic-atrium",
+				"materials": {
+					"floor": 111,
+					"wall": 98,
+					"window": 120
+				},
+				"module": "arcology",
+				"module_version": 2,
+				"name": "Civic Atrium",
+				"theme": "ruins",
+				"version": 1
+			},
+			"share": 0.0
+		},
+		{
+			"enabled": false,
+			"preset": {
+				"apertures": {},
+				"deterioration": 0.0,
+				"format": "cybersand.architectural-style",
+				"geometry": {
+					"door_width": 12,
+					"floor_height": 32,
+					"room_size": 128,
+					"shaft_width": 20,
+					"wall_thickness": 3
+				},
+				"id": "transit-spine",
+				"materials": {
+					"floor": 66,
+					"wall": 114,
+					"window": 72
+				},
+				"module": "arcology",
+				"module_version": 2,
+				"name": "Transit Spine",
+				"theme": "industrial",
+				"version": 1
+			},
+			"share": 0.0
+		}
+	],
+	"version": 1,
+	"zone_scale": 64
+}
