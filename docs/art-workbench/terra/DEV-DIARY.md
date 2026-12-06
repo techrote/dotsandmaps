@@ -42,3 +42,8 @@ Scanline and ordinary shapes both placed the little L and its detached dot exact
 Two short conversations got us to a usable idea. The first proposal showed 3,114 predicted changes; the revised fork reduced that to 2,808. Both were ghosts on the screen until I approved the revised stage. The native readback came back exact. Review without a receipt sensibly said it didn't have one; with a crop it spotted the skinny shoulder, and one small diagonal brace made the fork feel attached rather than pasted on.
 
 I reopened the art after the last measurement. The robots stayed; the calibration marks did not. Next time I’d spend less time deciding whether an adjective is technically ornate, more time seeing whether a joint looks like it can carry a load. [Results and links](RESULTS.md).
+
+
+### 2026-12-06 · three robots, three squares
+
+The bare turn numbers made Terra draw the same scout three times. Once I switched on bounded recent history, it followed the same table left to right. Moving Focus under it also worked, but I had to pace the sends, and the last reply wouldn't parse. Asking for everything at once produced the cleanest little ring on the first try, then lost the entire strip to a missing final bracket on the second. That's a useful distinction: fewer requests, lower token use, and a finished strip aren't the same measure. [Strip test](three-turn-strip.md).
