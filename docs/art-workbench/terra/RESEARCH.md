@@ -31,7 +31,7 @@ First shared task: “Draw an abandoned side-view salvage robot statue on a low 
 
 - **Direct first.** Use Direct JSON for the keyless fixture, then Model prompt for the first one-turn Terra run. Do not mix proposal mode into the baseline.
 - **Then a conversational trial, up to 12 turns.** Explore discussing composition and revising in small stages before committing the drawing. In this build, Direct Model prompt expects executable JSON, `[]` ends the run, and the Turns control sets an automatic request budget, not twelve review pauses. Do not grant a live canvas 12 unattended edits just to simulate a planning conversation. Start with short, manually reviewed exchanges and test what context can be retained without drawing; distinguish a genuine planning exchange from a sequence of paint batches.
-- **Collaborate after that.** Start with Guided on a disposable patch. Trace brief → proposal → preview → feedback/revision → approval → actual readback; record blocked transitions and distinguish preview from a native edit. Do not compare all collaboration modes before the Guided path is understood.
+- **Collaborate after initial Direct tests.** Pinned source shows Structured collaborative already offers supervised Discuss, Propose, Develop and Review with independent write approval. Prefer that path to a 12-request Direct approximation. See the [workflow audit and live witness plan](collaborate-workflow.md).
 - **Scanline is a separate repeatability check, not a shortcut to assume.** On matched simple filled shapes, repeat the same Scanline prompt/settings before comparing to ordinary primitives. Score local registration, malformed or empty responses, applied results and input/output tokens per usable result. Do not generalise from one successful bitmap.
 
 ### Protect: separate the prompt from enforcement
@@ -55,4 +55,4 @@ The owner reports that models often leave Erase unused unless told about it and 
 
 Run ID, source/build, requested/returned model, task, exact guidance variant, focus and protected geometry, material and tool roster, reference crop identity and mapping, context, Image/Full view/Erase settings, target layer, planned versus actual turns, extension rationale and delta, requested/completed tokens and latency when visible, native checked/changed/refused counts, assessment of silhouette/attachment/negative space/reference anchors, milestone filename if retained. Record quota classification as verified or unknown separately from the drawing.
 
-No new agent-run Terra request yet; desktop opened but app-level input was not approved at the first attempt.
+Live Windows trials have started. See the [Direct baseline and pilot robots](direct-baseline.md) for exact settings, results, and the on-wire Context None check. Use Model prompt for ongoing runs; the one earlier keyless fixture is a control, not an ongoing authoring path. No matched stock/F1 pair yet.
