@@ -1,0 +1,286 @@
+{
+	"cases": [
+		{
+			"generator_fingerprint": "5695643a99cd666b",
+			"material_sha256": "cfed3fdbc582fe8d123edffc2cc48d6472d277777ba46a0651f228fcc1ab7b21",
+			"name": "folded-plate-hall",
+			"receipts": 16,
+			"recipe_sha256": "761477ca1b30ab829e2285f13f30b1e0aaf398a70c5e31859eab2db91af0c173",
+			"settings": {
+				"automatic_doors": true,
+				"automatic_tunnels": false,
+				"automatic_windows": true,
+				"corridor_width": 12,
+				"extent": [
+					512,
+					512
+				],
+				"format": "cybersand.architectural-project",
+				"origin": [
+					0,
+					0
+				],
+				"planner": "connected-hilbert-v1",
+				"seed": 605,
+				"styles": [
+					{
+						"enabled": true,
+						"preset": {
+							"apertures": {},
+							"deterioration": 0.0,
+							"format": "cybersand.architectural-style",
+							"geometry": {
+								"door_width": 10,
+								"floor_height": 80,
+								"room_size": 96,
+								"shaft_width": 0,
+								"wall_thickness": 3
+							},
+							"id": "folded-plate-hall",
+							"materials": {
+								"floor": 114,
+								"wall": 113,
+								"window": 121
+							},
+							"module": "folded_plate_hall",
+							"module_version": 1,
+							"name": "Folded Plate Hall",
+							"theme": "industrial",
+							"version": 1
+						},
+						"share": 100.0
+					}
+				],
+				"version": 1,
+				"zone_scale": 64
+			},
+			"status": "Verified native proposal · 512x512 · 35281 nonempty cells · 16 source receipts · 0.90s to preview. Install replaces unsaved work."
+		},
+		{
+			"generator_fingerprint": "fe45dda0c0f1e200",
+			"material_sha256": "17c86282a0202d24eeb0a3f83e4b88edd50d93cacc76188a826b87473db49ab3",
+			"name": "chain-vault",
+			"receipts": 16,
+			"recipe_sha256": "3860d8562a88afd717f4270df0681ed2362985d55ac8fef6dcad50321033cd79",
+			"settings": {
+				"automatic_doors": true,
+				"automatic_tunnels": false,
+				"automatic_windows": true,
+				"corridor_width": 12,
+				"extent": [
+					512,
+					512
+				],
+				"format": "cybersand.architectural-project",
+				"origin": [
+					0,
+					0
+				],
+				"planner": "connected-hilbert-v1",
+				"seed": 605,
+				"styles": [
+					{
+						"enabled": true,
+						"preset": {
+							"apertures": {},
+							"deterioration": 0.0,
+							"format": "cybersand.architectural-style",
+							"geometry": {
+								"door_width": 10,
+								"floor_height": 88,
+								"room_size": 96,
+								"shaft_width": 0,
+								"wall_thickness": 3
+							},
+							"id": "chain-vault",
+							"materials": {
+								"floor": 101,
+								"wall": 100,
+								"window": 123
+							},
+							"module": "chain_vault",
+							"module_version": 1,
+							"name": "Chain Vault",
+							"theme": "basalt",
+							"version": 1
+						},
+						"share": 100.0
+					}
+				],
+				"version": 1,
+				"zone_scale": 64
+			},
+			"status": "Verified native proposal · 512x512 · 29184 nonempty cells · 16 source receipts · 0.97s to preview. Install replaces unsaved work."
+		},
+		{
+			"generator_fingerprint": "51ba9efed82d9653",
+			"material_sha256": "5171563381abc4a174fca83a89976d233e202cc5a2373f5f30a3d49c48c24944",
+			"name": "ring-pier",
+			"receipts": 16,
+			"recipe_sha256": "e3b38633d4282fbd517647f7fb9b9d1a43d9e2235cd4cc4166771d1aba5950b2",
+			"settings": {
+				"automatic_doors": true,
+				"automatic_tunnels": false,
+				"automatic_windows": true,
+				"corridor_width": 12,
+				"extent": [
+					512,
+					512
+				],
+				"format": "cybersand.architectural-project",
+				"origin": [
+					0,
+					0
+				],
+				"planner": "connected-hilbert-v1",
+				"seed": 605,
+				"styles": [
+					{
+						"enabled": true,
+						"preset": {
+							"apertures": {},
+							"deterioration": 0.0,
+							"format": "cybersand.architectural-style",
+							"geometry": {
+								"door_width": 10,
+								"floor_height": 88,
+								"room_size": 96,
+								"shaft_width": 0,
+								"wall_thickness": 3
+							},
+							"id": "ring-pier",
+							"materials": {
+								"floor": 114,
+								"wall": 130,
+								"window": 121
+							},
+							"module": "ring_pier",
+							"module_version": 1,
+							"name": "Ring Pier",
+							"theme": "industrial",
+							"version": 1
+						},
+						"share": 100.0
+					}
+				],
+				"version": 1,
+				"zone_scale": 64
+			},
+			"status": "Verified native proposal · 512x512 · 60007 nonempty cells · 16 source receipts · 0.96s to preview. Install replaces unsaved work."
+		},
+		{
+			"generator_fingerprint": "9fa18b236a51a68d",
+			"material_sha256": "173ee96f4e0a7bd8d7f82d02bd2a1152641d0dcf87adae6373b23a3bf2af4a90",
+			"name": "mixed",
+			"receipts": 16,
+			"recipe_sha256": "c6701bfc9911af86abed86354202a424f6b692d026f7e5a2d47f3bf365cfe170",
+			"settings": {
+				"automatic_doors": true,
+				"automatic_tunnels": false,
+				"automatic_windows": true,
+				"corridor_width": 12,
+				"extent": [
+					512,
+					512
+				],
+				"format": "cybersand.architectural-project",
+				"origin": [
+					0,
+					0
+				],
+				"planner": "connected-hilbert-v1",
+				"seed": 605,
+				"styles": [
+					{
+						"enabled": true,
+						"preset": {
+							"apertures": {},
+							"deterioration": 0.0,
+							"format": "cybersand.architectural-style",
+							"geometry": {
+								"door_width": 10,
+								"floor_height": 80,
+								"room_size": 96,
+								"shaft_width": 0,
+								"wall_thickness": 3
+							},
+							"id": "folded-plate-hall",
+							"materials": {
+								"floor": 114,
+								"wall": 113,
+								"window": 121
+							},
+							"module": "folded_plate_hall",
+							"module_version": 1,
+							"name": "Folded Plate Hall",
+							"theme": "industrial",
+							"version": 1
+						},
+						"share": 33.333333333333336
+					},
+					{
+						"enabled": true,
+						"preset": {
+							"apertures": {},
+							"deterioration": 0.0,
+							"format": "cybersand.architectural-style",
+							"geometry": {
+								"door_width": 10,
+								"floor_height": 88,
+								"room_size": 96,
+								"shaft_width": 0,
+								"wall_thickness": 3
+							},
+							"id": "chain-vault",
+							"materials": {
+								"floor": 101,
+								"wall": 100,
+								"window": 123
+							},
+							"module": "chain_vault",
+							"module_version": 1,
+							"name": "Chain Vault",
+							"theme": "basalt",
+							"version": 1
+						},
+						"share": 33.333333333333336
+					},
+					{
+						"enabled": true,
+						"preset": {
+							"apertures": {},
+							"deterioration": 0.0,
+							"format": "cybersand.architectural-style",
+							"geometry": {
+								"door_width": 10,
+								"floor_height": 88,
+								"room_size": 96,
+								"shaft_width": 0,
+								"wall_thickness": 3
+							},
+							"id": "ring-pier",
+							"materials": {
+								"floor": 114,
+								"wall": 130,
+								"window": 121
+							},
+							"module": "ring_pier",
+							"module_version": 1,
+							"name": "Ring Pier",
+							"theme": "industrial",
+							"version": 1
+						},
+						"share": 33.333333333333336
+					}
+				],
+				"version": 1,
+				"zone_scale": 64
+			},
+			"status": "Verified native proposal · 512x512 · 42850 nonempty cells · 16 source receipts · 0.96s to preview. Install replaces unsaved work."
+		}
+	],
+	"display": "headless",
+	"evidence": "Native Workbench generate preview; palette PNG, not shader framebuffer",
+	"godot": "4.7.2-stable (official)",
+	"revision": "3af38ea9635445c4e415fef8acd688859fd26649"
+}

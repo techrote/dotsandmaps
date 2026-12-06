@@ -1,0 +1,459 @@
+{
+	"display_order": [
+		{
+			"id": "industrial-service",
+			"label": "Industrial Service"
+		},
+		{
+			"id": "habitation-arcology",
+			"label": "Habitation / Arcology"
+		},
+		{
+			"id": "overgrown-ruins",
+			"label": "Overgrown / Ruined Construction"
+		},
+		{
+			"id": "civic-atrium",
+			"label": "Civic Atrium"
+		},
+		{
+			"id": "transit-spine",
+			"label": "Transit Spine"
+		},
+		{
+			"id": "basalt-archive",
+			"label": "Basalt Archive"
+		},
+		{
+			"id": "solar-conservatory",
+			"label": "Solar Conservatory"
+		},
+		{
+			"id": "thermal-foundry",
+			"label": "Thermal Foundry"
+		},
+		{
+			"id": "earthen-terraces",
+			"label": "Earthen Terraces"
+		},
+		{
+			"id": "orbital-observatory",
+			"label": "Orbital Observatory"
+		},
+		{
+			"id": "skyline-terraces",
+			"label": "Skyline Terraces"
+		},
+		{
+			"id": "cellular-hive",
+			"label": "Cellular Hive"
+		},
+		{
+			"id": "arched-viaduct",
+			"label": "Arched Viaduct"
+		},
+		{
+			"id": "steel-trestle",
+			"label": "Steel Trestle"
+		},
+		{
+			"id": "stacked-arcade",
+			"label": "Stacked Arcade"
+		},
+		{
+			"id": "flying-buttress",
+			"label": "Flying Buttress"
+		},
+		{
+			"id": "sawtooth-gallery",
+			"label": "Sawtooth Gallery"
+		},
+		{
+			"id": "cantilever-spine",
+			"label": "Cantilever Spine"
+		},
+		{
+			"id": "rib-vault",
+			"label": "Rib Vault"
+		},
+		{
+			"id": "nested-arcade",
+			"label": "Nested Arcade"
+		},
+		{
+			"id": "suspended-deck",
+			"label": "Suspended Deck"
+		},
+		{
+			"id": "bowstring-truss",
+			"label": "Bowstring Truss"
+		},
+		{
+			"id": "diamond-truss",
+			"label": "Diamond Truss"
+		},
+		{
+			"id": "portal-frame",
+			"label": "Portal Frame"
+		},
+		{
+			"id": "ladder-bridge",
+			"label": "Ladder Bridge"
+		},
+		{
+			"id": "stepped-aqueduct",
+			"label": "Stepped Aqueduct"
+		},
+		{
+			"id": "split-pier",
+			"label": "Split Pier"
+		},
+		{
+			"id": "cable-gallery",
+			"label": "Cable Gallery"
+		},
+		{
+			"id": "clerestory-hall",
+			"label": "Clerestory Hall"
+		},
+		{
+			"id": "mushroom-deck",
+			"label": "Mushroom Deck"
+		},
+		{
+			"id": "zigzag-bridge",
+			"label": "Zigzag Bridge"
+		},
+		{
+			"id": "scalloped-vault",
+			"label": "Scalloped Vault"
+		},
+		{
+			"id": "lattice-tower",
+			"label": "Lattice Tower"
+		},
+		{
+			"id": "offset-arcade",
+			"label": "Offset Arcade"
+		},
+		{
+			"id": "bridgehouse",
+			"label": "Bridgehouse"
+		},
+		{
+			"id": "forked-gantry",
+			"label": "Forked Gantry"
+		},
+		{
+			"id": "buttress-wall",
+			"label": "Buttress Wall"
+		},
+		{
+			"id": "fan-truss",
+			"label": "Fan Truss"
+		},
+		{
+			"id": "pratt-truss",
+			"label": "Pratt Truss"
+		},
+		{
+			"id": "vierendeel-frame",
+			"label": "Vierendeel Frame"
+		},
+		{
+			"id": "suspension-pylon",
+			"label": "Suspension Pylon"
+		},
+		{
+			"id": "harp-bridge",
+			"label": "Harp Bridge"
+		},
+		{
+			"id": "double-cantilever",
+			"label": "Double Cantilever"
+		},
+		{
+			"id": "stepped-buttress",
+			"label": "Stepped Buttress"
+		},
+		{
+			"id": "colonnade",
+			"label": "Colonnade"
+		},
+		{
+			"id": "basilica",
+			"label": "Basilica"
+		},
+		{
+			"id": "crenellated-bridge",
+			"label": "Crenellated Bridge"
+		},
+		{
+			"id": "pointed-arcade",
+			"label": "Pointed Arcade"
+		},
+		{
+			"id": "inverted-arch",
+			"label": "Inverted Arch"
+		},
+		{
+			"id": "hourglass-pier",
+			"label": "Hourglass Pier"
+		},
+		{
+			"id": "tripod-frame",
+			"label": "Tripod Frame"
+		},
+		{
+			"id": "chevron-hall",
+			"label": "Chevron Hall"
+		},
+		{
+			"id": "hanging-arcade",
+			"label": "Hanging Arcade"
+		},
+		{
+			"id": "shelf-stack",
+			"label": "Shelf Stack"
+		},
+		{
+			"id": "staggered-balcony",
+			"label": "Staggered Balcony"
+		},
+		{
+			"id": "monopod-tower",
+			"label": "Monopod Tower"
+		},
+		{
+			"id": "wedge-gallery",
+			"label": "Wedge Gallery"
+		},
+		{
+			"id": "crown-bridge",
+			"label": "Crown Bridge"
+		},
+		{
+			"id": "zigzag-pier",
+			"label": "Zigzag Pier"
+		},
+		{
+			"id": "drum-vault",
+			"label": "Drum Vault"
+		},
+		{
+			"id": "pyramidal-frame",
+			"label": "Pyramidal Frame"
+		},
+		{
+			"id": "warren-truss",
+			"label": "Warren Truss"
+		},
+		{
+			"id": "kingpost-frame",
+			"label": "Kingpost Frame"
+		},
+		{
+			"id": "queenpost-frame",
+			"label": "Queenpost Frame"
+		},
+		{
+			"id": "lenticular-bridge",
+			"label": "Lenticular Bridge"
+		},
+		{
+			"id": "radial-stay-bridge",
+			"label": "Radial Stay Bridge"
+		},
+		{
+			"id": "twin-mast-bridge",
+			"label": "Twin Mast Bridge"
+		},
+		{
+			"id": "a-frame-hall",
+			"label": "A-Frame Hall"
+		},
+		{
+			"id": "butterfly-hall",
+			"label": "Butterfly Hall"
+		},
+		{
+			"id": "ziggurat-arcade",
+			"label": "Ziggurat Arcade"
+		},
+		{
+			"id": "corbel-arcade",
+			"label": "Corbel Arcade"
+		},
+		{
+			"id": "chain-vault",
+			"label": "Chain Vault"
+		},
+		{
+			"id": "ring-pier",
+			"label": "Ring Pier"
+		},
+		{
+			"id": "folded-plate-hall",
+			"label": "Folded Plate Hall"
+		},
+		{
+			"id": "space-frame",
+			"label": "Space Frame"
+		},
+		{
+			"id": "crossbeam-stack",
+			"label": "Crossbeam Stack"
+		},
+		{
+			"id": "yoke-bridge",
+			"label": "Yoke Bridge"
+		},
+		{
+			"id": "lantern-tower",
+			"label": "Lantern Tower"
+		},
+		{
+			"id": "spine-arcade",
+			"label": "Spine Arcade"
+		},
+		{
+			"id": "cascade-terrace",
+			"label": "Cascade Terrace"
+		},
+		{
+			"id": "inverted-trestle",
+			"label": "Inverted Trestle"
+		},
+		{
+			"id": "cranked-beam",
+			"label": "Cranked Beam"
+		},
+		{
+			"id": "barrel-arcade",
+			"label": "Barrel Arcade"
+		},
+		{
+			"id": "buttress-crown",
+			"label": "Buttress Crown"
+		},
+		{
+			"id": "triptych-arcade",
+			"label": "Triptych Arcade"
+		},
+		{
+			"id": "megatruss-station",
+			"label": "Megatruss Station"
+		},
+		{
+			"id": "cathedral-megaframe",
+			"label": "Cathedral Megaframe"
+		},
+		{
+			"id": "seeded-typology-megablock",
+			"label": "Seeded Typology Megablock"
+		},
+		{
+			"id": "metabolist-spine",
+			"label": "Metabolist Spine"
+		},
+		{
+			"id": "interlaced-viaduct",
+			"label": "Interlaced Viaduct"
+		},
+		{
+			"id": "rosework-gatehouse",
+			"label": "Rosework Gatehouse"
+		},
+		{
+			"id": "interlock-brutalism",
+			"label": "Interlock Brutalism"
+		},
+		{
+			"id": "suspended-arcology",
+			"label": "Suspended Arcology"
+		}
+	],
+	"last_twenty": [
+		{
+			"id": "folded-plate-hall",
+			"label": "Folded Plate Hall"
+		},
+		{
+			"id": "space-frame",
+			"label": "Space Frame"
+		},
+		{
+			"id": "crossbeam-stack",
+			"label": "Crossbeam Stack"
+		},
+		{
+			"id": "yoke-bridge",
+			"label": "Yoke Bridge"
+		},
+		{
+			"id": "lantern-tower",
+			"label": "Lantern Tower"
+		},
+		{
+			"id": "spine-arcade",
+			"label": "Spine Arcade"
+		},
+		{
+			"id": "cascade-terrace",
+			"label": "Cascade Terrace"
+		},
+		{
+			"id": "inverted-trestle",
+			"label": "Inverted Trestle"
+		},
+		{
+			"id": "cranked-beam",
+			"label": "Cranked Beam"
+		},
+		{
+			"id": "barrel-arcade",
+			"label": "Barrel Arcade"
+		},
+		{
+			"id": "buttress-crown",
+			"label": "Buttress Crown"
+		},
+		{
+			"id": "triptych-arcade",
+			"label": "Triptych Arcade"
+		},
+		{
+			"id": "megatruss-station",
+			"label": "Megatruss Station"
+		},
+		{
+			"id": "cathedral-megaframe",
+			"label": "Cathedral Megaframe"
+		},
+		{
+			"id": "seeded-typology-megablock",
+			"label": "Seeded Typology Megablock"
+		},
+		{
+			"id": "metabolist-spine",
+			"label": "Metabolist Spine"
+		},
+		{
+			"id": "interlaced-viaduct",
+			"label": "Interlaced Viaduct"
+		},
+		{
+			"id": "rosework-gatehouse",
+			"label": "Rosework Gatehouse"
+		},
+		{
+			"id": "interlock-brutalism",
+			"label": "Interlock Brutalism"
+		},
+		{
+			"id": "suspended-arcology",
+			"label": "Suspended Arcology"
+		}
+	],
+	"revision": "3af38ea9635445c4e415fef8acd688859fd26649"
+}
