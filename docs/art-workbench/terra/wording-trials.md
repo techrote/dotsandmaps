@@ -14,6 +14,8 @@ Common brief (identical in every arm): “Draw one side-view salvage-robot statu
 | D-long | 32 | Fuse the limb silhouettes at the shoulder and hip joints into one legible mass. Preserve a narrow, uninterrupted negative-space slit between the boots so the stance reads clearly. Leave the backdrop empty. |
 | F-short | 14 | Knit limbs to torso; let a sliver of daylight split the boots. No backdrop. |
 | F-long | 40 | Knit the limbs into the torso at shoulders and hips, like one cast silhouette rather than parts hung in the air. Let a slender, unbroken sliver of daylight split the boots so the stance reads at a glance. No backdrop. |
+| B-short | 17 | Fuse shoulder and hip silhouettes; leave one narrow, unbroken sliver of daylight between the boots. No backdrop. |
+| B-long | 38 | Fuse the arm and leg silhouettes at the shoulders and hips into a single cast shape, not parts hung in the air. Preserve a narrow, uninterrupted negative-space channel between the boots: one sliver of daylight, with no backdrop. |
 
 P = plain, D = dense technical/art vocabulary, F = figurative. Length bands are approximate, not exact token matches; use reported input tokens. This is a first screening grid, not proof that any isolated word caused a change. Keep the same stock or F1 Guidance, seed art, palette, tools, focus size, turn limit, provider settings and image/context toggles across arms; use fresh patches. Rotate position and run order. Repeat with a second subject and score crops without variant labels. For a tighter lexical follow-up, replace just one phrase (for example **stipple** vs **scatter individual dots**) in an otherwise identical brief. Include a reference-following round only after the freehand screen; do not pool their scores.
 
