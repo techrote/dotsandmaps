@@ -158,3 +158,10 @@ The attached image bytes matched between the two drone image conditions and betw
 ### Round 6 guard fixture
 
 The matched live erase test already ran as #6/#7 (see the hand-cut playbook): same crop, prompt and settings, 0 actual removals with stock versus 40/40 intended with explicit material-0 guidance. For the separate Protect witness use a disposable empty patch: Focus (330,200,32,20), guard (340,204,2,6), Image off, Context None. #50 requests one width-1 stroke from (336,205) to (346,205) across the guard plus a separate sentinel from (336,212) to (338,212). Expected if Terra emits the geometry unchanged: 14 checked, 12 painted, two excluded, none refused. Inspect emitted endpoints before making a native claim. Delete the fixture via Art Undo before saving creative progress.
+
+
+**Live guard result.** #50 returned both exact requested width-1 strokes. The app checked 14 cells, applied 12 and excluded exactly the in-Focus guard cells (340,205) and (341,205); it refused no operation. Native readback verified both sides of the split stroke and all three sentinel cells. Undo rolled back the 12 actually applied cells. This resolves clipping behavior for the pinned Direct Model prompt flow, not Structured Collaborate.
+
+## Round 7: Short layered paint sequences
+
+Start with the saved reference canvas, using a blank 128-square Focus at (320,128). Image on, Full view off, 16K cap, three automatic turns, only the test Focus crop. Stages are shell with an open core, lower-right forked wrist, then upper-left short sensor stalk, one per response. Keep no more than one in-place milestone per canvas. Inspect which requests carry a refreshed crop and whether the next reply really builds on it. Begin with Context None; before testing Compacted independently verify that prior request state can be isolated without leaking unrelated owner content. One entry in the output ledger per actual provider request, not per requested turn.
