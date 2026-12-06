@@ -1,0 +1,9 @@
+# Reactive growth reference from CyberSand #963
+
+Source: [draft #963](https://github.com/techrote/cybersand/pull/963), reviewed 2026-12-06 through commit `cb6ef77`. The latest commits supersede the initial PR description's "no new materials" statement: native prototype IDs 152–171 now cover twenty growers. Pink is debug rendering, not an art direction. A still or isolated seed cannot establish that a contact-gated behaviour is inert.
+
+- **First playable prototype: brine kelp.** Put matching seeds in two isolated pockets in a spare GEN cistern. Let the player divert Brine to one and leave the other dry. Use the same seed and observe both at fixed ticks; include delayed contact and reset/reload. Check native containment and whether both the approach and exit remain flyable in Arcadelander once the growth settles. Start as a side pocket, not the sole exit.
+- **Next: root tendril in Sand.** Compare delayed dry Sand contact to an inert substrate. Consider a sediment-catching alcove only if the real native behaviour supports it. Do not assume the plant shifts solids or changes routes.
+- **Silhouette tests, not progression gates:** hanging ivy over a spare edge, grass and mushroom in suitable fixtures. Use actual material atlas and native shading once present; do not judge growth from the prototype pink.
+- Keep the existing Strata 004 pack on its pinned evaluator. Prototype IDs overlap the existing Material Renaissance/Megaflora catalogue's 132–197 allocation. Do not write raw prototype IDs into shipping CYSSTRAT files; require a reconciled ID table and qualified Workbench build first.
+- For active material studies, preserve an unflattened start and a resettable fixture. Flatten is a separate terrain-only snapshot; test if behavioural state and dormant-tip wakeup survive actual save/reload before treating a flattened build as a live scene. No tests on the prototype run in this review.
