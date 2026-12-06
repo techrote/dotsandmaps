@@ -1,0 +1,9 @@
+# Slot 01: Hanging Gate lower berth, first flight witness
+
+09:30 UTC workshop. Exact pinned CyberSand `3af38ea9635445c4e415fef8acd688859fd26649`, actual Linux Workbench with Godot 4.7.2 and Rapier 0.35.2. Candidate is the native chancel plane from the previous checkpoint, not new geometry. A stock Arcadelander was placed only as the initial fixture; no teleport after spawn. The controlled flight followed the nine known main gates and then tested three additional approach gates near the existing y1998 shelf. After aligning at (1064,1962), the feed sent zero move and no buttons; contact evidence came from the actual Rapier direct body state.
+
+Reached 12/12 gates. At tick 2424 the approach handed off to unpowered descent. There were 447 observed contact ticks over the berth. The longest continuous quiet, upright, in-contact run was 34, below the predeclared 120-tick requirement; last sample near (1059.42,1991.92) with two contacts and speed 0.46 cells/s does not make the dwell criterion pass. 17 checks passed with one recorded failure. Terrain hashes matched (`366a356dcbfe48da035f500ab37dce8b919d8073081edf11160237652083ef62`). This is a qualified approach and observed touchdown, **not a qualified settled berth**.
+
+Next: inspect per-tick speed/contact distributions and run a predeclared low-speed flare that reduces descent velocity before cutoff rather than free-falling from y1962. Keep the original dwell threshold and terrain control. If discontinuous contacts continue at visibly resting velocity, report them as intermittent and test a clean restart/lift-off separately. Native save with player, final art, materials, and clean launcher are still open. No Windows claim.
+
+Reproduce from the prior local native chancel fixture with `run-landing-flight.sh`; see [receipt](native/chancel/flight-landing.json).
