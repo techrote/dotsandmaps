@@ -18,3 +18,8 @@ The owner's experience suggests that a model won't necessarily realise it can er
 The first real Terra robot didn't make it onto the canvas: the reply stopped after a closing brace and never closed the array. The next one did. Its splayed legs and bent arms read much better than a stack of rectangles, even if the helmet dissolves into the torso. The tiny robot jury will be looking for stranger silhouettes now: salvage engineering, grimdank greebles, and one part per machine that looks like it came from an altogether different manufacturer.
 
 I checked what went over the wire rather than trusting the dropdown: the second request contained only its own brief and no earlier turn. The canvas reopened with the mech intact. The [receipt](direct-baseline.md) separates the model refusal from the native checks and the [Collaborate notes](collaborate-workflow.md) explain why its Structured mode is the better place to plan aloud. No live collaboration test yet.
+
+
+### 2026-12-06 · the robot has gills
+
+The scrapyard crawler was already the keeper. Terra drew all the right cut marks on its first pass, then used Hard Wall on Hard Wall. Neither the model response nor the app refused; nothing changed. With dedicated cut-only Guidance and the same prompt and image, the second pass made a broken seam, three vents and pinholes. The original and the carved version are separate saves. A scratch-built riveting crab then showed why the technical key still matters: it tried sending line strokes as point lists. The explicit endpoints run opened the port and vents for real. See the [hand-cut playbook](playbooks/hand-cut.md) for the receipts and save state.
