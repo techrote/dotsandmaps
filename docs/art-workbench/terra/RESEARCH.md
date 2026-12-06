@@ -23,8 +23,17 @@ Reference-mode append: “Infer the large silhouette, main voids, anchors and co
 
 First shared task: “Draw an abandoned side-view salvage robot statue on a low plinth. Give it a round sensor head with two aerials, a broad upper body, two arms attached visibly at the shoulders and two splayed legs attached visibly at the hips. Keep a readable gap between its legs and open air around its outline. No text or surrounding scenery.”
 
+### Iteration and repair protocol
+
+The owner reports that models often leave Erase unused unless told about it and may plan more edit turns than granted. Treat these as hypotheses to check, not Terra results.
+
+- **Erase test:** Leave it off for the untouched first freehand contrast. In two matched repair patches with the same seeded stray cells, enable Erase in both and compare ordinary instructions against “Erase removes existing cells. Use it to reopen the marked gaps and remove the stray fragments inside the focus. Preserve all other material and leave intentional voids alone.” Use only the operation syntax the Workbench exposes. Measure intended removals, surviving artifacts and collateral changes, not whether the model merely mentioned Erase.
+- **Layering and multi-turn work:** Turn Image on so Terra can see the rendered focus and what has already been applied. Keep Full view off for this first Terra study; use stable local crops with margins for the relevant joins. Log the actual layer and image scope; separate placement in depth from visually overlapping shapes on one plane. Test Image off versus on only as a separate matched diagnostic if it will teach us something.
+- **Turn budget:** Ask for the most important edits first and a coherent stopping point within the stated budget. Inspect actual edits and the rendered crop at the cap. Flag plans for turns beyond the budget, plainly incomplete forms or layers, and no-op loops separately. Preserve the cap snapshot as the benchmark result; grant a small, separate extension when there is a visible, attainable artistic improvement. Log why, extra turns and tokens, and judge what changed. Stop if the extension achieves nothing or makes the work worse.
+- **Save cadence:** Save back to the named working canvas every few successful batches and before a risky edit. Check that finished canvases reopen before cleaning up. Keep every finished canvas and only useful milestones or unusual variants. Preserve the last known good save if a batch goes wrong, without archiving every intermediate state.
+
 ### Receipt fields
 
-Run ID, source/build, requested/returned model, task, exact guidance variant, focus and protected geometry, material and tool roster, reference crop identity and mapping, context and turn cap, requested/completed tokens and latency when visible, native checked/changed/refused counts, assessment of silhouette/attachment/negative space/reference anchors, milestone filename if retained. Record quota classification as verified or unknown separately from the drawing.
+Run ID, source/build, requested/returned model, task, exact guidance variant, focus and protected geometry, material and tool roster, reference crop identity and mapping, context, Image/Full view/Erase settings, target layer, planned versus actual turns, extension rationale and delta, requested/completed tokens and latency when visible, native checked/changed/refused counts, assessment of silhouette/attachment/negative space/reference anchors, milestone filename if retained. Record quota classification as verified or unknown separately from the drawing.
 
 No new agent-run Terra request yet; desktop opened but app-level input was not approved at the first attempt.
