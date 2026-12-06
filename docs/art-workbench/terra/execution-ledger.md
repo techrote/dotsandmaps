@@ -7,7 +7,7 @@ Owner authorized the full programme and continuous lunch work on 2026-12-06. The
 | 1. Keyless native control | Draw + erase, Focus edge, Undo/Redo | Done in [baseline](direct-baseline.md). Further direct authoring uses Model prompt, not Direct JSON. |
 | 2. Freehand Guidance | Stock/F1; two briefs; swap positions, eight patches | 8/8 completed and reopened, all zero skipped/refused. See results below. |
 | 3. Wording | Short/long × plain/precise/figurative/blended × two subjects | 16/16 attempted; 10 applied. Saved and reopened; data below. |
-| 4. Tool instructions | Stock vs supplemental compact glossary; fixed shapes then simple/expanded sets | [Tool notes](tool-descriptions.json) ready. Explicit field names fixed a pilot schema failure, not a matched comparison. |
+| 4. Tool instructions | Stock vs supplemental compact glossary; fixed shapes then simple/expanded sets | 8/8 attempted, 6 applied. Reopened tool sheet; see results below. |
 | 5. Reference following | Native local synthetic reference crop + anchors and matched text-only controls | Available via focused Image; independent ImageGen PNG attachment is not supported in this build. See [bridge options](imagegen-reference-bridge.md). |
 | 6. Erase and Protect | Stock/erase-specific, protected boundary, one-cell overlap and sentinel, native versus model behavior | [Matched hand-cut witness](playbooks/hand-cut.md) completed (0 vs 40 removed). Protect checkbox live check and matched repeats remain. |
 | 7. Layering and continuity | Image, context and finite turns; record cap-state before extension; native depth roles independently checked | Wire Context None confirmed for earlier requests. Multi-turn/plane checks still open. |
@@ -110,4 +110,23 @@ Glossary prefix: “Tool glossary (field names are literal, use only enabled sha
 {"rectangle":"Solid block; ordered inclusive x0,y0,x1,y1.","disc":"Round mass; x,y,radius.","line":"Round-ended stroke; x0,y0,x1,y1, optional integer width.","pixels":"Sparse exact cells; points:[[x,y],...].","polyline":"Connected stroke; points:[[x,y],...], optional integer width.","polygon":"Closed filled outline; points:[[x,y],...] with at least 3 pairs.","airbrush":"Stippled disc; x,y,radius, optional density/hardness 0–1 and integer seed."}
 ```
 
-The owner found the wording-grid figures goofy, not grimdank. Keep that as a style label, independently of parse/geometry and brief adherence. An expressive cartoon stance may be useful elsewhere; do not score it as a win for this scrapyard theme. Current live checkpoint: first stock/basic winch submitted (request 34 expected); verify actual outcome before advancing.
+The owner found the wording-grid figures goofy, not grimdank. Keep that as a style label, independently of parse/geometry and brief adherence. An expressive cartoon stance may be useful elsewhere; do not score it as a win for this scrapyard theme. Results follow below.
+
+### Round 4 results · all eight attempted
+
+| Request | Subject / tools | Native result | In / Out |
+| --- | --- | --- | ---: |
+| 34 | Winch / Stock basic | No paint; no final ] | 369 / 1735 |
+| 35 | Winch / G basic | No paint; no final ] | 505 / 1367 |
+| 36 | Winch / G expanded | 4047 changed, 0 skipped | 513 / 1336 |
+| 37 | Winch / Stock expanded | 3234 changed, 3 skipped | 377 / 1044 |
+| 38 | Drone / Stock expanded | 3856 changed, 0 skipped | 367 / 1333 |
+| 39 | Drone / G expanded | 3221 changed, 0 skipped | 503 / 996 |
+| 40 | Drone / G basic | 2976 changed, 0 skipped | 495 / 1542 |
+| 41 | Drone / Stock basic | 3313 changed, 0 skipped | 359 / 1843 |
+
+Saved and reopened `terra-tool-comparison`. Both basic winch arrays failed below 2K output despite the fixed 16K limit; expanded winches both painted and produced clearer tapered/crane geometry. All four drones painted. Expanded G left the largest open central cutout among those two variants; expanded stock filled much of the requested open core with a disc. Basic G still gave a readable rim but partly filled it with machinery. Basic stock produced extra stray core pieces. G did not change admission (3/4 each); expanded shape sets had 4/4 native applies versus 2/4 basic at this sample size. No general reliability or preferred aesthetic rule from two briefs. The successful #39 reply ended with an extra brace after a complete array, which Workbench admitted; don't use an ends-with-bracket check as a universal parser verdict. Provider responses took 10.1–16.3 s here.
+
+### Round 5 start protocol
+
+Use `terra-art-study-01-detail` as the read-only source, save a separate `terra-reference-studies` working copy. Ring drone source bounds (176,8,128,106), blank destination (320,8,128,106), joint Focus (176,8,272,106). For the crawler use its source (26,128,128,128) and blank destination (26,275,128,128); joint Focus (26,128,128,275). Enable Protect over the source only, set image scope to Focus and Context None. Test four combinations per subject: Image off/on × explicit landmarks absent/present. Use the same untouched target at the start of each, inspect and record before Undo, retain the winning outcome as a working milestone. IF source/target not visible as expected, adjust viewport and verify mapping before sending. ImageGen arbitrary attachment is unavailable here; this is native-reference following only. Do not overwrite owner, pilot or comparison saves.
