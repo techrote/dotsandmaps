@@ -222,6 +222,72 @@
       "launcher": "Install-Portrait-Saves.ps1",
       "native_graphical_run": null,
       "extent": "512\u00d7768"
+    },
+    {
+      "edition": "o08-living",
+      "family": "portrait-living",
+      "title": "Underdeck Ball: Living",
+      "engine_revision": "3af38ea9635445c4e415fef8acd688859fd26649",
+      "save_entries": {
+        "setup-o08-underdeck-ball-living.json": {
+          "sha256": "817fbec14b7cf78e88a40bce51dc46d3f3fee5167f35029f8b3c467a519af29d",
+          "format": "CYSSTRAT",
+          "version": 2,
+          "label": "o08-underdeck-ball-living"
+        }
+      },
+      "routes": "Equipped Skimmer: Relay 15/15 and Ring 13/13 docked; Water Capsule; three independently actuated NPCs and contained ballast/coolant",
+      "package": "packs/portrait-o08-living.zip",
+      "package_sha256": "102137bf854186523e8f5094bfe0cf040e3bdf42888f75c6d11cc803908c06b1",
+      "preview": "media/portrait-o08-living.jpg",
+      "preview_kind": "native_workbench",
+      "launcher": "Install-Portrait-Saves.ps1",
+      "native_graphical_run": null,
+      "extent": "576\u00d7768"
+    },
+    {
+      "edition": "a07-living",
+      "family": "portrait-living",
+      "title": "Counterweight City: Ragline Exchange",
+      "engine_revision": "3af38ea9635445c4e415fef8acd688859fd26649",
+      "save_entries": {
+        "setup-a07-counterweight-city-living.json": {
+          "sha256": "1e4f9684e94533dcfc06b1926396180bf162befaa724f3e306b1639d286ae9b3",
+          "format": "CYSSTRAT",
+          "version": 2,
+          "label": "a07-counterweight-city-living"
+        }
+      },
+      "routes": "Equipped Skimmer: 9 airlock and return gates, settled dock; Sand Scatter; three native residents including Water avoidance; contained Water and Sand",
+      "package": "packs/portrait-a07-living.zip",
+      "package_sha256": "bcd65ad69fa331475f8a8bdbd15d7721b238080d568671c25097b0d7966d6982",
+      "preview": "media/portrait-a07-living.jpg",
+      "preview_kind": "native_workbench",
+      "launcher": "Install-Portrait-Saves.ps1",
+      "native_graphical_run": null,
+      "extent": "640\u00d7896"
+    },
+    {
+      "edition": "x11-living",
+      "family": "portrait-living",
+      "title": "Peristaltic Stair: Living",
+      "engine_revision": "3af38ea9635445c4e415fef8acd688859fd26649",
+      "save_entries": {
+        "setup-x11-peristaltic-stair-living.json": {
+          "sha256": "d3f9996c0395d5adbd23de283c40381b144665a875279898f8dd19e26bc68bc1",
+          "format": "CYSSTRAT",
+          "version": 2,
+          "label": "x11-peristaltic-stair-living"
+        }
+      },
+      "routes": "Midge 18/18 gates and both docks; optional Vector Rush throws Water Capsule; ledge-reactive crawler and scripted runner; contained moving Water and Sand",
+      "package": "packs/portrait-x11-living.zip",
+      "package_sha256": "ac9dea35048ff2573631c4a3ab138c462a6ee40d1b6a84db83cd2c9b97e23aa0",
+      "preview": "media/portrait-x11-living.jpg",
+      "preview_kind": "native_workbench",
+      "launcher": "Install-Portrait-Saves.ps1",
+      "native_graphical_run": null,
+      "extent": "512\u00d7768"
     }
   ]
 }

@@ -14,3 +14,7 @@ These are prior builds, not new GEN output. Each ZIP contains an editable source
 ## Portrait workshop
 
 [Open the first three portrait pilots and qualification notes](portrait-pilots/README.md).
+
+## Living Portraits
+
+[Flyer, NPC and material-simulation editions](portrait-living/README.md). Original portrait saves remain intact.

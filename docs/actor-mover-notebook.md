@@ -80,3 +80,12 @@ Practical map tradeoff / evidence link:
 - **Observed, Gyrocrate on A07:** different Workbench input drivers completed the freight and east needle descents, with distinct stops at their catches and sustained settling after a shared 12-cell **terraced rise**. This is a gentler design than a 12-cell vertical lip. The paths rejoin in the refuge; no whole-course return to the top was shown. Use catch decks, reachable reverse inputs, and a climb that does not require a single-frame hop on the mandatory route.
 
 See the [three pilot evidence packs](../maps/portrait-pilots/README.md). Detached fixtures and real native scripted courses are different evidence classes; neither is a human controls verdict.
+
+## Living Portraits: mounted flyers and NPC validation
+
+- The exact Strata 004 Review Fleet declares **no physical Usable mount** on Midge. Its nozzles are a separate feature. Do not pass an incompatible starting `usable_index` or claim a physical item on it. Some 4LY actuator paths accept only movement payloads; inspect ordinary human-command admission as well as physical mount topology.
+- Stock physical Skimmer and Vector Rush are mount-capable in this build. Save the supported tool as starting actor control configuration and verify the held body, accepted native worker receipt and actual material footprint. Compare a fresh no-trigger run or a region with zero possible natural ingress; increased material in an already-flowing basin is not a clean tool witness. Sand Scatter deposits a carried powder fan; Water Capsule releases carried water on impact. Neither is proof that an existing stockpile was pushed as a whole.
+- Give the mounted flyer somewhere to stop and fire that is off the flight line. Re-test the same save and loaded rig through the real clearance; a lighter predecessor's trajectory does not qualify a mounted revision. Leave a dry way around stock water/powder, and record before/after native Play occupancy and escaped material. Occupied liquid cells are not liquid mass.
+- A scripted motion controller's input count plus visible displacement is stronger evidence than an actor sprite. For reactive Ambient, log the selected intent or override tied to an observed ledge, material, neighbor, or point. A paired same-save controller-disabled run helps separate actuation from gravity, pressure and collision.
+
+See the [Living Portraits map and evidence archives](../maps/portrait-living/README.md) for exact actor choices and tested scope.

@@ -1,0 +1,229 @@
+{
+  "actors": {
+    "1": {
+      "accepted": 363,
+      "accepted_start": 0,
+      "end": [
+        389.002685546875,
+        340.001739501953
+      ],
+      "error": "",
+      "id": 1,
+      "max_displacement": 3.00183248519897,
+      "max_horizontal": 0.002960205078125,
+      "model": "gyrocrate",
+      "overrides": {},
+      "policy": "fixture",
+      "rejected": 0,
+      "source": "human",
+      "start": [
+        389.0,
+        337.0
+      ]
+    },
+    "2": {
+      "accepted": 0,
+      "accepted_start": 0,
+      "end": [
+        339.016204833984,
+        419.975891113281
+      ],
+      "error": "",
+      "id": 2,
+      "max_displacement": 2.00128412246704,
+      "max_horizontal": 0.031036376953125,
+      "model": "skimmer",
+      "overrides": {},
+      "policy": "fixture",
+      "rejected": 0,
+      "source": "human",
+      "start": [
+        339.0,
+        418.0
+      ]
+    },
+    "3": {
+      "accepted": 30,
+      "accepted_start": 0,
+      "end": [
+        218.372833251953,
+        299.332397460938
+      ],
+      "error": "",
+      "id": 3,
+      "max_displacement": 31.271671295166,
+      "max_horizontal": 30.3738708496094,
+      "model": "runner",
+      "overrides": {},
+      "policy": "fixture",
+      "rejected": 0,
+      "source": "scripted",
+      "start": [
+        244.0,
+        292.0
+      ]
+    },
+    "4": {
+      "accepted": 30,
+      "accepted_start": 0,
+      "end": [
+        97.9933319091797,
+        282.458343505859
+      ],
+      "error": "",
+      "id": 4,
+      "max_displacement": 41.6749725341797,
+      "max_horizontal": 40.5419006347656,
+      "model": "monowheel",
+      "overrides": {
+        "avoid_ledge": 16,
+        "avoid_material": 14
+      },
+      "policy": "ambient",
+      "rejected": 0,
+      "source": "policy",
+      "start": [
+        110.0,
+        272.5
+      ]
+    },
+    "5": {
+      "accepted": 30,
+      "accepted_start": 0,
+      "end": [
+        433.527770996094,
+        596.415100097656
+      ],
+      "error": "",
+      "id": 5,
+      "max_displacement": 12.0731992721558,
+      "max_horizontal": 9.52777099609375,
+      "model": "crawler",
+      "overrides": {},
+      "policy": "ambient",
+      "rejected": 0,
+      "source": "policy",
+      "start": [
+        424.0,
+        589.0
+      ]
+    }
+  },
+  "checks": 27,
+  "completed": true,
+  "display": "headless",
+  "engine_revision": "3af38ea9635445c4e415fef8acd688859fd26649",
+  "equipped_flyers": [
+    {
+      "id": 2,
+      "model": "skimmer",
+      "usable": "Sand Scatter"
+    }
+  ],
+  "failures": [],
+  "final_identity": {
+    "actor_body_ids": [
+      "379785848426",
+      "379852957294",
+      "379920066162",
+      "380423382662",
+      "380490491530",
+      "380557600398",
+      "380624709266",
+      "381195134633",
+      "381262243501",
+      "381329352369",
+      "381396461236",
+      "381463570104",
+      "381530678972",
+      "382184990422",
+      "382252099290",
+      "382319208158",
+      "382822524658",
+      "382889633526",
+      "382956742394",
+      "383023851262"
+    ],
+    "actor_session_id": "379668407907",
+    "native_tick": 180,
+    "physical_epoch": 1,
+    "rapier_tick": 180,
+    "worker_id": "-9223371940721326372",
+    "world_generation": 3
+  },
+  "godot": "4.7.2-stable (official)",
+  "materials": {
+    "liquid": {
+      "bottom_y_after": 627,
+      "bottom_y_before": 565,
+      "cells_after": 1375,
+      "cells_before": 1239,
+      "ids": [
+        3
+      ],
+      "newly_occupied": 1375,
+      "vacated": 1239
+    },
+    "powder": {
+      "bottom_y_after": 638,
+      "bottom_y_before": 569,
+      "cells_after": 846,
+      "cells_before": 846,
+      "ids": [
+        2
+      ],
+      "newly_occupied": 846,
+      "vacated": 846
+    }
+  },
+  "phase": "independent-native-sample",
+  "player_id": 2,
+  "player_model": "skimmer",
+  "save_sha256": "1e4f9684e94533dcfc06b1926396180bf162befaa724f3e306b1639d286ae9b3",
+  "scene": "a07-counterweight-city-living",
+  "scope": "Unmodified Workbench; no external control commands. Map native readbacks and actual saved controller activity. Flight route and controlled reactive response are separate artist/reviewer test cases.",
+  "start_identity": {
+    "actor_body_ids": [
+      "379785848426",
+      "379852957294",
+      "379920066162",
+      "380423382662",
+      "380490491530",
+      "380557600398",
+      "380624709266",
+      "381195134633",
+      "381262243501",
+      "381329352369",
+      "381396461236",
+      "381463570104",
+      "381530678972",
+      "382184990422",
+      "382252099290",
+      "382319208158",
+      "382822524658",
+      "382889633526",
+      "382956742394",
+      "383023851262"
+    ],
+    "actor_session_id": "379668407907",
+    "native_tick": 0,
+    "physical_epoch": 1,
+    "rapier_tick": 0,
+    "worker_id": "-9223371940721326372",
+    "world_generation": 3
+  },
+  "teardown": {
+    "cache_hits": 0,
+    "construction_usec": 84090,
+    "generation": 2,
+    "last_edit_usec": 0,
+    "layers": {},
+    "native_snapshot_calls": 3,
+    "native_world_count": 0,
+    "owns_play_world": false,
+    "pending_native_world_count": 0,
+    "pending_token": -1,
+    "retired_worlds": 3,
+    "session_id": "e4651002bc8526c41065e02d21e2e3ec"
+  }
+}
