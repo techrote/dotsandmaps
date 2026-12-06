@@ -10,6 +10,7 @@ Start with the one page that matches your task. These are small, versioned retri
 | Portrait navigation, player scale, and recoverability | [Vertical map design](vertical-map-design.md) |
 | Material behavior, lighting, and cohesiveness | [Materials and lighting](materials-and-lighting.md) |
 | Save format, Windows launch, and acceptance tests | [Workbench and qualification](workbench-and-qualification.md) |
+| What the scheduled artists got right, repeated, or missed | [Prompt-to-outcome study](../research/prompt-outcomes/README.md) |
 | Prior builds, render evidence, what went wrong | [Map catalog](../maps/README.md), then the relevant map page |
 
 Read the current user brief and the actual engine source before applying a historical observation to a different build. Design preferences, format facts, and prior evidence are intentionally separated. “Plan,” “offline,” “native headless,” “graphical,” and “owner playtest” are different statuses.
