@@ -1,0 +1,55 @@
+{
+  "format": "cybersand-workbench-tool-notes/v1",
+  "source": "933871a1381bc0c5283886bacde718dfd77cbed9",
+  "use": "Prompt reference, not a provider function-call schema or Workbench import.",
+  "shared": "Return a JSON array. Use integer coordinates, enabled shapes and the selected material ID. Material 0 erases only with Erase enabled. Apply in order; stay inside Focus and leave protected cells untouched.",
+  "tools": {
+    "rectangle": {
+      "required": ["x0", "y0", "x1", "y1"],
+      "description": "Fill an axis-aligned block; corners inclusive and ordered."
+    },
+    "disc": {
+      "required": ["x", "y", "radius"],
+      "description": "Fill a round mass centered at x,y."
+    },
+    "line": {
+      "required": ["x0", "y0", "x1", "y1"],
+      "optional": {
+        "width": 1
+      },
+      "description": "Stroke two endpoints; integer width in cells, rounded caps."
+    },
+    "pixels": {
+      "required": ["points"],
+      "minPoints": 1,
+      "description": "Place exact [x,y] cells; reserve for sparse detail."
+    },
+    "polyline": {
+      "required": ["points"],
+      "minPoints": 2,
+      "optional": {
+        "width": 1
+      },
+      "description": "Stroke consecutive [x,y] points; integer width in cells."
+    },
+    "polygon": {
+      "required": ["points"],
+      "minPoints": 3,
+      "description": "Close and fill the ordered [x,y] outline."
+    },
+    "airbrush": {
+      "required": ["x", "y", "radius"],
+      "optional": {
+        "density": 1,
+        "hardness": 0,
+        "seed": 0
+      },
+      "description": "Stipple a disc. Density controls coverage; hardness sets where fade begins. Both 0–1; integer seed repeats the pattern."
+    }
+  },
+  "modes": {
+    "direct_json": "Local edit array; no provider request.",
+    "model_prompt": "Provider returns edit array; each object adds shape and material to the listed fields. [] ends the run.",
+    "scanline": "Provider returns local rows {y,repeat,scale,spans}; each span is [x,length,material]. repeat and scale default to 1. Omitted spans preserve cells. [] ends the run."
+  }
+}
