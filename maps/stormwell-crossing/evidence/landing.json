@@ -1,0 +1,150 @@
+{
+	"berth": {
+		"angle": -0.0185552388429642,
+		"position": [
+			950.988098144531,
+			464.921447753906
+		],
+		"speed": 0.937864243984222
+	},
+	"checks": 24,
+	"completed": true,
+	"display": "headless",
+	"failures": [],
+	"generator_hash": "751a72a5a773683ed3c552e9619453ffabfa19a06305673fec3dab6f7016a2ae",
+	"godot": "4.7.2-stable (official)",
+	"liquids_after": {
+		"outside_cistern": 0,
+		"sand": 2101,
+		"surface": 848,
+		"water": 6911
+	},
+	"liquids_before": {
+		"outside_cistern": 0,
+		"sand": 2101,
+		"surface": 848,
+		"water": 6795
+	},
+	"material_clearance": {
+		"descent": 21.9317121994613,
+		"high": 26.0768096208106
+	},
+	"phase": "landing",
+	"revision": "3af38ea9635445c4e415fef8acd688859fd26649",
+	"route": {
+		"expected": 8,
+		"reached": [
+			{
+				"i": 1,
+				"observed": [
+					236.307067871094,
+					399.358642578125
+				],
+				"target": [
+					250.0,
+					400.0
+				],
+				"tick": 209
+			},
+			{
+				"i": 2,
+				"observed": [
+					359.366271972656,
+					428.507202148438
+				],
+				"target": [
+					373.0,
+					429.0
+				],
+				"tick": 402
+			},
+			{
+				"i": 3,
+				"observed": [
+					482.026550292969,
+					390.389038085938
+				],
+				"target": [
+					496.0,
+					391.0
+				],
+				"tick": 614
+			},
+			{
+				"i": 4,
+				"observed": [
+					596.162231445312,
+					409.548797607422
+				],
+				"target": [
+					610.0,
+					411.0
+				],
+				"tick": 796
+			},
+			{
+				"i": 5,
+				"observed": [
+					724.332336425781,
+					404.389465332031
+				],
+				"target": [
+					738.0,
+					404.0
+				],
+				"tick": 1007
+			},
+			{
+				"i": 6,
+				"observed": [
+					835.237426757812,
+					419.847625732422
+				],
+				"target": [
+					849.0,
+					421.0
+				],
+				"tick": 1187
+			},
+			{
+				"i": 7,
+				"observed": [
+					906.528015136719,
+					433.048706054688
+				],
+				"target": [
+					920.0,
+					435.0
+				],
+				"tick": 1321
+			},
+			{
+				"i": 8,
+				"observed": [
+					920.499267578125,
+					436.098236083984
+				],
+				"target": [
+					920.0,
+					450.0
+				],
+				"tick": 1354
+			}
+		],
+		"ticks": 1354
+	},
+	"teardown": {
+		"cache_hits": 0,
+		"construction_usec": 207216,
+		"generation": 2,
+		"last_edit_usec": 0,
+		"layers": {},
+		"native_snapshot_calls": 3,
+		"native_world_count": 0,
+		"owns_play_world": false,
+		"pending_native_world_count": 0,
+		"pending_token": -1,
+		"retired_worlds": 3,
+		"session_id": "2282e2e260a64dcba7ae06b86b154bd7"
+	}
+}
