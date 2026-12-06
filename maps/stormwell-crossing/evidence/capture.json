@@ -1,0 +1,98 @@
+{
+	"checks": 22,
+	"completed": true,
+	"display": "X11",
+	"failures": [],
+	"framebuffers": {
+		"district": {
+			"content_scale_factor": 1.0,
+			"crop": [
+				403,
+				146,
+				674,
+				673
+			],
+			"pixels": [
+				1480,
+				832
+			],
+			"window_size": [
+				1480,
+				850
+			]
+		},
+		"gardens": {
+			"content_scale_factor": 1.0,
+			"crop": [
+				438,
+				146,
+				604,
+				673
+			],
+			"pixels": [
+				1480,
+				832
+			],
+			"window_size": [
+				1480,
+				850
+			]
+		},
+		"lower-cistern": {
+			"content_scale_factor": 1.0,
+			"crop": [
+				245,
+				146,
+				989,
+				673
+			],
+			"pixels": [
+				1480,
+				832
+			],
+			"window_size": [
+				1480,
+				850
+			]
+		},
+		"stormwell": {
+			"content_scale_factor": 1.0,
+			"crop": [
+				247,
+				146,
+				986,
+				673
+			],
+			"pixels": [
+				1480,
+				832
+			],
+			"window_size": [
+				1480,
+				850
+			]
+		}
+	},
+	"generator_hash": "751a72a5a773683ed3c552e9619453ffabfa19a06305673fec3dab6f7016a2ae",
+	"godot": "4.7.2-stable (official)",
+	"material_clearance": {
+		"descent": 21.9317121994613,
+		"high": 26.0768096208106
+	},
+	"phase": "capture",
+	"revision": "3af38ea9635445c4e415fef8acd688859fd26649",
+	"teardown": {
+		"cache_hits": 0,
+		"construction_usec": 90176,
+		"generation": 2,
+		"last_edit_usec": 0,
+		"layers": {},
+		"native_snapshot_calls": 3,
+		"native_world_count": 0,
+		"owns_play_world": false,
+		"pending_native_world_count": 0,
+		"pending_token": -1,
+		"retired_worlds": 3,
+		"session_id": "c8ba6f9e3c481c2fc91e15da66ca6c29"
+	}
+}
