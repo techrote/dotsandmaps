@@ -35,6 +35,11 @@ for name in ["create","high","descent","capture"]:
  f=R/'evidence'/f'{name}.json'
  if f.exists():
   body=f.read_bytes();assert not json.loads(body)['failures'];entries['verification/'+name+'.json']=body
+lf=R/'evidence/landing.json'
+if lf.exists() and not json.loads(lf.read_text())['failures']:
+ entries['verification/landing.json']=lf.read_bytes()
+mf=R/'evidence/layout-manifest.json'
+if mf.exists():entries['verification/layout-manifest.json']=mf.read_bytes()
 for file in ["Native Workbench Views.jpg","External Route Card.jpg"]:
  f=R/'release'/file
  if f.exists():entries[file]=f.read_bytes()
