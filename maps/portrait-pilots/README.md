@@ -13,6 +13,10 @@ Each archive includes the named save and install/load steps. The published runti
 - The optional A07 façade preset in the Cutting Room is visual reference. The playable pilot has an exposed interior and no native automatic reveal.
 - Ascent speed, recovery and readability can still be tuned after real player feedback. These are three pilots, not an automatic commitment to a production run.
 
+## Double-click launch on Windows
+
+[Download the three-map launcher ZIP](../../packs/portrait-pilots-double-click.zip). Extract it into a folder **inside** the matching Strata 004 build, then double-click the BAT for the map you want. It installs the unchanged save without overwriting a different file, opens the map, and selects the pilot. Press **P** to unpause. No setup prompts or manual named Load needed. The map auto-loader was exercised against all three exact saves using Linux Workbench; the Windows BAT entry points have not been run on Windows.
+
 ## Download and evaluate
 
 | Pilot | Canvas | Mover | Verified extent of play | Download / preview |
