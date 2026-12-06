@@ -59,3 +59,18 @@ Keep the same panel settings and F1 Guidance for all 16 patches. The first two r
 | 175 | Statue | B-long, F-long, D-long, P-long |
 | 330 | Exosuit | B-short, F-short, D-short, P-short |
 | 485 | Exosuit | P-long, D-long, F-long, B-long |
+
+### First wording checkpoint
+
+The `terra-wording-grid` save contains the two rendered short controls and the completed plain-long statue. The other short arms are failed spots, not empty work still to do. These are actual sent requests; no rejected tile was retried.
+
+| Request | Statue arm | Native outcome | Tokens in / out |
+| --- | --- | --- | ---: |
+| 18 | P-short | Returned operation text without final array bracket; no native paint | 442 / 1,837 |
+| 19 | D-short | 4,538 changed, 0 skipped/refused | 445 / 1,216 |
+| 20 | F-short | 4,953 changed, 0 skipped/refused | 444 / 1,319 |
+| 21 | B-short | Returned operation text without final array bracket; no native paint | 449 / 1,289 |
+| 22 | P-long | 3,676 changed, 0 skipped/refused; saved | 470 / 941 |
+| 23 | D-long | Sent before switching away briefly; read result and save before any rerun | pending at checkpoint |
+
+Next run F-long (175,175), B-long (20,175), then all eight exosuit arms. The two missing-array failures happened below the 4K cap and do not by themselves show that either wording style is worse. Don't alter syntax wording mid-factorial. Do not initiate a request in two Workbench sessions at once.
