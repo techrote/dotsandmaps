@@ -1,0 +1,687 @@
+{
+	"berth": {
+		"contact_ticks": 527,
+		"deck_y": 1998,
+		"first_touch": {
+			"contacts": 2,
+			"position": [
+				1063.72790527344,
+				1991.23315429688
+			],
+			"tick": 2806,
+			"velocity": [
+				-0.246735751628876,
+				10.498161315918
+			]
+		},
+		"handoff_tick": 2791,
+		"longest_unpowered_dwell": 11,
+		"predicate_tick_counts": {
+			"angular": 247,
+			"no_contact": 14,
+			"outside": 0,
+			"simultaneous_pass": 262,
+			"speed": 142,
+			"upright": 0
+		},
+		"samples": [
+			{
+				"angular_velocity": 0.0106384353712201,
+				"contacts": 2,
+				"dwell": 0,
+				"position": [
+					1063.72790527344,
+					1991.23315429688
+				],
+				"rotation": 0.00809979718178511,
+				"speed": 10.5010604858398,
+				"tick": 2806,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": -0.0463372133672237,
+				"contacts": 2,
+				"dwell": 3,
+				"position": [
+					1063.50891113281,
+					1991.90686035156
+				],
+				"rotation": -0.0176344830542803,
+				"speed": 1.07006132602692,
+				"tick": 2821,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": -0.0792336910963058,
+				"contacts": 2,
+				"dwell": 9,
+				"position": [
+					1063.5625,
+					1991.99340820312
+				],
+				"rotation": 0.00112579693086445,
+				"speed": 0.894897282123566,
+				"tick": 2836,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": 0.215934500098228,
+				"contacts": 2,
+				"dwell": 0,
+				"position": [
+					1063.59289550781,
+					1991.99682617188
+				],
+				"rotation": 0.003002725308761,
+				"speed": 0.275468766689301,
+				"tick": 2851,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": -0.200925827026367,
+				"contacts": 2,
+				"dwell": 0,
+				"position": [
+					1063.50280761719,
+					1991.96923828125
+				],
+				"rotation": -0.0039050739724189,
+				"speed": 1.36757504940033,
+				"tick": 2866,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": 0.155942380428314,
+				"contacts": 2,
+				"dwell": 0,
+				"position": [
+					1063.5263671875,
+					1991.9326171875
+				],
+				"rotation": -0.0101495245471597,
+				"speed": 1.38252174854279,
+				"tick": 2881,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": -0.0131107037886977,
+				"contacts": 2,
+				"dwell": 6,
+				"position": [
+					1063.73352050781,
+					1991.87854003906
+				],
+				"rotation": 0.0274282097816467,
+				"speed": 0.177608102560043,
+				"tick": 2896,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": -0.0940669476985931,
+				"contacts": 2,
+				"dwell": 0,
+				"position": [
+					1063.45690917969,
+					1991.94018554688
+				],
+				"rotation": -0.00977704860270023,
+				"speed": 1.3315407037735,
+				"tick": 2911,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": 0.197106435894966,
+				"contacts": 2,
+				"dwell": 0,
+				"position": [
+					1063.52111816406,
+					1991.92065429688
+				],
+				"rotation": -0.00804996304214001,
+				"speed": 1.461545586586,
+				"tick": 2926,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": -0.0437298789620399,
+				"contacts": 2,
+				"dwell": 7,
+				"position": [
+					1063.70007324219,
+					1991.8798828125
+				],
+				"rotation": 0.0248077381402254,
+				"speed": 0.285335510969162,
+				"tick": 2941,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": -0.158162951469421,
+				"contacts": 2,
+				"dwell": 0,
+				"position": [
+					1063.43664550781,
+					1991.91625976562
+				],
+				"rotation": -0.0160055719316006,
+				"speed": 0.765858948230743,
+				"tick": 2956,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": 0.239708870649338,
+				"contacts": 2,
+				"dwell": 0,
+				"position": [
+					1063.57275390625,
+					1991.94372558594
+				],
+				"rotation": 0.00118666479829699,
+				"speed": 1.81650257110596,
+				"tick": 2971,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": -0.0964731648564339,
+				"contacts": 2,
+				"dwell": 10,
+				"position": [
+					1063.64501953125,
+					1991.88806152344
+				],
+				"rotation": 0.0196593422442675,
+				"speed": 0.883339047431946,
+				"tick": 2986,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": -0.065988302230835,
+				"contacts": 2,
+				"dwell": 3,
+				"position": [
+					1063.36547851562,
+					1991.89025878906
+				],
+				"rotation": -0.0222820825874805,
+				"speed": 0.314430564641953,
+				"tick": 3001,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": 0.203864574432373,
+				"contacts": 2,
+				"dwell": 0,
+				"position": [
+					1063.55700683594,
+					1991.94226074219
+				],
+				"rotation": 0.00710311578586698,
+				"speed": 1.46506977081299,
+				"tick": 3016,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": -0.177507370710373,
+				"contacts": 2,
+				"dwell": 0,
+				"position": [
+					1063.5576171875,
+					1991.90100097656
+				],
+				"rotation": 0.0148368189111352,
+				"speed": 1.05486941337585,
+				"tick": 3031,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": 0.00341752171516418,
+				"contacts": 2,
+				"dwell": 6,
+				"position": [
+					1063.3671875,
+					1991.89282226562
+				],
+				"rotation": -0.0198089983314276,
+				"speed": 0.410225868225098,
+				"tick": 3046,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": 0.0233645047992468,
+				"contacts": 2,
+				"dwell": 4,
+				"position": [
+					1063.56945800781,
+					1991.91455078125
+				],
+				"rotation": 0.0156673733144999,
+				"speed": 0.498971313238144,
+				"tick": 3061,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": -0.106454633176327,
+				"contacts": 2,
+				"dwell": 1,
+				"position": [
+					1063.38134765625,
+					1991.94079589844
+				],
+				"rotation": -0.00854266341775656,
+				"speed": 1.03928792476654,
+				"tick": 3076,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": 0.207193717360497,
+				"contacts": 2,
+				"dwell": 0,
+				"position": [
+					1063.48046875,
+					1991.9501953125
+				],
+				"rotation": 0.00243396894074976,
+				"speed": 1.46007454395294,
+				"tick": 3091,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": -0.168735280632973,
+				"contacts": 2,
+				"dwell": 0,
+				"position": [
+					1063.52697753906,
+					1991.90051269531
+				],
+				"rotation": 0.0139969270676374,
+				"speed": 0.984941244125366,
+				"tick": 3106,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": 0.0927251502871513,
+				"contacts": 2,
+				"dwell": 6,
+				"position": [
+					1063.35070800781,
+					1991.89697265625
+				],
+				"rotation": -0.0175694618374109,
+				"speed": 0.235713824629784,
+				"tick": 3121,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": 0.0518919862806797,
+				"contacts": 2,
+				"dwell": 2,
+				"position": [
+					1063.56298828125,
+					1991.90185546875
+				],
+				"rotation": 0.017997233197093,
+				"speed": 0.278664261102676,
+				"tick": 3136,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": -0.182180017232895,
+				"contacts": 2,
+				"dwell": 0,
+				"position": [
+					1063.37561035156,
+					1991.93347167969
+				],
+				"rotation": -0.00845147669315338,
+				"speed": 0.988909959793091,
+				"tick": 3151,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": 0.236305385828018,
+				"contacts": 2,
+				"dwell": 0,
+				"position": [
+					1063.44140625,
+					1991.93237304688
+				],
+				"rotation": -0.00223422143608332,
+				"speed": 1.45994091033936,
+				"tick": 3166,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": -0.0818434804677963,
+				"contacts": 2,
+				"dwell": 9,
+				"position": [
+					1063.53076171875,
+					1991.89709472656
+				],
+				"rotation": 0.0175921060144901,
+				"speed": 0.761380851268768,
+				"tick": 3181,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": 0.0204625967890024,
+				"contacts": 2,
+				"dwell": 4,
+				"position": [
+					1063.32275390625,
+					1991.90063476562
+				],
+				"rotation": -0.0180861093103886,
+				"speed": 0.292714416980743,
+				"tick": 3196,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": 0.120756410062313,
+				"contacts": 2,
+				"dwell": 0,
+				"position": [
+					1063.53515625,
+					1991.91467285156
+				],
+				"rotation": 0.0154015654698014,
+				"speed": 0.588030934333801,
+				"tick": 3211,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": -0.241992369294167,
+				"contacts": 2,
+				"dwell": 0,
+				"position": [
+					1063.390625,
+					1991.94348144531
+				],
+				"rotation": -0.0039667347446084,
+				"speed": 1.68833374977112,
+				"tick": 3226,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": 0.210748136043549,
+				"contacts": 2,
+				"dwell": 0,
+				"position": [
+					1063.40075683594,
+					1991.92443847656
+				],
+				"rotation": -0.00525411637499928,
+				"speed": 1.28045964241028,
+				"tick": 3241,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": -0.118483774363995,
+				"contacts": 2,
+				"dwell": 8,
+				"position": [
+					1063.52319335938,
+					1991.89709472656
+				],
+				"rotation": 0.0178527068346739,
+				"speed": 0.410116285085678,
+				"tick": 3256,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": 0.00835783965885639,
+				"contacts": 2,
+				"dwell": 6,
+				"position": [
+					1063.33569335938,
+					1991.91088867188
+				],
+				"rotation": -0.013828307390213,
+				"speed": 0.360678315162659,
+				"tick": 3271,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": 0.00944735016673803,
+				"contacts": 2,
+				"dwell": 5,
+				"position": [
+					1063.50866699219,
+					1991.91088867188
+				],
+				"rotation": 0.0145767210051417,
+				"speed": 0.215568631887436,
+				"tick": 3286,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": -0.16648556292057,
+				"contacts": 2,
+				"dwell": 0,
+				"position": [
+					1063.31481933594,
+					1991.91650390625
+				],
+				"rotation": -0.0125533370301127,
+				"speed": 0.656065285205841,
+				"tick": 3301,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": 0.189488872885704,
+				"contacts": 2,
+				"dwell": 0,
+				"position": [
+					1063.43151855469,
+					1991.94055175781
+				],
+				"rotation": 0.0046971389092505,
+				"speed": 1.68428981304169,
+				"tick": 3316,
+				"unpowered": true
+			},
+			{
+				"angular_velocity": -0.160545751452446,
+				"contacts": 2,
+				"dwell": 0,
+				"position": [
+					1063.42663574219,
+					1991.90539550781
+				],
+				"rotation": 0.0105700101703405,
+				"speed": 1.24227404594421,
+				"tick": 3331,
+				"unpowered": true
+			}
+		],
+		"target": [
+			1064,
+			1990.5
+		]
+	},
+	"checks": 17,
+	"completed": true,
+	"end_hash": "366a356dcbfe48da035f500ab37dce8b919d8073081edf11160237652083ef62",
+	"failures": [
+		"120 consecutive upright settled contact ticks, no input"
+	],
+	"initial_hash": "366a356dcbfe48da035f500ab37dce8b919d8073081edf11160237652083ef62",
+	"route": {
+		"expected": 13,
+		"reached": [
+			{
+				"gate": 1,
+				"position": [
+					60.0,
+					1866.18359375
+				],
+				"target": [
+					60.0,
+					1880.0
+				],
+				"tick": 180
+			},
+			{
+				"gate": 2,
+				"position": [
+					67.7641067504883,
+					1916.29736328125
+				],
+				"target": [
+					70.0,
+					1930.0
+				],
+				"tick": 312
+			},
+			{
+				"gate": 3,
+				"position": [
+					186.849197387695,
+					1953.1875
+				],
+				"target": [
+					200.0,
+					1950.0
+				],
+				"tick": 533
+			},
+			{
+				"gate": 4,
+				"position": [
+					316.107849121094,
+					1949.84423828125
+				],
+				"target": [
+					330.0,
+					1950.0
+				],
+				"tick": 743
+			},
+			{
+				"gate": 5,
+				"position": [
+					446.309967041016,
+					1929.03063964844
+				],
+				"target": [
+					460.0,
+					1930.0
+				],
+				"tick": 962
+			},
+			{
+				"gate": 6,
+				"position": [
+					606.051025390625,
+					1930.03857421875
+				],
+				"target": [
+					620.0,
+					1930.0
+				],
+				"tick": 1213
+			},
+			{
+				"gate": 7,
+				"position": [
+					786.511779785156,
+					1930.12915039062
+				],
+				"target": [
+					800.0,
+					1930.0
+				],
+				"tick": 1491
+			},
+			{
+				"gate": 8,
+				"position": [
+					906.162963867188,
+					1919.83801269531
+				],
+				"target": [
+					920.0,
+					1920.0
+				],
+				"tick": 1693
+			},
+			{
+				"gate": 9,
+				"position": [
+					976.086181640625,
+					1911.40454101562
+				],
+				"target": [
+					990.0,
+					1910.0
+				],
+				"tick": 1833
+			},
+			{
+				"gate": 10,
+				"position": [
+					990.658203125,
+					1951.08361816406
+				],
+				"target": [
+					980.0,
+					1960.0
+				],
+				"tick": 1993
+			},
+			{
+				"gate": 11,
+				"position": [
+					1011.36676025391,
+					1964.09753417969
+				],
+				"target": [
+					1025.0,
+					1961.0
+				],
+				"tick": 2125
+			},
+			{
+				"gate": 12,
+				"position": [
+					1066.45886230469,
+					1961.55529785156
+				],
+				"target": [
+					1064.0,
+					1962.0
+				],
+				"tick": 2424
+			},
+			{
+				"gate": 13,
+				"position": [
+					1063.78771972656,
+					1989.55969238281
+				],
+				"target": [
+					1064.0,
+					1990.5
+				],
+				"tick": 2791
+			}
+		],
+		"ticks": 3332
+	},
+	"source": "3af38ea9635445c4e415fef8acd688859fd26649",
+	"teardown": {
+		"cache_hits": 0,
+		"construction_usec": 106301,
+		"generation": 2,
+		"last_edit_usec": 0,
+		"layers": {},
+		"native_snapshot_calls": 3,
+		"native_world_count": 0,
+		"owns_play_world": false,
+		"pending_native_world_count": 0,
+		"pending_token": -1,
+		"retired_worlds": 3,
+		"session_id": "66fc02382fa1a761057685ee6322336e"
+	},
+	"test_only": true
+}
