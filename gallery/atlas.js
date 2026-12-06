@@ -87,6 +87,17 @@
     add.dataset.compare=x.id;add.setAttribute("aria-pressed",String(compare.includes(x.id)));b.append(add);c.append(b);return c;
   }
   let returnFocus=null;
+  function workflowGrid(x){
+    const body=elt("div","workflow-grid"), stages=[x.source,...(x.variants||[]),...(x.refined?[x.refined]:[])];
+    for(const stage of stages){
+      const cell=elt("figure");cell.append(picture(stage,x));
+      const cap=elt("figcaption","",(stage.label||"Refinement")+" · "+stage.width+" × "+stage.height);
+      const link=elt("a","","Download");link.href=stage.url;link.setAttribute("download","");
+      cell.append(cap,link);body.append(cell);
+    }
+    const back=btn("Back to concept view","",()=>{ $("viewer").close();open([x]); });
+    $("dialog-content").replaceChildren(body,back);back.focus();
+  }
   function open(list){
     const dialog=$("viewer");returnFocus=document.activeElement;
     $("viewer-title").textContent=list.length>1?"Compare concepts":list[0].id+" / "+list[0].title;
@@ -102,6 +113,7 @@
       info.append(btn("Original","",()=>state(x.source)));
       if(x.refined)info.append(btn(x.variants?.length?"Individual refinement":"Refinement","",()=>state(x.refined)));
       for(const v of x.variants||[])info.append(btn(v.label,"",()=>state(v)));
+      if(x.variants?.length&&list.length===1)info.append(btn("Compare workflows","",()=>workflowGrid(x)));
       if(x.variants?.length)info.append(elt("p","run-note","The two branches use the same brief but are independent generations. Tags describe layout cues and can vary between versions."));
       info.append(download);
       for(const f of states){const p=elt("p");p.append(elt("strong","",f.label+": "),document.createTextNode(x.facets[f.key].map(k=>flat[k].t[0]).join(", ")));info.append(p);}

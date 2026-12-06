@@ -7,7 +7,7 @@ Original CyberSand canvases, playable archives, and field notes for going from *
 
 ## Concept gallery
 
-[Portrait Atlas and shared tags](gallery/README.md): 36 source studies across three portrait themes, filterable by layout, route, open space, materials and atmosphere. These are art references, not playable saves.
+[Portrait Atlas and shared tags](gallery/README.md): 48 studies across four portrait themes, filterable by layout, route, open space, materials and atmosphere. These are art references, not playable saves.
 
 ## Map shelf
 

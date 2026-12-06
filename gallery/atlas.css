@@ -57,3 +57,8 @@ dialog::backdrop{background:#080611dd}
 @media(max-width:700px){.masthead span{font-size:.66rem}.hero{align-items:start;flex-direction:column;gap:1rem}.hero-stats strong{font-size:1.25rem}.controls{grid-template-columns:1fr 1fr}.search{grid-column:1/-1}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}.card-body{padding:.55rem;min-height:13rem}.card h2{font-size:1.19rem}.card p{font-size:.87rem}.meta{display:block}.meta span{display:block}.dialog-body.single{grid-template-columns:1fr}.filters{padding:.7rem}}
 @media(max-width:360px){.grid{grid-template-columns:1fr}}
 .run-note{color:var(--muted);font-size:.86rem;margin:.5rem 0}
+.workflow-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem;margin:.7rem 0 1rem}
+.workflow-grid figure{background:#19151a;margin:0;border-radius:.35rem;overflow:hidden;padding-bottom:.45rem}
+.workflow-grid img{width:100%;aspect-ratio:2/3;object-fit:contain;background:#121016}
+.workflow-grid figcaption,.workflow-grid a{display:block;margin:.3rem .5rem;font-size:.9rem;line-height:1.35}
+@media(max-width:850px){.workflow-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}}

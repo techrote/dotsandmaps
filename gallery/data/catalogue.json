@@ -1886,6 +1886,703 @@
         "refined_png_sha256": null,
         "tags_basis": "visual study; movement concepts not engine-tested"
       }
+    },
+    {
+      "id": "W01",
+      "title": "Lunar Tender",
+      "description": "White lunar-lander servicing and a thin assembly tower above grey regolith.",
+      "theme": "20th Century Spaceflight",
+      "facets": {
+        "topology": [
+          "paired-masses",
+          "side-spine"
+        ],
+        "route": [
+          "lift-column",
+          "cross-links"
+        ],
+        "space": [
+          "side-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "workaday",
+          "monumental"
+        ]
+      },
+      "source": {
+        "url": "media/W01-sheet-crop.webp",
+        "width": 142,
+        "height": 285,
+        "label": "Sheet extraction (preview)"
+      },
+      "thumb": {
+        "url": "media/W01-individual.webp",
+        "width": 190,
+        "height": 285,
+        "label": "Individual high-res (preview)"
+      },
+      "preferred": {
+        "url": "media/W01-individual.webp",
+        "width": 190,
+        "height": 285,
+        "label": "Individual high-res (preview)"
+      },
+      "refined": null,
+      "variants": [
+        {
+          "url": "media/W01-individual.webp",
+          "width": 190,
+          "height": 285,
+          "label": "Individual high-res (preview)"
+        }
+      ],
+      "provenance": {
+        "tags_basis": "representative visual design; not gameplay validation"
+      }
+    },
+    {
+      "id": "W02",
+      "title": "Capsule Stack",
+      "description": "A slender service gantry around a white capsule and tall launch hardware.",
+      "theme": "20th Century Spaceflight",
+      "facets": {
+        "topology": [
+          "paired-masses",
+          "side-spine"
+        ],
+        "route": [
+          "lift-column",
+          "switchback"
+        ],
+        "space": [
+          "central-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "workaday",
+          "monumental"
+        ]
+      },
+      "source": {
+        "url": "media/W02-sheet-crop.webp",
+        "width": 137,
+        "height": 285,
+        "label": "Sheet extraction (preview)"
+      },
+      "thumb": {
+        "url": "media/W02-individual.webp",
+        "width": 190,
+        "height": 285,
+        "label": "Individual high-res (preview)"
+      },
+      "preferred": {
+        "url": "media/W02-individual.webp",
+        "width": 190,
+        "height": 285,
+        "label": "Individual high-res (preview)"
+      },
+      "refined": null,
+      "variants": [
+        {
+          "url": "media/W02-individual.webp",
+          "width": 190,
+          "height": 285,
+          "label": "Individual high-res (preview)"
+        }
+      ],
+      "provenance": {
+        "tags_basis": "representative visual design; not gameplay validation"
+      }
+    },
+    {
+      "id": "W03",
+      "title": "Cargo Cylinder",
+      "description": "Pale cargo modules arranged around a conspicuous open transfer bay.",
+      "theme": "20th Century Spaceflight",
+      "facets": {
+        "topology": [
+          "paired-masses",
+          "stacked-pockets"
+        ],
+        "route": [
+          "cross-links",
+          "lift-column"
+        ],
+        "space": [
+          "central-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "workaday"
+        ]
+      },
+      "source": {
+        "url": "media/W03-sheet-crop.webp",
+        "width": 142,
+        "height": 285,
+        "label": "Sheet extraction (preview)"
+      },
+      "thumb": {
+        "url": "media/W03-individual.webp",
+        "width": 190,
+        "height": 285,
+        "label": "Individual high-res (preview)"
+      },
+      "preferred": {
+        "url": "media/W03-individual.webp",
+        "width": 190,
+        "height": 285,
+        "label": "Individual high-res (preview)"
+      },
+      "refined": null,
+      "variants": [
+        {
+          "url": "media/W03-individual.webp",
+          "width": 190,
+          "height": 285,
+          "label": "Individual high-res (preview)"
+        }
+      ],
+      "provenance": {
+        "tags_basis": "representative visual design; not gameplay validation"
+      }
+    },
+    {
+      "id": "W04",
+      "title": "Polar Survey Station",
+      "description": "Near-white habitat modules step along a craggy grey lunar shoulder.",
+      "theme": "20th Century Spaceflight",
+      "facets": {
+        "topology": [
+          "terraced-mass",
+          "stacked-pockets"
+        ],
+        "route": [
+          "switchback",
+          "cross-links",
+          "ledge-hop"
+        ],
+        "space": [
+          "side-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "exposed-rock",
+          "excavated-spaces",
+          "metal-framework"
+        ],
+        "mood": [
+          "workaday",
+          "monumental"
+        ]
+      },
+      "source": {
+        "url": "media/W04-sheet-crop.webp",
+        "width": 144,
+        "height": 285,
+        "label": "Sheet extraction (preview)"
+      },
+      "thumb": {
+        "url": "media/W04-individual.webp",
+        "width": 190,
+        "height": 285,
+        "label": "Individual high-res (preview)"
+      },
+      "preferred": {
+        "url": "media/W04-individual.webp",
+        "width": 190,
+        "height": 285,
+        "label": "Individual high-res (preview)"
+      },
+      "refined": null,
+      "variants": [
+        {
+          "url": "media/W04-individual.webp",
+          "width": 190,
+          "height": 285,
+          "label": "Individual high-res (preview)"
+        }
+      ],
+      "provenance": {
+        "tags_basis": "representative visual design; not gameplay validation"
+      }
+    },
+    {
+      "id": "W05",
+      "title": "Airlock Ladder",
+      "description": "Small white pressure compartments stand out against the open sky along a thin service rack.",
+      "theme": "20th Century Spaceflight",
+      "facets": {
+        "topology": [
+          "side-spine",
+          "stacked-pockets"
+        ],
+        "route": [
+          "lift-column",
+          "ledge-hop"
+        ],
+        "space": [
+          "side-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "workaday",
+          "monumental"
+        ]
+      },
+      "source": {
+        "url": "media/W05-sheet-crop.webp",
+        "width": 139,
+        "height": 285,
+        "label": "Sheet extraction (preview)"
+      },
+      "thumb": {
+        "url": "media/W05-individual.webp",
+        "width": 190,
+        "height": 285,
+        "label": "Individual high-res (preview)"
+      },
+      "preferred": {
+        "url": "media/W05-individual.webp",
+        "width": 190,
+        "height": 285,
+        "label": "Individual high-res (preview)"
+      },
+      "refined": null,
+      "variants": [
+        {
+          "url": "media/W05-individual.webp",
+          "width": 190,
+          "height": 285,
+          "label": "Individual high-res (preview)"
+        }
+      ],
+      "provenance": {
+        "tags_basis": "representative visual design; not gameplay validation"
+      }
+    },
+    {
+      "id": "W06",
+      "title": "Orbital Workshop",
+      "description": "A maintenance chain runs among a white shuttle hull and its support stages.",
+      "theme": "20th Century Spaceflight",
+      "facets": {
+        "topology": [
+          "hanging-mass",
+          "stacked-pockets"
+        ],
+        "route": [
+          "switchback",
+          "cross-links"
+        ],
+        "space": [
+          "canopy",
+          "open-underneath",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "workaday",
+          "monumental"
+        ]
+      },
+      "source": {
+        "url": "media/W06-sheet-crop.webp",
+        "width": 145,
+        "height": 285,
+        "label": "Sheet extraction (preview)"
+      },
+      "thumb": {
+        "url": "media/W06-individual.webp",
+        "width": 190,
+        "height": 285,
+        "label": "Individual high-res (preview)"
+      },
+      "preferred": {
+        "url": "media/W06-individual.webp",
+        "width": 190,
+        "height": 285,
+        "label": "Individual high-res (preview)"
+      },
+      "refined": null,
+      "variants": [
+        {
+          "url": "media/W06-individual.webp",
+          "width": 190,
+          "height": 285,
+          "label": "Individual high-res (preview)"
+        }
+      ],
+      "provenance": {
+        "tags_basis": "representative visual design; not gameplay validation"
+      }
+    },
+    {
+      "id": "W07",
+      "title": "Solar Hinge Bay",
+      "description": "A canted solar wing and white truss face a tall opposite lift support.",
+      "theme": "20th Century Spaceflight",
+      "facets": {
+        "topology": [
+          "paired-masses",
+          "side-spine"
+        ],
+        "route": [
+          "cross-links",
+          "lift-column"
+        ],
+        "space": [
+          "central-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "workaday"
+        ]
+      },
+      "source": {
+        "url": "media/W07-sheet-crop.webp",
+        "width": 138,
+        "height": 285,
+        "label": "Sheet extraction (preview)"
+      },
+      "thumb": {
+        "url": "media/W07-individual.webp",
+        "width": 190,
+        "height": 285,
+        "label": "Individual high-res (preview)"
+      },
+      "preferred": {
+        "url": "media/W07-individual.webp",
+        "width": 190,
+        "height": 285,
+        "label": "Individual high-res (preview)"
+      },
+      "refined": null,
+      "variants": [
+        {
+          "url": "media/W07-individual.webp",
+          "width": 190,
+          "height": 285,
+          "label": "Individual high-res (preview)"
+        }
+      ],
+      "provenance": {
+        "tags_basis": "representative visual design; not gameplay validation"
+      }
+    },
+    {
+      "id": "W08",
+      "title": "Quarantine Transfer",
+      "description": "Two unequal banks of white rooms are separated by a sparse transfer slot.",
+      "theme": "20th Century Spaceflight",
+      "facets": {
+        "topology": [
+          "paired-masses",
+          "stacked-pockets"
+        ],
+        "route": [
+          "cross-links",
+          "lift-column"
+        ],
+        "space": [
+          "central-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "glazing"
+        ],
+        "mood": [
+          "workaday"
+        ]
+      },
+      "source": {
+        "url": "media/W08-sheet-crop.webp",
+        "width": 139,
+        "height": 285,
+        "label": "Sheet extraction (preview)"
+      },
+      "thumb": {
+        "url": "media/W08-individual.webp",
+        "width": 190,
+        "height": 285,
+        "label": "Individual high-res (preview)"
+      },
+      "preferred": {
+        "url": "media/W08-individual.webp",
+        "width": 190,
+        "height": 285,
+        "label": "Individual high-res (preview)"
+      },
+      "refined": null,
+      "variants": [
+        {
+          "url": "media/W08-individual.webp",
+          "width": 190,
+          "height": 285,
+          "label": "Individual high-res (preview)"
+        }
+      ],
+      "provenance": {
+        "tags_basis": "representative visual design; not gameplay validation"
+      }
+    },
+    {
+      "id": "W09",
+      "title": "Sample Return Well",
+      "description": "A thin route steps around a dark, tall recovery well.",
+      "theme": "20th Century Spaceflight",
+      "facets": {
+        "topology": [
+          "paired-masses",
+          "terraced-mass"
+        ],
+        "route": [
+          "lift-column",
+          "perimeter-ascent",
+          "switchback"
+        ],
+        "space": [
+          "central-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "exposed-rock",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "workaday",
+          "monumental"
+        ]
+      },
+      "source": {
+        "url": "media/W09-sheet-crop.webp",
+        "width": 138,
+        "height": 285,
+        "label": "Sheet extraction (preview)"
+      },
+      "thumb": {
+        "url": "media/W09-individual.webp",
+        "width": 190,
+        "height": 285,
+        "label": "Individual high-res (preview)"
+      },
+      "preferred": {
+        "url": "media/W09-individual.webp",
+        "width": 190,
+        "height": 285,
+        "label": "Individual high-res (preview)"
+      },
+      "refined": null,
+      "variants": [
+        {
+          "url": "media/W09-individual.webp",
+          "width": 190,
+          "height": 285,
+          "label": "Individual high-res (preview)"
+        }
+      ],
+      "provenance": {
+        "tags_basis": "representative visual design; not gameplay validation"
+      }
+    },
+    {
+      "id": "W10",
+      "title": "Med Bay Annex",
+      "description": "White stacked rooms on one side face a slim set of transfer landings.",
+      "theme": "20th Century Spaceflight",
+      "facets": {
+        "topology": [
+          "side-spine",
+          "stacked-pockets"
+        ],
+        "route": [
+          "cross-links",
+          "lift-column"
+        ],
+        "space": [
+          "side-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "glazing"
+        ],
+        "mood": [
+          "workaday"
+        ]
+      },
+      "source": {
+        "url": "media/W10-sheet-crop.webp",
+        "width": 114,
+        "height": 285,
+        "label": "Sheet extraction (preview)"
+      },
+      "thumb": {
+        "url": "media/W10-individual.webp",
+        "width": 190,
+        "height": 285,
+        "label": "Individual high-res (preview)"
+      },
+      "preferred": {
+        "url": "media/W10-individual.webp",
+        "width": 190,
+        "height": 285,
+        "label": "Individual high-res (preview)"
+      },
+      "refined": null,
+      "variants": [
+        {
+          "url": "media/W10-individual.webp",
+          "width": 190,
+          "height": 285,
+          "label": "Individual high-res (preview)"
+        }
+      ],
+      "provenance": {
+        "tags_basis": "representative visual design; not gameplay validation"
+      }
+    },
+    {
+      "id": "W11",
+      "title": "Orbital Hygiene Block",
+      "description": "Pale utility rooms and large ducts stand next to a steep external return stair.",
+      "theme": "20th Century Spaceflight",
+      "facets": {
+        "topology": [
+          "side-spine",
+          "stacked-pockets"
+        ],
+        "route": [
+          "switchback",
+          "side-return"
+        ],
+        "space": [
+          "side-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "mechanical-plant"
+        ],
+        "mood": [
+          "workaday"
+        ]
+      },
+      "source": {
+        "url": "media/W11-sheet-crop.webp",
+        "width": 115,
+        "height": 285,
+        "label": "Sheet extraction (preview)"
+      },
+      "thumb": {
+        "url": "media/W11-individual.webp",
+        "width": 190,
+        "height": 285,
+        "label": "Individual high-res (preview)"
+      },
+      "preferred": {
+        "url": "media/W11-individual.webp",
+        "width": 190,
+        "height": 285,
+        "label": "Individual high-res (preview)"
+      },
+      "refined": null,
+      "variants": [
+        {
+          "url": "media/W11-individual.webp",
+          "width": 190,
+          "height": 285,
+          "label": "Individual high-res (preview)"
+        }
+      ],
+      "provenance": {
+        "tags_basis": "representative visual design; not gameplay validation"
+      }
+    },
+    {
+      "id": "W12",
+      "title": "Observation Crown",
+      "description": "A white astronomical dome caps staggered, glazed service stages.",
+      "theme": "20th Century Spaceflight",
+      "facets": {
+        "topology": [
+          "side-spine",
+          "terraced-mass"
+        ],
+        "route": [
+          "switchback",
+          "lift-column",
+          "side-return"
+        ],
+        "space": [
+          "side-void",
+          "exterior-exposure"
+        ],
+        "fabric": [
+          "metal-framework",
+          "glazing"
+        ],
+        "mood": [
+          "scenic-window",
+          "monumental"
+        ]
+      },
+      "source": {
+        "url": "media/W12-sheet-crop.webp",
+        "width": 114,
+        "height": 285,
+        "label": "Sheet extraction (preview)"
+      },
+      "thumb": {
+        "url": "media/W12-individual.webp",
+        "width": 190,
+        "height": 285,
+        "label": "Individual high-res (preview)"
+      },
+      "preferred": {
+        "url": "media/W12-individual.webp",
+        "width": 190,
+        "height": 285,
+        "label": "Individual high-res (preview)"
+      },
+      "refined": null,
+      "variants": [
+        {
+          "url": "media/W12-individual.webp",
+          "width": 190,
+          "height": 285,
+          "label": "Individual high-res (preview)"
+        }
+      ],
+      "provenance": {
+        "tags_basis": "representative visual design; not gameplay validation"
+      }
     }
   ]
 }
