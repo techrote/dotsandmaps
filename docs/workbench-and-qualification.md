@@ -1,0 +1,23 @@
+# Runtime, save formats and qualification
+
+## Known working benchmark
+Prior projects use the experimental [Windows Strata Worldgen 004 evaluator](https://github.com/techrote/cybersand/actions/runs/47543238216/artifacts/15942259278), exact CyberSand source [3af38ea9635445c4e415fef8acd688859fd26649](https://github.com/techrote/cybersand/commit/3af38ea9635445c4e415fef8acd688859fd26649). Linux witnesses used matching native and Rapier libraries and Godot 4.7.2; hosted graphical checks used Workbench under X11/Mesa. An exact application source match is not a successful Windows playtest. The convenience CMDs were not executed on the owner’s Windows machine during the archived qualification. Treat newer engine builds, runner artifacts, and packaging assumptions as needing re-verification.
+
+## Install and load
+1. Extract the matching evaluator and the map ZIP separately. The evaluator directory contains `Open Workbench.cmd`, the packaged Godot executable, and `godot/`. The map archive launcher expects that directory, not its zip or its `godot/` child.
+2. Newer map launchers run first-use Godot project import, register native extensions and use the evaluator's portable userdata. Otherwise run the evaluator's official launcher first so Godot completes import. Do not fix a missing native class by changing terrain.
+3. For manual install, copy the named save into `<evaluator>/userdata/roaming/Godot/app_userdata/Cyber Sand Reference Sandbox/workbench/`. Use the ordinary Workbench named Load field, with neither `setup-` nor the file extension. If the build is a custom install, use that exact evaluator's data directory.
+4. CYSSTRAT often has a `.json` filename because the loader expects it; verify bytes rather than trusting the extension. CYSSTRAT v2 supports authored native plane documents and v3 supports authored optics in the archived scenes. Ordinary JSON v2 is a distinct Play-only setup format. Editable source JSON, generated concept images, and route diagrams are not named setups.
+5. Distinct variant labels avoid overwrites. Keep the old save if its bytes differ. Do not tell the user to reinstall the same engine if the mismatch is only a relative path or native startup step.
+
+The historical first Xenofossil launcher skipped the project import. Its Windows log showed an undeclared `CyberRigidBodyCoupling` before it printed a misleading invalid-rectangle message. Fix startup and user data before changing the map. The native picker also cannot load CYSSTRAT on a legacy non-STRATA evaluator; use the verified flat Play-only fallback for Xenofossil, or use a compatible kit for the full scene.
+
+## Acceptance ladder
+0. **Package audit:** run [check_archive.py](../tools/check_archive.py) for the library. It reads headers and verifies hashes/CRC only; this proves packaging, not runtime.
+1. **Static geometry:** check native bounds, disjoint or documented rectangle ownership, material legality and exact route clearance. Historical projects kept each plane under 32,768 rectangles. Confirm the evaluator's limits; don't assume every older native DLL has the same limits. Keep both decorative and physical geometry edits reproducible.
+2. **Native pack test:** in the real pinned project, import the same evaluator assets and use actual Workbench Save and then fresh-process Load. Verify native cell-plane hashes, actor spawn, scene version, layer ownership and any presentation fields promised. Qualify optional fallbacks separately. Headless can prove these conditions.
+3. **Motion test:** use ordinary inputs or a clearly labeled input driver and actual Rapier/native simulation. Check full route traversal, target waypoints, real contact, alternate route and recovery gates. If a retouch changes only a verified nonphysical field, document the exact comparison behind any carried-forward witness. For fluid maps, check containment after some real simulation ticks.
+4. **Graphical test:** the full map and close views must be captured from actual Workbench. Render before and after a feature toggle at a fixed camera. When computing pixel differences, exclude UI. Hosted Linux software rendering is useful but does not establish the owner's Windows FPS or exact visual response. Label offline diagram and input image separately.
+5. **Owner handoff:** name scope, exact variant and engine build, archive, SHA or test link as useful, controls, what passed, and what was not exercised. “All static checks passed” cannot be promoted to “playable” without native evidence.
+
+Do not start a portrait build, run GEN, or change the application based on this reference alone. This is workshop documentation, not a standing task.

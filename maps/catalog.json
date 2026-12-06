@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "maps": [
+    {
+      "edition": "xenofossil",
+      "family": "techn-0006",
+      "title": "Xenofossil Observatory",
+      "extent": "1664\u00d7960",
+      "upstream_commit": "6f06a9a915ea96adc809165c17dd445c9287215c",
+      "engine_revision": "3af38ea9635445c4e415fef8acd688859fd26649",
+      "save_entries": {
+        "workbench-saves/setup-techn-0006-xenofossil-observatory.json": {
+          "sha256": "e9aa4c9b687db13734ec7a5e07102e9c4bee935d12a1ab5da300c4549f8862f2",
+          "format": "CYSSTRAT",
+          "version": 2,
+          "label": "techn-0006-xenofossil-observatory"
+        },
+        "workbench-saves/setup-techn-0006-compatible.json": {
+          "sha256": "789c044d995a441f043be1d2fe7d926b89c3b4b138615d6cdadd9d8fb0d5a724",
+          "format": "Workbench JSON",
+          "version": 2,
+          "label": "techn-0006-compatible"
+        },
+        "workbench-saves/setup-techn-0006-strata.json": {
+          "sha256": "e9aa4c9b687db13734ec7a5e07102e9c4bee935d12a1ab5da300c4549f8862f2",
+          "format": "CYSSTRAT",
+          "version": 2,
+          "label": "techn-0006-strata"
+        }
+      },
+      "routes": "24/24 via upper, lower and reservoir-lookout routes",
+      "package": "packs/techn-0006-xenofossil.zip",
+      "package_sha256": "640fa40a3647e96b3cdaad2b2cab01ac45ce7a8a13637dc2b5392e362604b50b",
+      "preview": "media/techn-0006-xenofossil.jpg",
+      "preview_kind": "offline_material_preview",
+      "launcher": "Open Full STRATA.cmd",
+      "upstream_source": "https://github.com/techrote/sandmapsreference/tree/6f06a9a915ea96adc809165c17dd445c9287215c/cybersand-canvases/1664x960/techn-0006-xenofossil-observatory",
+      "native_graphical_run": null
+    },
+    {
+      "edition": "sandfall",
+      "family": "strat-0044",
+      "title": "Sandfall Aquifer",
+      "extent": "1792\u00d7896",
+      "upstream_commit": "8b06fbc04c935c2b05a632e4e8ccd8dd16f73785",
+      "engine_revision": "3af38ea9635445c4e415fef8acd688859fd26649",
+      "save_entries": {
+        "setup-strat-0044-sandfall-aquifer.json": {
+          "sha256": "37b1165ffacfebbd85762200092c888b648e514390357097fa51e187a6f1b1fe",
+          "format": "CYSSTRAT",
+          "version": 2,
+          "label": "strat-0044-sandfall-aquifer"
+        }
+      },
+      "routes": "9/9 Crown + 18/18 Undertow",
+      "package": "packs/strat-0044-sandfall.zip",
+      "package_sha256": "341cd92030a2f83a90383aa1379a2a2095664725cbcbc11ca9751a7e7bf4e557",
+      "preview": "media/strat-0044-sandfall.jpg",
+      "preview_kind": "native_workbench",
+      "launcher": "Open Sandfall Aquifer.cmd",
+      "upstream_source": "https://github.com/techrote/sandmapsreference/tree/8b06fbc04c935c2b05a632e4e8ccd8dd16f73785/cybersand-canvases/1792x896/strat-0044-sandfall-aquifer",
+      "native_graphical_run": "https://github.com/techrote/sandmapsreference/actions/runs/47579372320"
+    },
+    {
+      "edition": "biosphere",
+      "family": "orbit-0001",
+      "title": "Broken Orbital Biosphere",
+      "extent": "1664\u00d7960",
+      "upstream_commit": "8ad2f3d18259a0cbb77a8ee1f240a7d988f5843a",
+      "engine_revision": "3af38ea9635445c4e415fef8acd688859fd26649",
+      "save_entries": {
+        "setup-orbit-0001-broken-biosphere.json": {
+          "sha256": "f88de1e0748a35bc9d033c9b56a14296b7c455c408661e0c865af1568dcf682b",
+          "format": "CYSSTRAT",
+          "version": 2,
+          "label": "orbit-0001-broken-biosphere"
+        }
+      },
+      "routes": "11/11 Crown + 16/16 Floodline Return",
+      "package": "packs/orbit-0001-biosphere.zip",
+      "package_sha256": "e3df530665ab0f68dd10b473453130c2eb4dcd45e90d866b126aef0e9f0a5624",
+      "preview": "media/orbit-0001-biosphere.jpg",
+      "preview_kind": "native_workbench",
+      "launcher": "Open Broken Biosphere.cmd",
+      "upstream_source": "https://github.com/techrote/sandmapsreference/tree/8ad2f3d18259a0cbb77a8ee1f240a7d988f5843a/cybersand-canvases/1664x960/orbit-0001-broken-biosphere",
+      "native_graphical_run": "https://github.com/techrote/sandmapsreference/actions/runs/47580259839"
+    },
+    {
+      "edition": "polished",
+      "family": "orbit-0001",
+      "title": "Broken Orbital Biosphere: Polished",
+      "extent": "1664\u00d7960",
+      "upstream_commit": "f9ad0ea83db8e9bf77d03def74747e3c83ffd6f2",
+      "engine_revision": "3af38ea9635445c4e415fef8acd688859fd26649",
+      "save_entries": {
+        "setup-orbit-0001-biosphere-polished.json": {
+          "sha256": "9bbef23fd156e7b3fcb809e8342bea0177a1e00987c3ffeb0162645b7decfbac",
+          "format": "CYSSTRAT",
+          "version": 2,
+          "label": "orbit-0001-biosphere-polished"
+        }
+      },
+      "routes": "11/11 Crown + 16/16 Floodline Return",
+      "package": "packs/orbit-0001-polished.zip",
+      "package_sha256": "9f47198b557ec11c68cb8d79ef52fe6c6c892d3f1b3898c9326ebe53cda88f03",
+      "preview": "media/orbit-0001-polished.jpg",
+      "preview_kind": "native_workbench",
+      "launcher": "Open Polished Biosphere.cmd",
+      "upstream_source": "https://github.com/techrote/sandmapsreference/tree/f9ad0ea83db8e9bf77d03def74747e3c83ffd6f2/cybersand-canvases/1664x960/orbit-0001-broken-biosphere/polished",
+      "native_graphical_run": "https://github.com/techrote/sandmapsreference/actions/runs/47580964201"
+    },
+    {
+      "edition": "abandoned",
+      "family": "orbit-0001",
+      "title": "Ten Years Abandoned",
+      "extent": "1664\u00d7960",
+      "upstream_commit": "da3f2364c900c0ea7ad24f7a1e9583e20140f0f7",
+      "engine_revision": "3af38ea9635445c4e415fef8acd688859fd26649",
+      "save_entries": {
+        "setup-orbit-0001-biosphere-abandoned.json": {
+          "sha256": "34c94d2e90414ad53804156303ddc14e9abcac99194529ce2bc3418b6329ad20",
+          "format": "CYSSTRAT",
+          "version": 2,
+          "label": "orbit-0001-biosphere-abandoned"
+        }
+      },
+      "routes": "11/11 Crown + 16/16 Floodline Return",
+      "package": "packs/orbit-0001-abandoned.zip",
+      "package_sha256": "b598c486358e3d03a2c426f1b73a61eb635f4a646c788f605ac88f70460627a6",
+      "preview": "media/orbit-0001-abandoned.jpg",
+      "preview_kind": "native_workbench",
+      "launcher": "Open Abandoned Biosphere.cmd",
+      "upstream_source": "https://github.com/techrote/sandmapsreference/tree/da3f2364c900c0ea7ad24f7a1e9583e20140f0f7/cybersand-canvases/1664x960/orbit-0001-broken-biosphere/abandoned",
+      "native_graphical_run": "https://github.com/techrote/sandmapsreference/actions/runs/47582522215"
+    },
+    {
+      "edition": "last-light",
+      "family": "orbit-0001",
+      "title": "Last Light",
+      "extent": "1664\u00d7960",
+      "upstream_commit": "1daff5081985d523ab3b146bfb6fd302e1f33cfc",
+      "engine_revision": "3af38ea9635445c4e415fef8acd688859fd26649",
+      "save_entries": {
+        "setup-orbit-0001-biosphere-last-light.json": {
+          "sha256": "39f1be3f70f5880305d330d88fe089d87782a33c83225ddc7f7b1afcf1e8489e",
+          "format": "CYSSTRAT",
+          "version": 3,
+          "label": "orbit-0001-biosphere-last-light"
+        }
+      },
+      "routes": "27/27 on the same Play geometry; final background-only grade change requalified separately",
+      "package": "packs/orbit-0001-last-light.zip",
+      "package_sha256": "dd69e3c178a019679b07ed12afe3dc1b8322c9f0b10b1e099ac07870519635a5",
+      "preview": "media/orbit-0001-last-light.jpg",
+      "preview_kind": "native_workbench",
+      "launcher": "Open Last Light.cmd",
+      "upstream_source": "https://github.com/techrote/sandmapsreference/tree/1daff5081985d523ab3b146bfb6fd302e1f33cfc/cybersand-canvases/1664x960/orbit-0001-broken-biosphere/last-light",
+      "native_graphical_run": "https://github.com/techrote/sandmapsreference/actions/runs/47583723732"
+    }
+  ]
+}
