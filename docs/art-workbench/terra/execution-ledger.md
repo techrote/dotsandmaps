@@ -90,3 +90,24 @@ Next: Round 4, compare stock vs stock plus compact glossary and four vs seven sh
 ### Protect fixture note
 
 The pinned evaluator’s [Direct native regression](https://github.com/techrote/cybersand/blob/933871a1381bc0c5283886bacde718dfd77cbed9/godot/tests/test_art_batch_native.gd#L181-L192) uses a 5×5 mark across a 2×5 guard: it preserves guard cells and an occupied Sand cell, paints the allowed area and counts exclusions. [Collaborate](https://github.com/techrote/cybersand/blob/933871a1381bc0c5283886bacde718dfd77cbed9/docs/systems/art-native-context-proposals.md#L225-L241) has a different, stage-level preview conflict policy. Don't infer that the live Windows checkbox behaves identically until checked, or call Focus edge clipping a Protect test. In live Model prompt the Protect checkbox exposes its own rectangle X/Y/W/H fields. Use a disposable patch and an independent sentinel stroke. Measure whether the model generated an overlap and whether the native guard excluded it separately. If Terra avoids the guard entirely, score prompt adherence, not native overlap enforcement, and keep the pinned regression as separate evidence.
+
+## Round 4: Tool wording × enabled shapes
+
+Working save `terra-tool-comparison`. Current settings 128×128, Terra, Hard Wall 58, Context None, 1 turn, 16K output cap, 180 s timeout, Image/Full view/Erase/Protect off. Only the Guidance supplement and actual shape set change within each subject. Stock means exact evaluator Drawing Guidance plus the built-in dynamic suffix; G adds the following literal field glossary to that same stock Guidance, not a replacement or a provider schema. Basic = rectangle/disc/line/pixels. Expanded adds polyline/polygon/airbrush.
+
+| Row | Theme | x20 | x175 | x330 | x485 |
+| --- | --- | --- | --- | --- | --- |
+| y20 | Winch crawler | Stock/basic | G/basic | G/expanded | Stock/expanded |
+| y175 | Foundry salvage drone | Stock/expanded | G/expanded | G/basic | Stock/basic |
+
+Winch brief: “Draw a squat side-view scrapyard winch crawler. A tapered wedge carapace rides above three distinct bent feet; its little articulated crane ends in a split hook. Give it one skewed valve or cable detail. Keep clean air under the body and between the claw tips. No text or surroundings.”
+
+Drone brief: “Draw a side-view floating foundry salvage drone. A split crescent shell frames an open core and one articulated claw hangs below. The shell should feel built from angled plates; add a short loose conduit or a rivet cluster. No text or surroundings.”
+
+Glossary prefix: “Tool glossary (field names are literal, use only enabled shapes):” followed by compact JSON:
+
+```json
+{"rectangle":"Solid block; ordered inclusive x0,y0,x1,y1.","disc":"Round mass; x,y,radius.","line":"Round-ended stroke; x0,y0,x1,y1, optional integer width.","pixels":"Sparse exact cells; points:[[x,y],...].","polyline":"Connected stroke; points:[[x,y],...], optional integer width.","polygon":"Closed filled outline; points:[[x,y],...] with at least 3 pairs.","airbrush":"Stippled disc; x,y,radius, optional density/hardness 0–1 and integer seed."}
+```
+
+The owner found the wording-grid figures goofy, not grimdank. Keep that as a style label, independently of parse/geometry and brief adherence. An expressive cartoon stance may be useful elsewhere; do not score it as a win for this scrapyard theme. Current live checkpoint: first stock/basic winch submitted (request 34 expected); verify actual outcome before advancing.
