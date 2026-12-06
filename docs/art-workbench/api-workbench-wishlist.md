@@ -2,6 +2,10 @@
 
 Proposed product changes, not implemented. Source of examples: live CyberSand Creative Workflow 003 Terra trials and the [execution ledger](terra/execution-ledger.md).
 
+## Design posture
+
+Treat CyberSand design decisions here as reversible defaults and experiments, not permanent doctrine. Prefer orchestration, prompting and Undo over a new behavioural rule. If testing reveals a genuine constraint, record the observed failure, the smallest necessary boundary, its scope, and what would justify revisiting it. A proposed acceptance demo is evidence for a prototype, not a mandatory product contract.
+
 ## 1. Rename the panel
 
 Use **API Workbench** as the toolbar and window name: art is one use, and model configuration, context and auditable application are the common capabilities. Keep **Art** as a workspace/preset and keep the old name searchable in help. Don't rename existing save files, schemas or traffic identifiers just to change UI wording.
@@ -15,7 +19,7 @@ The current Model prompt flow is effectively one lane. The eight recent freehand
 - Run inference concurrently. Commit native writes independently for separate worlds, or through the existing edit owner when they share one. After a request, verify target identity, Focus, material policy and pinned cells before applying; reject or repreview stale results. Keep per-lane Undo/Redo and an auditable native result.
 - Give every lane a finite budget and enforce an overall project concurrency/rate/spend policy. Lane Stop must not cancel a sibling; add Stop All explicitly. Show per-lane latency and aggregate usage without implying that "Cost ?" means free.
 
-**First acceptance demo:** A and B send to distinct regions or canvases; B can be edited while A waits; they return out of order and neither paints the other's target. Cancel B without cancelling A. Rearrange tabs and reopen saved results. Compare sequential versus overlapping time using the same two prompts.
+**Small trial:** A and B send to distinct regions or canvases; B can be edited while A waits; they return out of order and neither paints the other's target. Cancel B without cancelling A. Rearrange tabs and reopen saved results. Compare sequential versus overlapping time using the same two prompts.
 
 ## 3. Live jam: orchestration, prompts, Undo
 
@@ -23,7 +27,7 @@ Let 2–4 models directly edit the same canvas in a selected jam. Use the operat
 
 Keep ordinary native **Undo/Redo** on the shared applied order. Attribute each applied batch to a model/lane, with its prompt, timestamp and actual edit result. When Undo would discard unrelated work, offer **optional action replay per model** from a named start: play every recorded batch or turn one model's edits off, scrub by turn, preview, then save the replay as a new variant. Replay applies recorded actions in their original order without making more API requests; it does not regenerate edits or promise other models would have chosen the same actions on a different history.
 
-**First acceptance demo:** two models work over the same robot, including an intentional edit to a previously drawn area. No modal conflict ceremony. Undo/Redo works. Replay from the saved start with one model omitted; preserve the original and label the replay as a counterfactual edit sequence.
+**Small trial:** two models work over the same robot, including an intentional edit to a previously drawn area. No modal conflict ceremony. Undo/Redo works. Replay from the saved start with one model omitted; preserve the original and label the replay as a counterfactual edit sequence.
 
 ## 4. Make the prompts and references easier to steer
 
