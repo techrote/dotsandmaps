@@ -6,7 +6,7 @@ Owner authorized the full programme and continuous lunch work on 2026-12-06. The
 | --- | --- | --- |
 | 1. Keyless native control | Draw + erase, Focus edge, Undo/Redo | Done in [baseline](direct-baseline.md). Further direct authoring uses Model prompt, not Direct JSON. |
 | 2. Freehand Guidance | Stock/F1; two briefs; swap positions, eight patches | 8/8 completed and reopened, all zero skipped/refused. See results below. |
-| 3. Wording | Short/long × plain/precise/figurative/blended × two subjects | Active on `terra-wording-grid`; first plain-short sample submitted. |
+| 3. Wording | Short/long × plain/precise/figurative/blended × two subjects | 16/16 attempted; 10 applied. Saved and reopened; data below. |
 | 4. Tool instructions | Stock vs supplemental compact glossary; fixed shapes then simple/expanded sets | [Tool notes](tool-descriptions.json) ready. Explicit field names fixed a pilot schema failure, not a matched comparison. |
 | 5. Reference following | Native local synthetic reference crop + anchors and matched text-only controls | Available via focused Image; independent ImageGen PNG attachment is not supported in this build. See [bridge options](imagegen-reference-bridge.md). |
 | 6. Erase and Protect | Stock/erase-specific, protected boundary, one-cell overlap and sentinel, native versus model behavior | [Matched hand-cut witness](playbooks/hand-cut.md) completed (0 vs 40 removed). Protect checkbox live check and matched repeats remain. |
@@ -60,20 +60,32 @@ Keep the same panel settings and F1 Guidance for all 16 patches. The first two r
 | 330 | Exosuit | B-short, F-short, D-short, P-short |
 | 485 | Exosuit | P-long, D-long, F-long, B-long |
 
-### First wording checkpoint
+### Wording results: 16/16 attempted; 10 applied
 
-The `terra-wording-grid` save contains the two rendered short controls and the completed plain-long statue. The other short arms are failed spots, not empty work still to do. These are actual sent requests; no rejected tile was retried.
+Saved in place and reopened `terra-wording-grid`. Leave rejected spots blank rather than overwrite an experimental outcome. 7342 input and 22891 output tokens reported in this block; not a billing record. All applied samples had zero skips/refusals.
 
-| Request | Statue arm | Native outcome | Tokens in / out |
-| --- | --- | --- | ---: |
-| 18 | P-short | Returned operation text without final array bracket; no native paint | 442 / 1,837 |
-| 19 | D-short | 4,538 changed, 0 skipped/refused | 445 / 1,216 |
-| 20 | F-short | 4,953 changed, 0 skipped/refused | 444 / 1,319 |
-| 21 | B-short | Returned operation text without final array bracket; no native paint | 449 / 1,289 |
-| 22 | P-long | 3,676 changed, 0 skipped/refused; saved | 470 / 941 |
-| 23 | D-long | Sent before switching away briefly; read result and save before any rerun | pending at checkpoint |
+| Request | Subject / register | Checked / changed or rejection | In / out | Response time |
+| --- | --- | --- | ---: | ---: |
+| 18 | Statue · P-short | No paint; missing closing ] | 442 / 1837 | 20.4 s |
+| 19 | Statue · D-short | 6170 / 4538 | 445 / 1216 | 10.7 s |
+| 20 | Statue · F-short | 7260 / 4953 | 444 / 1319 | 13.2 s |
+| 21 | Statue · B-short | No paint; missing closing ] | 449 / 1289 | 12.9 s |
+| 22 | Statue · P-long | 4388 / 3676 | 470 / 941 | 9.4 s |
+| 23 | Statue · D-long | 4898 / 3755 | 464 / 1645 | 15.7 s |
+| 24 | Statue · F-long | 5833 / 4529 | 473 / 1974 | 24.6 s |
+| 25 | Statue · B-long | 6472 / 4699 | 472 / 1658 | 17.3 s |
+| 26 | Exosuit · B-short | 8268 / 4385 | 452 / 1646 | 16.0 s |
+| 27 | Exosuit · F-short | No paint; missing closing ] | 447 / 1060 | 9.9 s |
+| 28 | Exosuit · D-short | 7253 / 4319 | 448 / 1585 | 15.3 s |
+| 29 | Exosuit · P-short | 5510 / 3935 | 445 / 988 | 9.8 s |
+| 30 | Exosuit · B-long | No paint; missing closing ] | 475 / 1924 | 20.7 s |
+| 31 | Exosuit · F-long | 7066 / 4746 | 476 / 1306 | 15.0 s |
+| 32 | Exosuit · D-long | No paint; missing closing ] | 467 / 1442 | 18.2 s |
+| 33 | Exosuit · P-long | No paint; missing closing ] | 473 / 1061 | 9.6 s |
 
-Next run F-long (175,175), B-long (20,175), then all eight exosuit arms. The two missing-array failures happened below the 4K cap and do not by themselves show that either wording style is worse. Don't alter syntax wording mid-factorial. Do not initiate a request in two Workbench sessions at once.
+Unblinded art read: F-long produced the liveliest statue pose, but its boots appear to hover just above the plinth. Short precise and figurative statue versions both communicated the boot gap; all four long statues painted, including the blended control, but none makes ornament alone a win. Exosuit short precise and blended had convincing crouched side silhouettes; plain-short looked more frontal. The close-to-control success count and below-cap response failures argue for improving literal response closure separately, not choosing a prose register from one sample or simply raising the cap. No claim of blinded or statistically decisive ranking.
+
+Next: Round 4, compare stock vs stock plus compact glossary and four vs seven shapes with two robot briefs. Preserve the whole matched four-condition grid on one named canvas. Reserve 16K and cropped Image for larger art passes outside the fixed screen.
 
 ### Protect fixture note
 
