@@ -141,3 +141,20 @@ Use `terra-art-study-01-detail` as the read-only source, save a separate `terra-
 | 44 | On / named | 5714 | 716 / 1623 | Smooth left and serrated right silhouette, but center almost completely solid despite naming negative space explicitly. |
 
 All three reached native application with zero exclusions/refusals. Wire inspection found one input message, no previous response ID, and `store:false` each time; only the Image arms carried an `input_image`. Undo restored the original empty target after each arm. #45 is the text-plus-anchors control; do not rank the full matrix until it and the crawler finish. An image can improve global silhouette without reliably preserving voids, and naming a feature is not proof that the model enacted it. Source Protect was enabled, but these zero-exclusion results do not establish overlap behavior.
+
+
+### Round 5 complete: two four-way comparisons
+
+| Request | Subject / Image / anchors | Changed / excluded / refused | In / Out | Visual outcome |
+| --- | --- | ---: | ---: | --- |
+| 45 | Drone / off / named | No application | 574 / 1648 | Provider reported completed, but Workbench rejected the drawing array. No substitute trial counted. |
+| 46 | Crawler / off / named | 5802 / 0 / 0 | 569 / 1360 | Three bent legs and small stalk; wider, rounded shell, no cut vent slashes. |
+| 47 | Crawler / on / named | 5033 / 0 / 0 | 728 / 1908 | Closest stance and low tapered shell, crooked stalk intact, small gaps near lower edge rather than clean side vents. Retained. |
+| 48 | Crawler / on / absent | 5483 / 1 / 0 | 696 / 1329 | Low shell, three legs and stalk; left leg less resolved, vents not readable. One native exclusion; combined count alone does not prove Protect rather than Focus clipping. |
+| 49 | Crawler / off / absent | 7883 / 0 / 0 | 537 / 1082 | Tracked crane, not a three-legged crawler. |
+
+The attached image bytes matched between the two drone image conditions and between the two crawler image conditions. One input message per request, no previous response ID, `store:false`; the source was not edited. Seven out of eight painted. The Image arms consistently retained more of the actual source silhouettes than the unanchored text baselines. Adding named landmarks helped the crawler silhouette and hurt the drone's aperture. Neither combination reliably reproduces topology or cut details; verify those separately and reserve a cut pass where necessary. `terra-reference-studies` was saved at #47 and reopened after all eight arms, showing the source in place and the retained crawler below it. Both originals remain untouched.
+
+### Round 6 guard fixture
+
+The matched live erase test already ran as #6/#7 (see the hand-cut playbook): same crop, prompt and settings, 0 actual removals with stock versus 40/40 intended with explicit material-0 guidance. For the separate Protect witness use a disposable empty patch: Focus (330,200,32,20), guard (340,204,2,6), Image off, Context None. #50 requests one width-1 stroke from (336,205) to (346,205) across the guard plus a separate sentinel from (336,212) to (338,212). Expected if Terra emits the geometry unchanged: 14 checked, 12 painted, two excluded, none refused. Inspect emitted endpoints before making a native claim. Delete the fixture via Art Undo before saving creative progress.
