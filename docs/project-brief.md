@@ -4,6 +4,12 @@
 
 The goal is original, playable CyberSand sandmaps with extensive verticality. Start from genuine Architectural Generator outputs, then develop their visual language with image generation and hand-author the native canvas. The first batch contains one pilot for each approved theme. Use the tested pilot kit per map, not one mandated mover for every lane.
 
+## Defaults for new maps
+
+- **Pilot: Arcadelander (Vector Rush, `arcadelander`).** Make it the saved starting pilot and select it in any launcher. Size and verify routes with its real hull, steering, thrust, braking, and loaded assembly. Other actors can be optional.
+- **Presentation: static STRATA depth.** Keep the authored planes, but set camera-relative parallax strength to zero by default. Use overlap, occlusion and material contrast for depth. Check a slow camera pan for unintended relative layer movement on the target evaluator; do not require an opt-in effect for play.
+- These defaults are for new map work. Existing published saves and launchers are unchanged.
+
 ## Standing workflow for the portrait project
 
 1. Generate architecture in Workbench. Prioritize the final twenty displayed styles, and use at least two styles from earlier in the same lineup in each piece.
