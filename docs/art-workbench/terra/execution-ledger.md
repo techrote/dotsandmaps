@@ -181,3 +181,12 @@ All admitted turns had zero exclusions/refusals. Both arms Context None, same th
 ## Round 8: Scanline and Collaborate
 
 Exact Scanline coupon, separate 64×64 blank patches, Context None and Image off: 12×4 top bar, 4×12 vertical stem, one detached dot, 97 expected native cells using Focus-local coordinates. Repeat the same brief, then use Model prompt to compare the ordinary primitive path. Verify exact material readback per cell, no off-patch or accidental prior use. Only genuinely new process/form results earn a durable snapshot; the coupon is not a piece of art. Structured Collaborate is the test for a prose planning loop with no native writes before explicit approval, not a 12-turn Direct substitute.
+
+
+| Request | Mode | Origin | Expected exact cells | Missing / extra | In / Out | Provider time |
+| --- | --- | --- | ---: | ---: | ---: | ---: |
+| 57 | Scanline | 320,275 | 97/97 | 0 / 0 | 239 / 122 | 1.69 s |
+| 58 | Scanline | 405,275 | 97/97 | 0 / 0 | 239 / 292 | 2.37 s |
+| 59 | Ordinary Model prompt | 490,275 | 97/97 | 0 / 0 | 543 / 154 | 1.80 s |
+
+Exact native 0→58 matched the expected normalized set each time. No exclusions or refusals. Same brief and cap; mode-specific wrapper and coordinates necessarily differ. Lower input in Scanline on this coupon; output varied enough that it wasn't consistently cheaper. Do not extrapolate from this little L to authored bitmap scenes. #60 dispatched a fresh bounded prompt and Stop returned Human Stop before any response or native result was observed. The patch remained blank; provider-side cost/cancellation isn't established. Reloaded the already-saved `terra-reference-studies` canvas, which removed all disposable coupons. Joined Structured Collaborative with image, knowledge and session decisions off, using only the synthetic native focus, an applied brief and the current question. Two Discuss requests returned prose with no native write and separate review before both.
