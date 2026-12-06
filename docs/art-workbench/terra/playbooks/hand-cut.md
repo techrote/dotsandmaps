@@ -24,3 +24,13 @@ Both valid replies had zero native skips/refusals. The second left a visible bro
 Exact shared brief: “Hand-cut the interior of the existing crawler shell. Erase is enabled: material 0 removes Hard Wall. Use only material 0. Cut one broken, shallow diagonal panel seam with width-1 rounded strokes; add three short slanted cooling louvers and two pinholes with pixels. Stagger the cuts, leave solid bridges, and keep all marks at least two cells inside this interior Focus. Do not fill, outline, or cut through. Aim for 30 to 90 erased cells in 5 to 8 operations. Use the supplied world coordinates and finish with one closed JSON array.”
 
 Original save `terra-art-study-01` remains intact; accepted carved variant saved separately as `terra-art-study-01-detail`. No raw capture, prior chats or traffic file is published.
+
+## Build and cut in one response: riveting-crab pilot
+
+A blank 86×108 patch at (20,8), Context None, Image off, Erase on, stock material 58 plus 0, one turn. Same brief on both requests: a squat boiler-bodied scrap riveting crab with two splayed hinged legs, a bent split claw, an eccentric valve, a round inspection port and three diagonal vents. No backdrop/plinth.
+
+- **Request 8:** 4,096 output cap; concise art Guidance said to supply the fields for enabled shapes but did not enumerate them. Terra correctly intended material 0 for a round cut and three line cuts, but used `points` on `line` instead of four endpoints. Workbench stopped at “Missing integer: x0.” 335 input / 1,573 output; no new art.
+- **Request 9:** 16,000 output cap, explicit literal field names and a range of 12–25 operations. Returned 14 valid operations: ten additive shapes and four cuts. Actual executor: 4,416 checked, 3,506 changed write events, 908 unchanged, two outside/protected skips, zero refusals. 394 input / 2,266 output. The rendered result has the round port, three diagonal vents and the open claw. Request 8 was below its cap, so the evidence identifies a schema error there, not token starvation. The second trial also changed instruction text and operation budget, so it is not a controlled test of output cap.
+- The original crawler baseline and its carve variant were saved. The crab was rendered live and remained unsaved when the owner took the window to adjust it; confirm that the same native work is still visible and save after hand-back.
+
+For the hybrid Guidance, preserve the compact tool key: **line + rectangle** `x0,y0,x1,y1`; **disc** `x,y,radius`; **polyline, polygon, pixels** `points:[[x,y],...]`; **line/polyline** optional integer `width`. Don't force the model to infer fields from common API conventions.
