@@ -16,3 +16,17 @@ First brief: “Draw an abandoned side-view salvage robot statue on a low plinth
 Second brief: “Draw one grimdank salvage mecha on a low plinth. Taper the torso and shin armor with filled polygons; hinge the limbs on round discs. Use slanted round-ended lines for linked arms and splayed legs. Leave daylight between the boots. Add one odd mechanical greeble at a joint. Use a rectangle only for the plinth. No text or scenery. Finish in this single turn with 8 to 14 complete operations in one JSON array, no prose or trailing comma.”
 
 Visual read: connected and distinctly less boxy, with a pronounced leg gap, tapered shins and joined diagonal arms. The head and torso read as one slab; the plinth doesn't quite meet both boots, and the greeble isn't particularly legible. Keep as a working checkpoint, not a finished canvas. Prompt, op budget and available tools changed together, so this is not the paired stock/F1 result or evidence of a single improvement's cause. The panel says `Cost ?`; complimentary usage is not independently verified.
+
+
+## Two more live silhouette pilots
+
+Same finite Model prompt settings, stock Guidance and tool set as #3. Both read successfully after the shared save `terra-art-study-01` was reopened. Figures are original prompt pilots, not a matched wording test or finished canvases. The small square from the keyless control stays as the only calibration coupon on this working sheet.
+
+| Pilot | Focus XYWH | Checked / changed / unchanged | Skipped / refused | Input / output | Art note |
+| --- | --- | ---: | ---: | ---: | --- |
+| Scrapyard inspection crawler | 26,128,128,128 | 4,766 / 3,911 / 855 | 0 / 0 | 419 / 1,253 | Three readable legs and a distinct periscope. The wedge edges read clearly; the fairly solid belly could use a deeper notch. |
+| Foundry service drone | 176,8,128,106 | 3,837 / 3,501 / 336 | 0 / 0 | 413 / 1,463 | Strongest silhouette: large open core, unequal shell edges and dangling claw. Interior material detailing remains absent. |
+
+Crawler brief: “Draw one squat scrapyard inspection crawler, side-on. An asymmetrical wedge carapace carries a short segmented periscope. Three visible diagonal legs hinge on round discs; give each foot a distinct contact point. Thread a narrow negative-space notch between the belly and legs. One inexplicable bundle of conduits, no lettering, no floor or scenery. Use filled polygons, discs and rounded strokes, not boxes. Fit the entire silhouette inside Focus. Return one complete JSON array of at most 15 drawing operations, closed with ].”
+
+Drone brief: “Draw one hanging foundry service drone in side view: a ring of open space between twin crescent shells, one broad and one serrated, with a dangling two-prong tool. Cant the assembly diagonally. Suggest cables with narrow rounded strokes and one mismatched round sensor. Leave the central opening genuinely empty; no text, frame, box or scenery. Use polygons, discs and rounded strokes. Fit wholly inside Focus. Return one complete JSON array, at most 15 operations, ending with ].”
